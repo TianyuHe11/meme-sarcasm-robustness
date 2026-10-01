@@ -95,15 +95,19 @@ just slower (feature extraction a few minutes). Commands are identical on Window
 | `error_analysis/` | written by `error_analysis.py`: four contact sheets, `examples.csv`, `summary.md` with observations |
 | `reeval/` | written by `evaluate.py` when re-scoring validation (never overwrites the run) |
 
-Checkpoint: `checkpoints/image/<run_id>/best.pt` (12 KB, git-ignored) -> upload to the team Google Drive.
+Checkpoint: `checkpoints/image/<run_id>/best.pt`. The 8.6 KB baseline head at
+`checkpoints/image/20261001_clip_vitb32_seed42/best.pt` is intentionally
+versioned in GitHub; larger or future checkpoints remain git-ignored and should
+be shared through the team Google Drive.
 
 ## 5. Reproduction check (for the second group member)
 
 1. Follow sections 1-3 on your own machine.
 2. Pass if your validation Macro-F1 is within **0.01** of 0.5266. Exact equality is not expected
    across different hardware (GPU vs CPU vs Apple MPS give ~1e-4 differences in the features).
-3. To check the shared checkpoint instead of retraining, put `best.pt` at
-   `checkpoints/image/20261001_clip_vitb32_seed42/best.pt` and run the `evaluate` command; it prints `MATCH` or `DIFFERENT`.
+3. To check the versioned checkpoint instead of retraining, run the `evaluate`
+   command; it reads `checkpoints/image/20261001_clip_vitb32_seed42/best.pt`
+   and prints `MATCH` or `DIFFERENT`.
 4. Add a line to `docs/experiment_log.md` with your machine and result.
 
 ## 6. Files
@@ -141,7 +145,7 @@ Known issues
 
 Open tasks before Oct 14
 
-- [ ] Upload `checkpoints/image/20261001_clip_vitb32_seed42/best.pt` to Google Drive
+- [x] Version the small image-head checkpoint at `checkpoints/image/20261001_clip_vitb32_seed42/best.pt`
 - [ ] Reproduction run by the second group member (section 5)
 - [x] Error analysis: inspect confident mistakes and correct cases (step 7) -> `src/image/error_analysis.py`
 - [ ] Confirm with the multimodal group: image feature = 768-d `pooler_output` (see `docs/decisions.md`)

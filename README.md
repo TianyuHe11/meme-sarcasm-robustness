@@ -6,8 +6,9 @@ Reproducible baselines for binary meme sarcasm detection in CSCI 566:
 - image: CLIP ViT-B/32
 - multimodal: frozen DistilBERT + frozen CLIP features + a small fusion MLP
 
-The dataset, downloaded model files, cached features, checkpoints, virtual
-environments, and experiment outputs are deliberately excluded from GitHub.
+The dataset, downloaded model files, cached features, virtual environments,
+experiment outputs, and all non-allow-listed checkpoints are deliberately
+excluded from GitHub.
 
 ## Current status
 
