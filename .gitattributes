@@ -1,0 +1,6 @@
+# Preserve curated review evidence and archived experiment bytes on all platforms.
+Team_Review/** -text
+outputs/image/20261001_clip_vitb32_seed42/** -text
+outputs/image/20261001_clip_vitb32_seed42_zhihan_rtx3080/** -text
+outputs/image/20261006_code_fixes_validation_v2/** -text
+Image_Handoff_Manifest.csv -text

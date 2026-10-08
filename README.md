@@ -151,6 +151,6 @@ Code, configuration, dependencies, tests, manual reviews and selected experiment
 
 Keep datasets, `.venv/`, `hf_cache/`, `features/`, ZIP files, other checkpoints and newly generated outputs local. `.gitignore` allow-lists only the three archived experiment directories and small review classifier heads; other outputs remain ignored.
 
-`Image_Handoff_Manifest.csv` 记录本次整合文件的 SHA-256。历史审计与日志保留当时状态、日期和机器路径；当前行为以代码、复现指南和修复报告为准。
+`Image_Handoff_Manifest.csv` 记录本次整合时 Git 文件内容的 SHA-256（按 Git blob 字节计算）。`.gitattributes` 保留审查资料与归档结果的原始换行。历史审计与日志保留当时状态、日期和机器路径；当前行为以代码、复现指南和修复报告为准。
 
-`Image_Handoff_Manifest.csv` records SHA-256 hashes for this integration. Historical audits and logs retain their original status, dates and machine paths. Use the current code, reproduction guide and fix report for current behavior.
+`Image_Handoff_Manifest.csv` records SHA-256 hashes of Git blob contents for this integration. `.gitattributes` preserves the original line endings of review evidence and archived results. Historical audits and logs retain their original status, dates and machine paths. Use the current code, reproduction guide and fix report for current behavior.
