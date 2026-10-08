@@ -1,0 +1,307 @@
+[
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42\\config.json",
+    "sha256": "1ED83BBED111FAD64F10C142A25278F0ADA0E84C457EF77D9758DF123A2261E5",
+    "sha256_after": "1ED83BBED111FAD64F10C142A25278F0ADA0E84C457EF77D9758DF123A2261E5",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42\\confusion_matrix_validation.png",
+    "sha256": "B1F4D85C7183A23143254FDEEB58A8027A47A380F3D49D0B7E658DA59C479AE3",
+    "sha256_after": "B1F4D85C7183A23143254FDEEB58A8027A47A380F3D49D0B7E658DA59C479AE3",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42\\metrics_validation.json",
+    "sha256": "A13E1C69A34BD6987179E793EB4080D36A8CD85D20A88B0098A53742323A63E9",
+    "sha256_after": "A13E1C69A34BD6987179E793EB4080D36A8CD85D20A88B0098A53742323A63E9",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42\\predictions_validation.csv",
+    "sha256": "9BC3BCD12FB6BD6316626EBA3579A5BEFC747E9E6347865FF5C8C170EC3C1F37",
+    "sha256_after": "9BC3BCD12FB6BD6316626EBA3579A5BEFC747E9E6347865FF5C8C170EC3C1F37",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42\\README.md",
+    "sha256": "606488FCAC47450796485E155AE0A66C99528DA4A8A27B449DC8AC41C2BE52D9",
+    "sha256_after": "606488FCAC47450796485E155AE0A66C99528DA4A8A27B449DC8AC41C2BE52D9",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42\\training_log.csv",
+    "sha256": "EF4E359DCBAAC1BFDBCDD26717D066F046F978E0CEE2795B45530ECEAD553145",
+    "sha256_after": "EF4E359DCBAAC1BFDBCDD26717D066F046F978E0CEE2795B45530ECEAD553145",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42\\error_analysis\\examples.csv",
+    "sha256": "CE06C6C13CBEB24A9FADC63612F3FBC69AF8A2834C60FD2A2384E04FCF397340",
+    "sha256_after": "CE06C6C13CBEB24A9FADC63612F3FBC69AF8A2834C60FD2A2384E04FCF397340",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42\\error_analysis\\false_negative.png",
+    "sha256": "F9EBA3F9883EF0257F2E6718A253B96AE9944C50CCB28CAF43911B65DB32D207",
+    "sha256_after": "F9EBA3F9883EF0257F2E6718A253B96AE9944C50CCB28CAF43911B65DB32D207",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42\\error_analysis\\false_positive.png",
+    "sha256": "377D242A1FEE15AE3244EE17B3CBCA86BFB720F44EBBB7AB2946FEEC48EFF481",
+    "sha256_after": "377D242A1FEE15AE3244EE17B3CBCA86BFB720F44EBBB7AB2946FEEC48EFF481",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42\\error_analysis\\summary.md",
+    "sha256": "26A2619B9E9BF984FF7C61BA6FF54625235CA0AE6CF61B5A5716E315CDE67928",
+    "sha256_after": "26A2619B9E9BF984FF7C61BA6FF54625235CA0AE6CF61B5A5716E315CDE67928",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42\\error_analysis\\true_negative.png",
+    "sha256": "BCE3581544C8B053FF3A2797B0FE475C1FE2FBCAEBDFB91E1C9BF63DEDBE6ECA",
+    "sha256_after": "BCE3581544C8B053FF3A2797B0FE475C1FE2FBCAEBDFB91E1C9BF63DEDBE6ECA",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42\\error_analysis\\true_positive.png",
+    "sha256": "0A7E584DD9D1D73DE69AEF614CC016E99C9BF6292061CE5C0FC25B9B0DE39B0F",
+    "sha256_after": "0A7E584DD9D1D73DE69AEF614CC016E99C9BF6292061CE5C0FC25B9B0DE39B0F",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42\\reeval\\confusion_matrix_validation.png",
+    "sha256": "B1F4D85C7183A23143254FDEEB58A8027A47A380F3D49D0B7E658DA59C479AE3",
+    "sha256_after": "B1F4D85C7183A23143254FDEEB58A8027A47A380F3D49D0B7E658DA59C479AE3",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42\\reeval\\metrics_validation.json",
+    "sha256": "DCF9628C51E9FC6492AA6A0A305C2EE9E65C626EDD5C42720C0F2CE0158325EF",
+    "sha256_after": "DCF9628C51E9FC6492AA6A0A305C2EE9E65C626EDD5C42720C0F2CE0158325EF",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42\\reeval\\predictions_validation.csv",
+    "sha256": "9BC3BCD12FB6BD6316626EBA3579A5BEFC747E9E6347865FF5C8C170EC3C1F37",
+    "sha256_after": "9BC3BCD12FB6BD6316626EBA3579A5BEFC747E9E6347865FF5C8C170EC3C1F37",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\config.json",
+    "sha256": "7ABC6CAE7C826C772F69AE8A3040D1AFE2FA52B5FC8FF33D431ED14154FC15D0",
+    "sha256_after": "7ABC6CAE7C826C772F69AE8A3040D1AFE2FA52B5FC8FF33D431ED14154FC15D0",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\confusion_matrix_validation.png",
+    "sha256": "0B84E23D3086F5594E6BE51D3F4409E073AB657A82898759AE5A4E9B02EAE0D6",
+    "sha256_after": "0B84E23D3086F5594E6BE51D3F4409E073AB657A82898759AE5A4E9B02EAE0D6",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\metrics_validation.json",
+    "sha256": "63FAA74A551FBA7FB68EC9F96E545D851CA515D3ACEB8399AA53BD2CC5578C3A",
+    "sha256_after": "63FAA74A551FBA7FB68EC9F96E545D851CA515D3ACEB8399AA53BD2CC5578C3A",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\predictions_validation.csv",
+    "sha256": "A8C1FE59B8314C1BADE16968D2442CB60D38693BD84585CE9AED4DA6320B4FC7",
+    "sha256_after": "A8C1FE59B8314C1BADE16968D2442CB60D38693BD84585CE9AED4DA6320B4FC7",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\README.md",
+    "sha256": "0EDEE98E9458DBBA278C8D91DCEC24A36DD2B4C6CD1CFDDC8B6A3D395226693E",
+    "sha256_after": "0EDEE98E9458DBBA278C8D91DCEC24A36DD2B4C6CD1CFDDC8B6A3D395226693E",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\training_log.csv",
+    "sha256": "1F33C6F3A1BAFB8636377825E432E6CBA3F43D9AA3E3822A0A3692B379FFFCCB",
+    "sha256_after": "1F33C6F3A1BAFB8636377825E432E6CBA3F43D9AA3E3822A0A3692B379FFFCCB",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\error_analysis\\examples.csv",
+    "sha256": "AA85F69381DEADF0700FF0F752E70C87E82CFD3B09D8ED35C6C7B55DF93AE2E8",
+    "sha256_after": "AA85F69381DEADF0700FF0F752E70C87E82CFD3B09D8ED35C6C7B55DF93AE2E8",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\error_analysis\\false_negative.png",
+    "sha256": "FAB58A4272A2A227EF08AFEAC49A02EFB49BB6DF9F7C24CF607C9325FA0CB52E",
+    "sha256_after": "FAB58A4272A2A227EF08AFEAC49A02EFB49BB6DF9F7C24CF607C9325FA0CB52E",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\error_analysis\\false_positive.png",
+    "sha256": "BC5B79FE2DA9D06C698E99C54C01B1EA2D1ADF53DD8B965C6D3BA4C3985480D0",
+    "sha256_after": "BC5B79FE2DA9D06C698E99C54C01B1EA2D1ADF53DD8B965C6D3BA4C3985480D0",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\error_analysis\\summary.md",
+    "sha256": "16177FB98EFC573F1F2EC781491A057DF21AC38B001259803DE858FADE79345B",
+    "sha256_after": "16177FB98EFC573F1F2EC781491A057DF21AC38B001259803DE858FADE79345B",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\error_analysis\\true_negative.png",
+    "sha256": "BCE3581544C8B053FF3A2797B0FE475C1FE2FBCAEBDFB91E1C9BF63DEDBE6ECA",
+    "sha256_after": "BCE3581544C8B053FF3A2797B0FE475C1FE2FBCAEBDFB91E1C9BF63DEDBE6ECA",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\error_analysis\\true_positive.png",
+    "sha256": "F2252E68A27D10D7C946659DC8302D68C86580B81817141CD859493B9DE6F188",
+    "sha256_after": "F2252E68A27D10D7C946659DC8302D68C86580B81817141CD859493B9DE6F188",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\error_analysis\\tutorial\\\u4eba\u5de5\u68c0\u67e5\u8bb0\u5f55_\u5df2\u8865\u5168.csv",
+    "sha256": "6696D45A8C9B9F9CC66850572D430EBF96194A29C6A11F9EE8246461EC81A1C1",
+    "sha256_after": "6696D45A8C9B9F9CC66850572D430EBF96194A29C6A11F9EE8246461EC81A1C1",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\error_analysis\\tutorial\\\u4eba\u5de5\u68c0\u67e5\u8bb0\u5f55.csv",
+    "sha256": "61AE843C39BCDF0B383DBDE338A0CC1198F70B0B600E564CE8D1E08907C69EF6",
+    "sha256_after": "61AE843C39BCDF0B383DBDE338A0CC1198F70B0B600E564CE8D1E08907C69EF6",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\error_analysis\\tutorial\\false_negative_review.png",
+    "sha256": "EC29D08709FE7B21C63C2232E82996613BAB395A9C2C50D3E9F7E4862B0F518F",
+    "sha256_after": "EC29D08709FE7B21C63C2232E82996613BAB395A9C2C50D3E9F7E4862B0F518F",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\error_analysis\\tutorial\\false_positive_review.png",
+    "sha256": "ED12E55BB4A3AD27282C56D9F8CBBA1B50CA55C19083076986516C86CE087416",
+    "sha256_after": "ED12E55BB4A3AD27282C56D9F8CBBA1B50CA55C19083076986516C86CE087416",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\error_analysis\\tutorial\\manual_review.csv",
+    "sha256": "6A87D76914C716BF1B4EDBD668E185134E5B36FB8B229BDEF79AC865A7851540",
+    "sha256_after": "6A87D76914C716BF1B4EDBD668E185134E5B36FB8B229BDEF79AC865A7851540",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\error_analysis\\tutorial\\processor_evidence.json",
+    "sha256": "7C7F374D422EE35007F37E291678EBBE0E44F86AAE0DEA866DF3878B164E6902",
+    "sha256_after": "7C7F374D422EE35007F37E291678EBBE0E44F86AAE0DEA866DF3878B164E6902",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\error_analysis\\tutorial\\true_negative_review.png",
+    "sha256": "07DA89142FCC658DBD63B5270C10BB18AE5C5E27FEEC81505D77F82918395987",
+    "sha256_after": "07DA89142FCC658DBD63B5270C10BB18AE5C5E27FEEC81505D77F82918395987",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\error_analysis\\tutorial\\true_positive_review.png",
+    "sha256": "F3801445320CA4845E856A1A857F2ACC91A440A4C1285D97A797A508FB30C25B",
+    "sha256_after": "F3801445320CA4845E856A1A857F2ACC91A440A4C1285D97A797A508FB30C25B",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\error_analysis\\tutorial\\validation_000154_input_comparison.png",
+    "sha256": "16CB74D4F257B96C065133EAF52B5ACE560794231F13B3BEF66F651AA3E9B0A7",
+    "sha256_after": "16CB74D4F257B96C065133EAF52B5ACE560794231F13B3BEF66F651AA3E9B0A7",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\error_analysis\\tutorial\\validation_000377_input_comparison.png",
+    "sha256": "DC204C6FC95F6EC932FFE97FD88CBF0FF0B1DB8EA8382DD51ED0AC00505C16BF",
+    "sha256_after": "DC204C6FC95F6EC932FFE97FD88CBF0FF0B1DB8EA8382DD51ED0AC00505C16BF",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\error_analysis\\tutorial\\validation_000563_input_comparison.png",
+    "sha256": "9FAC0E3A9F132CB27DC1D38F1102A7DA23626EF86FE8D284369CE8E2B941261D",
+    "sha256_after": "9FAC0E3A9F132CB27DC1D38F1102A7DA23626EF86FE8D284369CE8E2B941261D",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\reeval\\confusion_matrix_validation.png",
+    "sha256": "0B84E23D3086F5594E6BE51D3F4409E073AB657A82898759AE5A4E9B02EAE0D6",
+    "sha256_after": "0B84E23D3086F5594E6BE51D3F4409E073AB657A82898759AE5A4E9B02EAE0D6",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\reeval\\metrics_validation.json",
+    "sha256": "110C39ED20633F625F6C4DEC2ED7C649557F117E71497EF489F9106539248FD2",
+    "sha256_after": "110C39ED20633F625F6C4DEC2ED7C649557F117E71497EF489F9106539248FD2",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\reeval\\predictions_validation.csv",
+    "sha256": "A8C1FE59B8314C1BADE16968D2442CB60D38693BD84585CE9AED4DA6320B4FC7",
+    "sha256_after": "A8C1FE59B8314C1BADE16968D2442CB60D38693BD84585CE9AED4DA6320B4FC7",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\checkpoints\\image\\20261001_clip_vitb32_seed42\\best.pt",
+    "sha256": "66FCCCC2C533BAB39A2C1F6138723F3E848745E141EC381D3258199F6FF3BE3F",
+    "sha256_after": "66FCCCC2C533BAB39A2C1F6138723F3E848745E141EC381D3258199F6FF3BE3F",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\checkpoints\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\best.pt",
+    "sha256": "413CC9E91D29E299BBC1358EE9BF4F88F004CE710FB605E63A1B18019D023A82",
+    "sha256_after": "413CC9E91D29E299BBC1358EE9BF4F88F004CE710FB605E63A1B18019D023A82",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\features\\clip_vitb32_pooler_zhihan_rtx3080\\meta.json",
+    "sha256": "BBA4E278803AC32E27CA8109DFBABDB3BB0E70059FC5D9D03B880BF727362CFE",
+    "sha256_after": "BBA4E278803AC32E27CA8109DFBABDB3BB0E70059FC5D9D03B880BF727362CFE",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\features\\clip_vitb32_pooler_zhihan_rtx3080\\train.pt",
+    "sha256": "76FAB25A3105AC56EF0D8B3A30E8C96ED5172FC145354E63364F295A257B1CFB",
+    "sha256_after": "76FAB25A3105AC56EF0D8B3A30E8C96ED5172FC145354E63364F295A257B1CFB",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\features\\clip_vitb32_pooler_zhihan_rtx3080\\validation.pt",
+    "sha256": "208A808DF9EAED2CC5F30429C87A1FA3CC2094FF92A8BE06A7E00BF8CB3675A7",
+    "sha256_after": "208A808DF9EAED2CC5F30429C87A1FA3CC2094FF92A8BE06A7E00BF8CB3675A7",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\review\\20261006_manual_review_readable\\\u4eba\u5de5\u68c0\u67e5\u8bb0\u5f55_\u6613\u8bfb\u7248.xlsx",
+    "sha256": "583F86C939E7EFC6E149919B7CC567D334FB5C5CB4F4646A7F0BAB7824718312",
+    "sha256_after": "583F86C939E7EFC6E149919B7CC567D334FB5C5CB4F4646A7F0BAB7824718312",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\review\\20261006_manual_review_readable\\\u4eba\u5de5\u68c0\u67e5\u8bb0\u5f55_\u6613\u8bfb\u7248.xlsx.inspect.ndjson",
+    "sha256": "17E49CEA66E7642610B9177CDFEC17D8375AF150EAB3C5D7F88233DA3AEB5BBA",
+    "sha256_after": "17E49CEA66E7642610B9177CDFEC17D8375AF150EAB3C5D7F88233DA3AEB5BBA",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\review\\20261006_manual_review_readable\\Manual_Review_English.csv",
+    "sha256": "CACE9B03F650A64A61A01F63CCDD564B7640BB211A4925B57F461565E1CF8CD7",
+    "sha256_after": "CACE9B03F650A64A61A01F63CCDD564B7640BB211A4925B57F461565E1CF8CD7",
+    "unchanged": true
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\review\\20261006_manual_review_readable\\Manual_Review_English.xlsx",
+    "sha256": null,
+    "verification": "not hashable before fixes: workbook open in another application; never written by this task"
+  },
+  {
+    "path": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\review\\20261006_manual_review_readable\\Manual_Review_English.xlsx.inspect.ndjson",
+    "sha256": "BC12B29FA6167FD915DB69442A538810C1BD4886F07D8035C216F33948D7355F",
+    "sha256_after": "BC12B29FA6167FD915DB69442A538810C1BD4886F07D8035C216F33948D7355F",
+    "unchanged": true
+  }
+]

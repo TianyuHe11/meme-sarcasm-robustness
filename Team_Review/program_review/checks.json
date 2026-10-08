@@ -1,0 +1,54 @@
+{
+  "existing_features_valid": true,
+  "complete_baseline": {
+    "model_name": "clip_vitb32_frozen",
+    "split": "validation",
+    "seed": 42,
+    "threshold": 0.5,
+    "macro_f1": 0.527606,
+    "accuracy": 0.626609,
+    "precision_0": 0.270642,
+    "recall_0": 0.36646,
+    "f1_0": 0.311346,
+    "precision_1": 0.787942,
+    "recall_1": 0.704461,
+    "f1_1": 0.743867,
+    "training_seconds": 2.73,
+    "validation_loss": 0.753035,
+    "best_epoch": 7
+  },
+  "checkpoint_reload_byte_identical": true,
+  "mismatch_still_exits_zero": true,
+  "rounding_boundary": {
+    "raw": 0.4999997913837433,
+    "exported": 0.5,
+    "predicted_label": 0,
+    "verifier_exit": 1
+  },
+  "smoke_overwrites_existing_cache": true,
+  "training_accepts_incomplete_caches": true,
+  "existing_run_silently_overwritten": true,
+  "existing_results": {
+    "20261001_clip_vitb32_seed42": {
+      "macro_f1": 0.5265794643780375,
+      "accuracy": 0.6251788268955651,
+      "precision_0": 0.2694063926940639,
+      "recall_0": 0.36645962732919257,
+      "f1_0": 0.3105263157894737,
+      "precision_1": 0.7875,
+      "recall_1": 0.7026022304832714,
+      "f1_1": 0.7426326129666012
+    },
+    "20261001_clip_vitb32_seed42_zhihan_rtx3080": {
+      "macro_f1": 0.5276060911287128,
+      "accuracy": 0.6266094420600858,
+      "precision_0": 0.2706422018348624,
+      "recall_0": 0.36645962732919257,
+      "f1_0": 0.3113456464379947,
+      "precision_1": 0.7879417879417879,
+      "recall_1": 0.7044609665427509,
+      "f1_1": 0.7438665358194309
+    }
+  },
+  "all_archive_original_files_unchanged": true
+}

@@ -1,0 +1,4 @@
+validation: Macro-F1 0.5276  Accuracy 0.6266  F1_0 0.3113  F1_1 0.7439
+confusion matrix [rows true 0/1, cols pred 0/1]: [[59, 102], [159, 379]]
+written to D:\CSCI 566\Project\meme-sarcasm-robustness\outputs\review\20261001_program_recheck\different
+reported Macro-F1 0.0000  vs  now 0.5276  ->  DIFFERENT (>0.01)

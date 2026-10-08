@@ -21,6 +21,8 @@ image -> CLIP processor (resize, center-crop 224, normalize)
 Confusion matrix (rows = true 0/1, columns = predicted 0/1): `[[59, 102], [160, 378]]`.
 Run id: `20261001_clip_vitb32_seed42`. Test split has **not** been scored (kept for the final evaluation).
 
+> **Shared GitHub repository:** start with the [current project README](../../README.md) and [reproduction guide](../../docs/Image_Reproduction.md). Review results in [Team_Review](../../Team_Review/README.md).
+
 ## 1. Environment (once)
 
 Python 3.12. From the repo root:
@@ -44,13 +46,12 @@ pip install -r requirements-lock.txt
 `requirements-lock.txt` picks the CUDA 12.8 torch build on Windows/Linux and the plain build on macOS.
 If it fails on your machine, install torch for your hardware first, then `pip install -r requirements.txt`.
 
-**macOS notes**
+**Hardware and verification scope**
 
-- **Apple Silicon (M1-M4) only.** Every pinned package has a macOS arm64 wheel (checked 2026-10-01).
-  Intel Macs cannot run this: the newest PyTorch for Intel macOS is 2.2.2. Use another machine, Colab, or CARC.
-- No Python 3.12 yet? `brew install python@3.12`, or the installer from python.org.
-- The code picks the device automatically: `cuda` -> `mps` (Apple GPU) -> `cpu`. Nothing to change.
-- Expect tiny numeric differences vs the Windows/CUDA run; the reproduction check allows 0.01 Macro-F1.
+The packaged locked environment was verified on Windows with an RTX 3080. The code also
+selects CPU or Apple MPS when available, but this handoff does not provide actual CPU/MPS
+execution evidence. For other hardware, follow `requirements.txt` and install an appropriate
+PyTorch build before the remaining dependencies. The 0.01 Macro-F1 tolerance is checked.
 
 Check the GPU (optional): `python -c "import torch; print(torch.__version__, torch.cuda.is_available())"`
 
@@ -70,19 +71,44 @@ export MEMOTION_DATA_DIR=/path/to/MMSoc_Memotion_exported          # macOS / Lin
 | step | command | expected | time (RTX 5090) |
 |---|---|---|---|
 | check data | `python -m scripts.verify_dataset` | `DATASET OK` | ~1-3 min |
-| cache CLIP features | `python -m src.image.extract_features` | 3 files, shapes (5593, 768) (699, 768) (700, 768) | ~30 s |
-| train head | `python -m src.image.train --run_id 20261001_clip_vitb32_seed42` | `best epoch 7`, validation Macro-F1 0.5266 | ~3 s |
-| check CSV format | `python -m scripts.verify_predictions outputs/image/20261001_clip_vitb32_seed42/predictions_validation.csv` | `PREDICTIONS OK` | seconds |
-| re-score checkpoint | `python -m src.image.evaluate --run_id 20261001_clip_vitb32_seed42` | `MATCH` | seconds |
-| error analysis | `python -m src.image.error_analysis --run_id 20261001_clip_vitb32_seed42` | 4 contact sheets + `summary.md` in `error_analysis/` | seconds |
+| cache CLIP features | `python -m src.image.extract_features` | Train/Validation files, shapes (5593, 768) (699, 768) | ~30 s |
+| train head | `python -m src.image.train --run_id YOUR_NEW_RUN_ID` | Reference best epoch 7; Macro-F1 within 0.01 of 0.526579 | ~3 s |
+| check CSV format | `python -m scripts.verify_predictions outputs/image/YOUR_NEW_RUN_ID/predictions_validation.csv` | `PREDICTIONS OK` | seconds |
+| re-score checkpoint | `python -m src.image.evaluate --run_id YOUR_NEW_RUN_ID` | `MATCH` | seconds |
+| error analysis | `python -m src.image.error_analysis --run_id YOUR_NEW_RUN_ID` | 4 contact sheets + `summary.md` in `error_analysis/` | seconds |
 
-The first run downloads CLIP (~605 MB) from Hugging Face. On an Apple Silicon Mac or CPU everything still works,
-just slower (feature extraction a few minutes). Commands are identical on Windows and macOS; only the way you set
-`MEMOTION_DATA_DIR` differs (section 2).
+The first run downloads the pinned CLIP weights from Hugging Face. The code selects CUDA,
+MPS or CPU when available. The repository retains the teammate's Mac reproduction record;
+the four-fix verification was run on Windows/RTX 3080. Record actual versions on other hardware.
+
+### Output and cache safety (October 6 update)
+
+Choose a new run ID for each training run. Training refuses existing output or checkpoint
+directories. Feature extraction also requires a new destination: it never updates a cache
+in place. Extract all needed splits together (`--splits train validation` by default; add
+`test` only when needed). Reuse an existing complete cache by passing `--features_dir` to
+training and evaluation. To rebuild features, choose a different `--out_dir`.
+
+`--limit N` defaults to `features/clip_vitb32_pooler_smoke_N`, separate from the full cache.
+Limited caches are diagnostic only. Training and evaluation require full split counts,
+the original dataset IDs/order and labels, finite features, matching dimensions and CLIP
+model/revision. New cache metadata includes a SHA-256 for each tensor file. Set
+`MEMOTION_DATA_DIR` or pass `--data_dir` so these checks can read dataset metadata.
+
+Validation evaluation requires the reported metrics, compares Macro-F1 with tolerance
+0.01, and returns a nonzero exit code on mismatch. `--reference_metrics` selects another
+reference; `--tolerance` changes the bound. Use a new `--out_dir` when reevaluation files
+already exist. The reproduction script additionally compares independent training with
+the original baseline and checks exact predictions after checkpoint reload.
+
+Prediction CSVs preserve inference precision rather than rounding probabilities to six
+decimals. When reading boundary probabilities in pandas, use `float_precision="round_trip"`.
+
+Regression tests (with the data path set): `python -m unittest discover -s tests -v`.
 
 ## 4. Outputs
 
-`outputs/image/<run_id>/` (git-ignored; share via Google Drive):
+`outputs/image/<run_id>/` (new runs are git-ignored; three selected snapshots are versioned):
 
 | file | content |
 |---|---|
@@ -95,26 +121,23 @@ just slower (feature extraction a few minutes). Commands are identical on Window
 | `error_analysis/` | written by `error_analysis.py`: four contact sheets, `examples.csv`, `summary.md` with observations |
 | `reeval/` | written by `evaluate.py` when re-scoring validation (never overwrites the run) |
 
-Checkpoint: `checkpoints/image/<run_id>/best.pt`. The 8.6 KB baseline head at
-`checkpoints/image/20261001_clip_vitb32_seed42/best.pt` is intentionally
-versioned in GitHub; larger or future checkpoints remain git-ignored and should
-be shared through the team Google Drive.
+Checkpoint: `checkpoints/image/<run_id>/best.pt` contains the classifier head only.
+The three archived heads are allow-listed; new checkpoints remain local.
 
 ## 5. Reproduction check (for the second group member)
 
 1. Follow sections 1-3 on your own machine.
 2. Pass if your validation Macro-F1 is within **0.01** of 0.5266. Exact equality is not expected
    across different hardware (GPU vs CPU vs Apple MPS give ~1e-4 differences in the features).
-3. To check the versioned checkpoint instead of retraining, run the `evaluate`
-   command; it reads `checkpoints/image/20261001_clip_vitb32_seed42/best.pt`
-   and prints `MATCH` or `DIFFERENT`.
+3. To check the shared checkpoint instead of retraining, put `best.pt` at
+   `checkpoints/image/20261001_clip_vitb32_seed42/best.pt` and run the `evaluate` command; it prints `MATCH` or `DIFFERENT` and exits nonzero for `DIFFERENT`. Use a fresh `--out_dir` if needed.
 4. Add a line to `docs/experiment_log.md` with your machine and result.
 
 ## 6. Files
 
 | file | role |
 |---|---|
-| `src/image/extract_features.py` | step 4: run frozen CLIP once, save `features/clip_vitb32_pooler/{train,validation,test}.pt` |
+| `src/image/extract_features.py` | step 4: run frozen CLIP once, save Train/Validation caches by default; Test is opt-in |
 | `src/image/model.py` | `ImageHead`: linear 768->2 (or 1-hidden-layer MLP if `head.hidden_dim > 0`) |
 | `src/image/train.py` | training loop, best-epoch selection, all README 6 outputs |
 | `src/image/error_analysis.py` | step 7: contact sheets of confident right/wrong examples + simple error-rate checks |
@@ -145,11 +168,11 @@ Known issues
 
 Open tasks before Oct 14
 
-- [x] Version the small image-head checkpoint at `checkpoints/image/20261001_clip_vitb32_seed42/best.pt`
-- [ ] Reproduction run by the second group member (section 5)
+- [x] Original small classifier checkpoint is versioned in the shared repository.
+- [x] Second-member reproduction: Zhihan Zhu, RTX 3080, Macro-F1 0.527606 (reference 0.526579; difference 0.001027).
 - [x] Error analysis: inspect confident mistakes and correct cases (step 7) -> `src/image/error_analysis.py`
-- [ ] Confirm with the multimodal group: image feature = 768-d `pooler_output` (see `docs/decisions.md`)
-- [ ] Push to the team GitHub repository (code only; data, features, checkpoints stay out)
+- [x] Shared decision D13 and the retained multimodal model specify 768-d `pooler_output`, separate L2 normalization and [text,image] fusion.
+- [ ] Merge the image-group update into the shared repository through a Pull Request.
 
 Optional, after the baseline
 

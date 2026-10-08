@@ -1,0 +1,11 @@
+  File "<string>", line 1
+    import sys,torch,torchvision,transformers; print(sys.version); print(torch.__version__,torchvision.__version__,transformers.__version__); print(CUDA:,torch.cuda.is_available()); print(torch.cuda.get_device_name(0) if torch.cuda.is_available() else CPU/MPS)
+                                                                                                                                                        ^
+SyntaxError: invalid syntax
+Step 01_environment failed; inspect its log.
+At D:\CSCI 566\Project\meme-sarcasm-robustness\scripts\reproduce_image.ps1:26 char:36
++ ... ($LASTEXITCODE -ne 0) { throw "Step $Name failed; inspect its log." }
++                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Step 01_environ...nspect its log.:String) [], RuntimeException
+    + FullyQualifiedErrorId : Step 01_environment failed; inspect its log.
+ 

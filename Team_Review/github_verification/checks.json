@@ -1,0 +1,17 @@
+{
+  "regression_tests": 15,
+  "checkpoint_replay": {
+    "rows": 699,
+    "macro_f1": 0.527606,
+    "accuracy": 0.626609,
+    "exact_csv_match": true,
+    "test_scored": false
+  },
+  "multimodal_source_preserved": true,
+  "original_mac_log_preserved": true,
+  "markdown_links_checked": 83,
+  "broken_markdown_links": 0,
+  "source_compile": "passed",
+  "credential_pattern_scan": "passed",
+  "dataset_features_full_encoders_uploaded": false
+}

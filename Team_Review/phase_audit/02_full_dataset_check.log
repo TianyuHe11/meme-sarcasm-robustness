@@ -1,0 +1,8 @@
+[train] rows=5593 labels={0: 1226, 1: 4367}
+  images unreadable: 0
+[validation] rows=699 labels={0: 161, 1: 538}
+  images unreadable: 0
+[test] rows=700 labels={0: 157, 1: 543}
+  images unreadable: 0
+DATASET OK
+

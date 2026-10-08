@@ -1,0 +1,255 @@
+{
+  "date": "2026-10-06",
+  "timezone": "America/Los_Angeles",
+  "scope": "Current local workspace; Phase 1 through October 14",
+  "checks": {
+    "dataset": {
+      "train": {
+        "rows": 5593,
+        "label_counts": {
+          "1": 4367,
+          "0": 1226
+        },
+        "ids_unique": true
+      },
+      "validation": {
+        "rows": 699,
+        "label_counts": {
+          "1": 538,
+          "0": 161
+        },
+        "ids_unique": true
+      },
+      "test": {
+        "rows": 700,
+        "label_counts": {
+          "1": 543,
+          "0": 157
+        },
+        "ids_unique": true
+      }
+    },
+    "split_ids_disjoint": true,
+    "dependency_lock_mismatches": [],
+    "features": {
+      "train": {
+        "shape": [
+          5593,
+          768
+        ],
+        "ids_and_labels_match": true,
+        "all_finite": true,
+        "sha256": "76fab25a3105ac56ef0d8b3a30e8c96ed5172fc145354e63364f295a257b1cfb"
+      },
+      "validation": {
+        "shape": [
+          699,
+          768
+        ],
+        "ids_and_labels_match": true,
+        "all_finite": true,
+        "sha256": "208a808df9eaed2cc5f30429c87a1fa3cc2094ff92a8be06a7e00bf8cb3675a7"
+      }
+    },
+    "test_feature_cache_exists": false,
+    "test_prediction_files": [],
+    "baseline_results": {
+      "20261001_clip_vitb32_seed42": {
+        "metrics": {
+          "model_name": "clip_vitb32_frozen",
+          "split": "validation",
+          "seed": 42,
+          "threshold": 0.5,
+          "macro_f1": 0.526579,
+          "accuracy": 0.625179,
+          "precision_0": 0.269406,
+          "recall_0": 0.36646,
+          "f1_0": 0.310526,
+          "precision_1": 0.7875,
+          "recall_1": 0.702602,
+          "f1_1": 0.742633,
+          "training_seconds": 3.05,
+          "validation_loss": 0.752806,
+          "best_epoch": 7
+        },
+        "confusion_matrix": [
+          [
+            59,
+            102
+          ],
+          [
+            160,
+            378
+          ]
+        ],
+        "all_six_core_outputs_present": true,
+        "checkpoint_present": true,
+        "best_epoch_verified": true,
+        "class_weights_train_only_verified": true
+      },
+      "20261001_clip_vitb32_seed42_zhihan_rtx3080": {
+        "metrics": {
+          "model_name": "clip_vitb32_frozen",
+          "split": "validation",
+          "seed": 42,
+          "threshold": 0.5,
+          "macro_f1": 0.527606,
+          "accuracy": 0.626609,
+          "precision_0": 0.270642,
+          "recall_0": 0.36646,
+          "f1_0": 0.311346,
+          "precision_1": 0.787942,
+          "recall_1": 0.704461,
+          "f1_1": 0.743867,
+          "training_seconds": 2.95,
+          "validation_loss": 0.753035,
+          "best_epoch": 7
+        },
+        "confusion_matrix": [
+          [
+            59,
+            102
+          ],
+          [
+            159,
+            379
+          ]
+        ],
+        "all_six_core_outputs_present": true,
+        "checkpoint_present": true,
+        "best_epoch_verified": true,
+        "class_weights_train_only_verified": true
+      }
+    },
+    "checkpoint_replay": {
+      "20261001_clip_vitb32_seed42": {
+        "device": "cuda",
+        "macro_f1": 0.5291617308898335,
+        "changed_predictions_vs_saved": 0,
+        "max_probability_difference_vs_saved_rounded_csv": 4.984970092269947e-07,
+        "replay_csv_byte_identical_to_saved": true
+      },
+      "20261001_clip_vitb32_seed42_zhihan_rtx3080": {
+        "device": "cuda",
+        "macro_f1": 0.5276060911287128,
+        "changed_predictions_vs_saved": 0,
+        "max_probability_difference_vs_saved_rounded_csv": 4.982032776323919e-07,
+        "replay_csv_byte_identical_to_saved": true
+      }
+    },
+    "reproduction": {
+      "independent_macro_f1_difference": 0.0010270000000000001,
+      "independent_within_0_01": true,
+      "shared_checkpoint_within_0_01": true
+    },
+    "independent_reproduction_in_experiment_log": false,
+    "git_metadata_present": false,
+    "text_files": [
+      "src\\text\\__init__.py"
+    ],
+    "multimodal_files": [
+      "src\\multimodal\\__init__.py"
+    ],
+    "text_output_runs": [],
+    "multimodal_output_runs": [],
+    "manual_review": {
+      "rows": 32,
+      "categories": {
+        "False positive": 8,
+        "False negative": 8,
+        "True positive": 8,
+        "True negative": 8
+      },
+      "predictions_match_local_run": true,
+      "uncertain_ids": [
+        "validation_000042",
+        "validation_000050",
+        "validation_000284"
+      ],
+      "human_label_disagreements": [
+        "validation_000562",
+        "validation_000589",
+        "validation_000412"
+      ]
+    },
+    "python_syntax_files_passed": [
+      "src\\__init__.py",
+      "src\\common\\data.py",
+      "src\\common\\labels.py",
+      "src\\common\\metrics.py",
+      "src\\common\\reproducibility.py",
+      "src\\common\\__init__.py",
+      "src\\image\\error_analysis.py",
+      "src\\image\\evaluate.py",
+      "src\\image\\extract_features.py",
+      "src\\image\\model.py",
+      "src\\image\\train.py",
+      "src\\image\\__init__.py",
+      "src\\multimodal\\__init__.py",
+      "src\\text\\__init__.py",
+      "scripts\\audit_local_reproduction.py",
+      "scripts\\prepare_error_review.py",
+      "scripts\\record_local_environment.py",
+      "scripts\\run_logged.py",
+      "scripts\\verify_dataset.py",
+      "scripts\\verify_predictions.py"
+    ],
+    "existing_baseline_outputs_and_checkpoints_unchanged": true,
+    "data_archive_sha256_confirmation": "No authoritative team dataset ZIP SHA-256 found in this workspace; local consistency is verified, source-version identity is not established by those checks alone."
+  },
+  "commands": [
+    {
+      "name": "01_dependency_check",
+      "command": [
+        "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "seconds": 1.56
+    },
+    {
+      "name": "02_full_dataset_check",
+      "command": [
+        "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\.venv\\Scripts\\python.exe",
+        "-m",
+        "scripts.verify_dataset",
+        "--data_dir",
+        "D:\\CSCI 566\\Project"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "seconds": 52.43
+    },
+    {
+      "name": "03_predictions_20261001_clip_vitb32_seed42",
+      "command": [
+        "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\.venv\\Scripts\\python.exe",
+        "-m",
+        "scripts.verify_predictions",
+        "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42\\predictions_validation.csv",
+        "--data_dir",
+        "D:\\CSCI 566\\Project"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "seconds": 1.52
+    },
+    {
+      "name": "03_predictions_20261001_clip_vitb32_seed42_zhihan_rtx3080",
+      "command": [
+        "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\.venv\\Scripts\\python.exe",
+        "-m",
+        "scripts.verify_predictions",
+        "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\image\\20261001_clip_vitb32_seed42_zhihan_rtx3080\\predictions_validation.csv",
+        "--data_dir",
+        "D:\\CSCI 566\\Project"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "seconds": 1.5
+    }
+  ]
+}

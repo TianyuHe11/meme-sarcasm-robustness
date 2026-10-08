@@ -1,0 +1,22 @@
+{
+  "command": [
+    "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\.venv\\Scripts\\python.exe",
+    "-m",
+    "scripts.verify_reproduction",
+    "--reference_metrics",
+    "outputs/image/20261006_code_fixes_validation_v2/metrics_validation.json",
+    "--candidate_metrics",
+    "outputs/image/20261006_code_fixes_validation_v2/reeval/metrics_validation.json",
+    "--tolerance",
+    "0",
+    "--reference_predictions",
+    "outputs/image/20261006_code_fixes_validation_v2/predictions_validation.csv",
+    "--candidate_predictions",
+    "outputs/image/20261006_code_fixes_validation_v2/reeval/predictions_validation.csv"
+  ],
+  "cwd": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness",
+  "started_utc": "2026-10-07T00:11:33.704862+00:00",
+  "finished_utc": "2026-10-07T00:11:35.165721+00:00",
+  "elapsed_seconds": 1.461,
+  "exit_code": 0
+}

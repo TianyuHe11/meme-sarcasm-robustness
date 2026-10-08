@@ -1,0 +1,4 @@
+reported Macro-F1 0.526579 vs now 0.529162; difference=0.002583, tolerance=0.01 -> MATCH
+validation: Macro-F1 0.5292  Accuracy 0.6266  F1_0 0.3150  F1_1 0.7434
+confusion matrix [rows true 0/1, cols pred 0/1]: [[60, 101], [160, 378]]
+written to outputs\reproduction\20261006_code_fixes_validation_v2\checkpoint_validation

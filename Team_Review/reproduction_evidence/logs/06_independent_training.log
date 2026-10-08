@@ -1,0 +1,38 @@
+device=cuda  train=(5593, 768)  validation=(699, 768)
+class weights (train only): w0=2.281  w1=0.640
+epoch   1  train_loss 0.7334  val_loss 0.7035  val_macroF1 0.4639  val_acc 0.4821  <- best so far, saved
+epoch   2  train_loss 0.6939  val_loss 0.7021  val_macroF1 0.4454  val_acc 0.4607
+epoch   3  train_loss 0.6723  val_loss 0.7182  val_macroF1 0.5164  val_acc 0.5880  <- best so far, saved
+epoch   4  train_loss 0.6624  val_loss 0.7733  val_macroF1 0.5188  val_acc 0.6967  <- best so far, saved
+epoch   5  train_loss 0.6589  val_loss 0.7341  val_macroF1 0.4567  val_acc 0.4764
+epoch   6  train_loss 0.6503  val_loss 0.7328  val_macroF1 0.4796  val_acc 0.5079
+epoch   7  train_loss 0.6441  val_loss 0.7530  val_macroF1 0.5276  val_acc 0.6266  <- best so far, saved
+epoch   8  train_loss 0.6418  val_loss 0.7433  val_macroF1 0.4846  val_acc 0.5293
+epoch   9  train_loss 0.6418  val_loss 0.7457  val_macroF1 0.4714  val_acc 0.5064
+epoch  10  train_loss 0.6380  val_loss 0.7510  val_macroF1 0.4869  val_acc 0.5265
+epoch  11  train_loss 0.6412  val_loss 0.7549  val_macroF1 0.4792  val_acc 0.5007
+epoch  12  train_loss 0.6400  val_loss 0.7737  val_macroF1 0.5206  val_acc 0.6066
+epoch  13  train_loss 0.6324  val_loss 0.7997  val_macroF1 0.5112  val_acc 0.5994
+epoch  14  train_loss 0.6287  val_loss 0.7669  val_macroF1 0.5052  val_acc 0.5851
+epoch  15  train_loss 0.6263  val_loss 0.7672  val_macroF1 0.4850  val_acc 0.5351
+epoch  16  train_loss 0.6256  val_loss 0.7714  val_macroF1 0.4279  val_acc 0.4363
+epoch  17  train_loss 0.6258  val_loss 0.7767  val_macroF1 0.4888  val_acc 0.5536
+epoch  18  train_loss 0.6205  val_loss 0.7758  val_macroF1 0.4914  val_acc 0.5322
+epoch  19  train_loss 0.6235  val_loss 0.7726  val_macroF1 0.4631  val_acc 0.4850
+epoch  20  train_loss 0.6213  val_loss 0.7951  val_macroF1 0.5121  val_acc 0.6137
+epoch  21  train_loss 0.6229  val_loss 0.7960  val_macroF1 0.4969  val_acc 0.5794
+epoch  22  train_loss 0.6206  val_loss 0.7760  val_macroF1 0.4794  val_acc 0.5050
+epoch  23  train_loss 0.6201  val_loss 0.7836  val_macroF1 0.4900  val_acc 0.5293
+epoch  24  train_loss 0.6175  val_loss 0.8190  val_macroF1 0.5041  val_acc 0.6023
+epoch  25  train_loss 0.6195  val_loss 0.7924  val_macroF1 0.4998  val_acc 0.5622
+epoch  26  train_loss 0.6192  val_loss 0.7854  val_macroF1 0.4807  val_acc 0.5093
+epoch  27  train_loss 0.6142  val_loss 0.7950  val_macroF1 0.5204  val_acc 0.5823
+epoch  28  train_loss 0.6192  val_loss 0.7948  val_macroF1 0.5081  val_acc 0.5951
+epoch  29  train_loss 0.6146  val_loss 0.7835  val_macroF1 0.5007  val_acc 0.5479
+epoch  30  train_loss 0.6189  val_loss 0.7890  val_macroF1 0.5244  val_acc 0.5737
+
+=== best epoch 7 ===
+validation  Macro-F1 0.5276  Accuracy 0.6266  F1_0 0.3113  F1_1 0.7439
+majority    Macro-F1 0.4349  Accuracy 0.7697
+confusion matrix [rows true 0/1, cols pred 0/1]: [[59, 102], [159, 379]]
+outputs -> outputs\image\20261001_clip_vitb32_seed42_zhihan_rtx3080    checkpoint -> checkpoints\image\20261001_clip_vitb32_seed42_zhihan_rtx3080\best.pt

@@ -1,0 +1,2 @@
+outputs/reproduction/20261001_zhihan_rtx3080/checkpoint_validation/predictions_validation.csv: 699 rows, split=validation, model=clip_vitb32_frozen
+PREDICTIONS OK

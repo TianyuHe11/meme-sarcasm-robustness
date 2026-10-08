@@ -1,0 +1,17 @@
+device=cuda  model=openai/clip-vit-base-patch32@3d74acf  feature=pooler_output
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 398/398 [00:00<00:00, 54619.41it/s]
+
+     train:   0%|          | 0/2 [00:00<?, ?it/s]
+     train:  50%|█████     | 1/2 [00:00<00:00,  1.89it/s]
+     train: 100%|██████████| 2/2 [00:00<00:00,  2.68it/s]
+     train: 100%|██████████| 2/2 [00:00<00:00,  2.52it/s]
+  saved features\clip_vitb32_pooler\train.pt  shape=(128, 768)  0.9s
+
+validation:   0%|          | 0/2 [00:00<?, ?it/s]
+validation:  50%|█████     | 1/2 [00:00<00:00,  2.81it/s]
+validation: 100%|██████████| 2/2 [00:00<00:00,  2.80it/s]
+validation: 100%|██████████| 2/2 [00:00<00:00,  2.80it/s]
+  saved features\clip_vitb32_pooler\validation.pt  shape=(128, 768)  0.7s
+done. meta -> features\clip_vitb32_pooler\meta.json

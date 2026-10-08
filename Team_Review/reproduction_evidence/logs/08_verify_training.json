@@ -1,0 +1,13 @@
+{
+  "command": [
+    "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\.venv\\Scripts\\python.exe",
+    "-m",
+    "scripts.verify_predictions",
+    "outputs/image/20261001_clip_vitb32_seed42_zhihan_rtx3080/predictions_validation.csv"
+  ],
+  "cwd": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness",
+  "started_utc": "2026-10-02T00:49:02.327232+00:00",
+  "finished_utc": "2026-10-02T00:49:03.846834+00:00",
+  "elapsed_seconds": 1.52,
+  "exit_code": 0
+}

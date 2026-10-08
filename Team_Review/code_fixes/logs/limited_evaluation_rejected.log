@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\CSCI 566\Project\meme-sarcasm-robustness\src\image\evaluate.py", line 92, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "D:\CSCI 566\Project\meme-sarcasm-robustness\src\image\evaluate.py", line 61, in main
+    ids, x, y = load_features(Path(args.features_dir), args.split, cfg, args.data_dir)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CSCI 566\Project\meme-sarcasm-robustness\src\image\cache.py", line 21, in load_features
+    raise ValueError("Smoke/limited caches cannot be used for formal training or evaluation.")
+ValueError: Smoke/limited caches cannot be used for formal training or evaluation.

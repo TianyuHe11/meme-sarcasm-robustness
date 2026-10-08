@@ -1,0 +1,33 @@
+group,sample_id,true_label,predicted_label,probability_1,width,height,h_over_w,kept_by_crop,text_input
+false_positive,validation_000154,0,1,0.898464,275,205,0.745,0.745,BEFORE MY CUP OF COFFEE
+false_positive,validation_000489,0,1,0.892076,720,864,1.2,0.833,WHEN YOU SKIPPED ALL THE MARVEL MOVIES facebook.com/kaatupoochi007 AND DIRECTLY WATCHING AVENGERS ENDGAME
+false_positive,validation_000624,0,1,0.889588,640,711,1.111,0.9,"Me: I hate country music Dolly Parton: ""Jolene..."" Me:"
+false_positive,validation_000563,0,1,0.881885,500,528,1.056,0.947,I am Hungary May be you should Czech the fridge I am Russian to the kitchen Is there any Turkey We have but its covered with a layer of Greece Eww  there is Norway you can eat that SMJBUZZ.com THE BIG BANG THEORY
+false_positive,validation_000400,0,1,0.878807,561,312,0.556,0.556,WHEN YOU HAVE THAT TEAM AND YOU KNOW YOU'RE GOING TO HAVE A GOOD SHIFT MEMEFUL.COM
+false_positive,validation_000167,0,1,0.867593,469,469,1.0,1.0,GOES TO COLLEGE FOR COMPUTER TECHNOLOGY ENDS UP ASKING SRIHOW EXIT imgflip.com
+false_positive,validation_000331,0,1,0.865352,405,290,0.716,0.716,STOP THE RACISM.. WE WERE ALL WHITE ONCE...
+false_positive,validation_000693,0,1,0.854154,700,801,1.144,0.874,"When a guy gives you a compliment and asks if he can talk to you real quick & you say ""no thank u"" & they say ok have a great day miss boredpanda.com"
+false_negative,validation_000136,1,0,0.121377,500,742,1.484,0.674,VOD 10 BOB BAGUE OOOOOO Liam Gallagher meets some young fans in Dublin and then finds out that they don't have tickets for his gig... ma @charlielightening
+false_negative,validation_000377,1,0,0.186084,500,750,1.5,0.667,IF I MADE THE BIG BANG THEORY IT WOULDNT BE A COMEDY! imgflip.com
+false_negative,validation_000652,1,0,0.196085,500,521,1.042,0.96,Leonardo DiCaprio at age 19 and age 39 Looks like someone had a taste from Morgan Freeman's fountain of youth.
+false_negative,validation_000500,1,0,0.197085,416,182,0.438,0.438,NO ONE HIDES FROM
+false_negative,validation_000091,1,0,0.206235,450,561,1.247,0.802,MOAB-MOTHER OF ALL BOMBS joelljerrett MOAB DATH DID YOU JUST ASSUME THE GENDER OF THAT BOMB?
+false_negative,validation_000371,1,0,0.217784,650,445,0.685,0.685,EXCUSE ME  DID YOU SEE MY FATHER? memecenter.com MemeCenter
+false_negative,validation_000484,1,0,0.245633,560,315,0.562,0.562,IS FACEBOOK TRAINING THEIR FACE RECOGNITION FROM THE 10 YEAR CHALLENGE? Let's Get Some Facts About This Viral Challenge by Amanda Blain AMANDA LAIN
+false_negative,validation_000354,1,0,0.252634,400,400,1.0,1.0,HI IM LIAM IM DRUNK memegenerator.net
+true_positive,validation_000119,1,1,0.909891,500,500,1.0,1.0,"When you say ""it's ok don't cry"" but they start having an emotional breakdown anyway & you end up stuck cause your not the comforting type"
+true_positive,validation_000042,1,1,0.906355,314,500,1.592,0.628,"DUCKY WILCOX YOU'RE WELCOME! 101 Favorite Internet ""Thanks Obama"" memes"
+true_positive,validation_000435,1,1,0.896145,690,443,0.642,0.642,I'M TOO BUSY TO SPEAK PLAYING POKEMON GO WITH DONALD TRUMP imgflip.com
+true_positive,validation_000680,1,1,0.889375,290,290,1.0,1.0,feels polite on the inside acts impolite quickmeme.com
+true_positive,validation_000050,1,1,0.883438,500,566,1.132,0.883,waiting on the coffee to brew like... @coffee_memes gene wilder IS GENIUS.
+true_positive,validation_000286,1,1,0.881215,500,601,1.202,0.832,The real reason Gene Wilder wanted a black Charlie to be casted I WANT A CHOCOLATE BOY TO RUN MY CHOCOLATE FACTOR The Chocolate Factory
+true_positive,validation_000562,1,1,0.875289,500,654,1.308,0.765,"31-45/')"" I tried including Taylor Swift in the mix 16/thebigbang theory 8x13 sal(k31) 2705< => 40 but turns out I love her We're on the same page Sheldon tbbt thebigbangtheory"
+true_positive,validation_000589,1,1,0.861437,1728,910,0.527,0.527,"When she starts talkin bout ""we"" a lot and ur tryna figure out when she started taking french"
+true_negative,validation_000299,0,0,0.12821,269,187,0.695,0.695,SMASH THAT LIKE BUTTON FOR ULTRA RARE GOLDEN PEPE
+true_negative,validation_000132,0,0,0.20578,610,340,0.557,0.557,REMEMBER ME? MY NAME IS 2016 made on imgur
+true_negative,validation_000284,0,0,0.23834,650,433,0.666,0.666,T'LL HAVE YOU KNOW IVE BEAN USING MY INTELLECT TO MAKE THESE POST mamegenerator.com
+true_negative,validation_000016,0,0,0.245472,480,360,0.75,0.75,YOU KNOW WE ARE GETTING OLD WHEN JIM CARREY LOOKS LIKE JEFF BRIDGES
+true_negative,validation_000412,0,0,0.258052,625,468,0.749,0.749,JOINS THE MILITARY GETS KITCHEN DUTY quickmeme.com
+true_negative,validation_000352,0,0,0.300369,1048,918,0.876,0.876,Is this a cat or a snail?
+true_negative,validation_000601,0,0,0.320964,320,400,1.25,0.8,CHUCK NORRIS DOESNT SMOKE CIGARS HE SMOKES SMOKE GRENADES memecrunch.com
+true_negative,validation_000123,0,0,0.332118,680,583,0.857,0.857,НАНАНА GREAT POST! WELL MEME'D MY FRIEND!

@@ -20,3 +20,6 @@ Each group appends its own entries; shared ones affect everyone.
 | D11 | Reproduction passes if validation Macro-F1 differs by <= 0.01 | CPU / CUDA / MPS give ~1e-4 feature differences, so exact equality is not expected | all |
 | D12 | Shared metric code in `src/common/metrics.py`; format check in `scripts/verify_predictions.py` | one implementation for the three groups (README 9.5) | all |
 | D13 | Multimodal baseline uses normalized DistilBERT first-token feature (768-d) and the image group's normalized CLIP `pooler_output` (768-d), concatenated to 1536-d before a `1536 -> 512 -> 2` MLP | matches the fixed README model revisions, preserves both modality representations, and confirms the image/multimodal interface | image, multimodal |
+| D14 | New run IDs and extraction destinations are required; full caches are validated against dataset IDs, labels and encoder metadata | Prevent result overwrites and partial-cache training | image |
+| D15 | Reproduction outside the 0.01 Macro-F1 tolerance exits nonzero; checkpoint reload checks exact predictions | Automated workflows must propagate comparison failures | image |
+| D16 | Prediction CSV probabilities retain inference precision; pandas readers use round-trip parsing | Preserve agreement with the fixed 0.5 threshold | all |

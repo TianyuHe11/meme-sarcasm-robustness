@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\.venv\\Scripts\\python.exe",
+    "-m",
+    "src.image.train",
+    "--features_dir",
+    "features/clip_vitb32_pooler_zhihan_rtx3080",
+    "--run_id",
+    "20261001_clip_vitb32_seed42_zhihan_rtx3080"
+  ],
+  "cwd": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness",
+  "started_utc": "2026-10-02T00:48:28.034950+00:00",
+  "finished_utc": "2026-10-02T00:48:37.792641+00:00",
+  "elapsed_seconds": 9.758,
+  "exit_code": 0
+}

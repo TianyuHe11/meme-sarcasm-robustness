@@ -46,3 +46,19 @@ runs/
 # Generated experiment artifacts
 outputs/**
 !outputs/.gitkeep
+
+# Selected image-group review evidence and tiny classifier heads.
+!Team_Review/**/best.pt
+!checkpoints/image/20261001_clip_vitb32_seed42_zhihan_rtx3080/
+!checkpoints/image/20261001_clip_vitb32_seed42_zhihan_rtx3080/best.pt
+!checkpoints/image/20261006_code_fixes_validation_v2/
+!checkpoints/image/20261006_code_fixes_validation_v2/best.pt
+
+# Fixed snapshots only; newly generated experiments stay ignored.
+!outputs/image/
+!outputs/image/20261001_clip_vitb32_seed42/
+!outputs/image/20261001_clip_vitb32_seed42/**
+!outputs/image/20261001_clip_vitb32_seed42_zhihan_rtx3080/
+!outputs/image/20261001_clip_vitb32_seed42_zhihan_rtx3080/**
+!outputs/image/20261006_code_fixes_validation_v2/
+!outputs/image/20261006_code_fixes_validation_v2/**

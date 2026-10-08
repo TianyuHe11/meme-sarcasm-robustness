@@ -1,0 +1,4 @@
+reported Macro-F1 0.527606 vs now 0.527606; difference=0.000000, tolerance=0 -> MATCH
+validation: Macro-F1 0.5276  Accuracy 0.6266  F1_0 0.3113  F1_1 0.7439
+confusion matrix [rows true 0/1, cols pred 0/1]: [[59, 102], [159, 379]]
+written to D:\CSCI 566\Project\.review_csv_work\github_integration_20261007\checkpoint_replay

@@ -1,0 +1,19 @@
+{
+  "command": [
+    "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\.venv\\Scripts\\python.exe",
+    "-m",
+    "src.image.extract_features",
+    "--out_dir",
+    "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\outputs\\review\\20261006_code_fixes\\real_smoke_cache",
+    "--limit",
+    "3",
+    "--splits",
+    "train",
+    "validation"
+  ],
+  "cwd": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness",
+  "started_utc": "2026-10-07T00:12:38.625863+00:00",
+  "finished_utc": "2026-10-07T00:12:46.468486+00:00",
+  "elapsed_seconds": 7.843,
+  "exit_code": 0
+}

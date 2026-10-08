@@ -1,0 +1,232 @@
+3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]
+2.11.0+cu128 0.26.0+cu128 5.18.0
+CUDA: True
+NVIDIA GeForce RTX 3080
+annotated-doc==0.0.5
+anyio==4.15.1
+certifi==2026.7.22
+click==8.5.0
+cloudpickle==3.1.2
+colorama==0.4.6
+contourpy==1.4.0
+cycler==0.12.1
+filelock==3.32.3
+fonttools==4.66.1
+fsspec==2026.7.0
+h11==0.16.0
+hf-xet==1.6.0
+httpcore==1.0.9
+httpx==0.28.1
+huggingface_hub==1.33.0
+idna==3.20
+Jinja2==3.1.6
+joblib==1.6.0
+kiwisolver==1.5.1
+markdown-it-py==4.2.0
+MarkupSafe==3.0.3
+matplotlib==3.11.2
+mdurl==0.1.2
+mpmath==1.3.0
+narwhals==2.26.0
+networkx==3.6.1
+numpy==2.5.2
+packaging==26.3
+pandas==3.0.6
+pillow==12.3.0
+Pygments==2.21.0
+pyparsing==3.3.3
+python-dateutil==2.9.0.post0
+PyYAML==6.0.3
+regex==2026.9.29
+rich==15.0.0
+safetensors==0.8.0
+scikit-learn==1.9.1
+scipy==1.18.1
+setuptools==78.1.0
+shellingham==1.5.4
+six==1.17.0
+sympy==1.14.0
+threadpoolctl==3.7.0
+tokenizers==0.23.2
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+tqdm==4.70.1
+transformers==5.18.0
+typer==0.27.2
+typing_extensions==4.16.0
+tzdata==2026.4
+[train] rows=5593 labels={0: 1226, 1: 4367}
+  images unreadable: 0
+[validation] rows=699 labels={0: 161, 1: 538}
+  images unreadable: 0
+[test] rows=700 labels={0: 157, 1: 543}
+  images unreadable: 0
+DATASET OK
+device=cuda  model=openai/clip-vit-base-patch32@3d74acf  feature=pooler_output
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 398/398 [00:00<00:00, 46390.98it/s]
+
+     train:   0%|          | 0/88 [00:00<?, ?it/s]
+     train:   1%|          | 1/88 [00:00<00:55,  1.57it/s]
+     train:   2%|▏         | 2/88 [00:00<00:35,  2.41it/s]
+     train:   3%|▎         | 3/88 [00:01<00:34,  2.49it/s]
+     train:   5%|▍         | 4/88 [00:01<00:32,  2.56it/s]
+     train:   6%|▌         | 5/88 [00:02<00:31,  2.67it/s]
+     train:   7%|▋         | 6/88 [00:02<00:29,  2.80it/s]
+     train:   8%|▊         | 7/88 [00:02<00:28,  2.88it/s]
+     train:   9%|▉         | 8/88 [00:03<00:27,  2.86it/s]
+     train:  10%|█         | 9/88 [00:03<00:26,  2.97it/s]
+     train:  11%|█▏        | 10/88 [00:03<00:26,  2.95it/s]
+     train:  12%|█▎        | 11/88 [00:04<00:26,  2.92it/s]
+     train:  14%|█▎        | 12/88 [00:04<00:26,  2.87it/s]
+     train:  15%|█▍        | 13/88 [00:04<00:27,  2.71it/s]
+     train:  16%|█▌        | 14/88 [00:05<00:28,  2.56it/s]
+     train:  17%|█▋        | 15/88 [00:05<00:28,  2.58it/s]
+     train:  18%|█▊        | 16/88 [00:06<00:28,  2.55it/s]
+     train:  19%|█▉        | 17/88 [00:06<00:29,  2.37it/s]
+     train:  20%|██        | 18/88 [00:06<00:28,  2.49it/s]
+     train:  22%|██▏       | 19/88 [00:07<00:30,  2.26it/s]
+     train:  23%|██▎       | 20/88 [00:07<00:28,  2.36it/s]
+     train:  24%|██▍       | 21/88 [00:08<00:27,  2.42it/s]
+     train:  25%|██▌       | 22/88 [00:08<00:26,  2.46it/s]
+     train:  26%|██▌       | 23/88 [00:08<00:25,  2.54it/s]
+     train:  27%|██▋       | 24/88 [00:09<00:23,  2.67it/s]
+     train:  28%|██▊       | 25/88 [00:09<00:23,  2.72it/s]
+     train:  30%|██▉       | 26/88 [00:10<00:24,  2.49it/s]
+     train:  31%|███       | 27/88 [00:10<00:22,  2.67it/s]
+     train:  32%|███▏      | 28/88 [00:10<00:22,  2.67it/s]
+     train:  33%|███▎      | 29/88 [00:11<00:21,  2.81it/s]
+     train:  34%|███▍      | 30/88 [00:11<00:20,  2.84it/s]
+     train:  35%|███▌      | 31/88 [00:11<00:21,  2.71it/s]
+     train:  36%|███▋      | 32/88 [00:12<00:19,  2.80it/s]
+     train:  38%|███▊      | 33/88 [00:12<00:20,  2.75it/s]
+     train:  39%|███▊      | 34/88 [00:12<00:18,  2.85it/s]
+     train:  40%|███▉      | 35/88 [00:13<00:20,  2.58it/s]
+     train:  41%|████      | 36/88 [00:13<00:19,  2.63it/s]
+     train:  42%|████▏     | 37/88 [00:14<00:18,  2.72it/s]
+     train:  43%|████▎     | 38/88 [00:14<00:18,  2.70it/s]
+     train:  44%|████▍     | 39/88 [00:14<00:17,  2.77it/s]
+     train:  45%|████▌     | 40/88 [00:15<00:18,  2.66it/s]
+     train:  47%|████▋     | 41/88 [00:15<00:24,  1.96it/s]
+     train:  48%|████▊     | 42/88 [00:16<00:22,  2.07it/s]
+     train:  49%|████▉     | 43/88 [00:16<00:20,  2.19it/s]
+     train:  50%|█████     | 44/88 [00:17<00:19,  2.30it/s]
+     train:  51%|█████     | 45/88 [00:17<00:18,  2.36it/s]
+     train:  52%|█████▏    | 46/88 [00:17<00:17,  2.40it/s]
+     train:  53%|█████▎    | 47/88 [00:18<00:17,  2.40it/s]
+     train:  55%|█████▍    | 48/88 [00:18<00:16,  2.36it/s]
+     train:  56%|█████▌    | 49/88 [00:19<00:15,  2.46it/s]
+     train:  57%|█████▋    | 50/88 [00:19<00:15,  2.50it/s]
+     train:  58%|█████▊    | 51/88 [00:20<00:15,  2.47it/s]
+     train:  59%|█████▉    | 52/88 [00:20<00:14,  2.44it/s]
+     train:  60%|██████    | 53/88 [00:20<00:14,  2.48it/s]
+     train:  61%|██████▏   | 54/88 [00:21<00:13,  2.56it/s]
+     train:  62%|██████▎   | 55/88 [00:21<00:12,  2.68it/s]
+     train:  64%|██████▎   | 56/88 [00:21<00:12,  2.60it/s]
+     train:  65%|██████▍   | 57/88 [00:22<00:12,  2.52it/s]
+     train:  66%|██████▌   | 58/88 [00:22<00:12,  2.49it/s]
+     train:  67%|██████▋   | 59/88 [00:23<00:11,  2.51it/s]
+     train:  68%|██████▊   | 60/88 [00:23<00:11,  2.53it/s]
+     train:  69%|██████▉   | 61/88 [00:23<00:11,  2.43it/s]
+     train:  70%|███████   | 62/88 [00:24<00:10,  2.49it/s]
+     train:  72%|███████▏  | 63/88 [00:24<00:10,  2.43it/s]
+     train:  73%|███████▎  | 64/88 [00:25<00:10,  2.39it/s]
+     train:  74%|███████▍  | 65/88 [00:25<00:09,  2.42it/s]
+     train:  75%|███████▌  | 66/88 [00:26<00:09,  2.37it/s]
+     train:  76%|███████▌  | 67/88 [00:26<00:08,  2.37it/s]
+     train:  77%|███████▋  | 68/88 [00:26<00:08,  2.50it/s]
+     train:  78%|███████▊  | 69/88 [00:27<00:07,  2.56it/s]
+     train:  80%|███████▉  | 70/88 [00:27<00:07,  2.56it/s]
+     train:  81%|████████  | 71/88 [00:27<00:06,  2.65it/s]
+     train:  82%|████████▏ | 72/88 [00:28<00:05,  2.71it/s]
+     train:  83%|████████▎ | 73/88 [00:28<00:05,  2.62it/s]
+     train:  84%|████████▍ | 74/88 [00:29<00:05,  2.62it/s]
+     train:  85%|████████▌ | 75/88 [00:29<00:05,  2.59it/s]
+     train:  86%|████████▋ | 76/88 [00:29<00:04,  2.67it/s]
+     train:  88%|████████▊ | 77/88 [00:30<00:04,  2.69it/s]
+     train:  89%|████████▊ | 78/88 [00:30<00:03,  2.70it/s]
+     train:  90%|████████▉ | 79/88 [00:30<00:03,  2.73it/s]
+     train:  91%|█████████ | 80/88 [00:31<00:03,  2.66it/s]
+     train:  92%|█████████▏| 81/88 [00:31<00:02,  2.62it/s]
+     train:  93%|█████████▎| 82/88 [00:32<00:02,  2.74it/s]
+     train:  94%|█████████▍| 83/88 [00:32<00:01,  2.66it/s]
+     train:  95%|█████████▌| 84/88 [00:32<00:01,  2.60it/s]
+     train:  97%|█████████▋| 85/88 [00:33<00:01,  2.62it/s]
+     train:  98%|█████████▊| 86/88 [00:33<00:00,  2.66it/s]
+     train:  99%|█████████▉| 87/88 [00:34<00:00,  2.60it/s]
+     train: 100%|██████████| 88/88 [00:34<00:00,  3.11it/s]
+     train: 100%|██████████| 88/88 [00:34<00:00,  2.58it/s]
+  saved features\20261006_code_fixes_validation_v2\train.pt  shape=(5593, 768)  34.3s
+
+validation:   0%|          | 0/11 [00:00<?, ?it/s]
+validation:   9%|▉         | 1/11 [00:00<00:03,  2.69it/s]
+validation:  18%|█▊        | 2/11 [00:00<00:03,  2.54it/s]
+validation:  27%|██▋       | 3/11 [00:01<00:02,  2.70it/s]
+validation:  36%|███▋      | 4/11 [00:01<00:02,  2.54it/s]
+validation:  45%|████▌     | 5/11 [00:01<00:02,  2.51it/s]
+validation:  55%|█████▍    | 6/11 [00:02<00:01,  2.60it/s]
+validation:  64%|██████▎   | 7/11 [00:02<00:01,  2.58it/s]
+validation:  73%|███████▎  | 8/11 [00:03<00:01,  2.54it/s]
+validation:  82%|████████▏ | 9/11 [00:03<00:00,  2.53it/s]
+validation:  91%|█████████ | 10/11 [00:03<00:00,  2.40it/s]
+validation: 100%|██████████| 11/11 [00:04<00:00,  2.57it/s]
+validation: 100%|██████████| 11/11 [00:04<00:00,  2.55it/s]
+  saved features\20261006_code_fixes_validation_v2\validation.pt  shape=(699, 768)  4.3s
+done. meta -> features\20261006_code_fixes_validation_v2\meta.json
+reported Macro-F1 0.526579 vs now 0.529162; difference=0.002583, tolerance=0.01 -> MATCH
+validation: Macro-F1 0.5292  Accuracy 0.6266  F1_0 0.3150  F1_1 0.7434
+confusion matrix [rows true 0/1, cols pred 0/1]: [[60, 101], [160, 378]]
+written to outputs\reproduction\20261006_code_fixes_validation_v2\checkpoint_validation
+device=cuda  train=(5593, 768)  validation=(699, 768)
+class weights (train only): w0=2.281  w1=0.640
+epoch   1  train_loss 0.7334  val_loss 0.7035  val_macroF1 0.4639  val_acc 0.4821  <- best so far, saved
+epoch   2  train_loss 0.6939  val_loss 0.7021  val_macroF1 0.4454  val_acc 0.4607
+epoch   3  train_loss 0.6723  val_loss 0.7182  val_macroF1 0.5164  val_acc 0.5880  <- best so far, saved
+epoch   4  train_loss 0.6624  val_loss 0.7733  val_macroF1 0.5188  val_acc 0.6967  <- best so far, saved
+epoch   5  train_loss 0.6589  val_loss 0.7341  val_macroF1 0.4567  val_acc 0.4764
+epoch   6  train_loss 0.6503  val_loss 0.7328  val_macroF1 0.4796  val_acc 0.5079
+epoch   7  train_loss 0.6441  val_loss 0.7530  val_macroF1 0.5276  val_acc 0.6266  <- best so far, saved
+epoch   8  train_loss 0.6418  val_loss 0.7433  val_macroF1 0.4846  val_acc 0.5293
+epoch   9  train_loss 0.6418  val_loss 0.7457  val_macroF1 0.4714  val_acc 0.5064
+epoch  10  train_loss 0.6380  val_loss 0.7510  val_macroF1 0.4869  val_acc 0.5265
+epoch  11  train_loss 0.6412  val_loss 0.7549  val_macroF1 0.4792  val_acc 0.5007
+epoch  12  train_loss 0.6400  val_loss 0.7737  val_macroF1 0.5206  val_acc 0.6066
+epoch  13  train_loss 0.6324  val_loss 0.7997  val_macroF1 0.5112  val_acc 0.5994
+epoch  14  train_loss 0.6287  val_loss 0.7669  val_macroF1 0.5052  val_acc 0.5851
+epoch  15  train_loss 0.6263  val_loss 0.7672  val_macroF1 0.4850  val_acc 0.5351
+epoch  16  train_loss 0.6256  val_loss 0.7714  val_macroF1 0.4279  val_acc 0.4363
+epoch  17  train_loss 0.6258  val_loss 0.7767  val_macroF1 0.4888  val_acc 0.5536
+epoch  18  train_loss 0.6205  val_loss 0.7758  val_macroF1 0.4914  val_acc 0.5322
+epoch  19  train_loss 0.6235  val_loss 0.7726  val_macroF1 0.4631  val_acc 0.4850
+epoch  20  train_loss 0.6213  val_loss 0.7951  val_macroF1 0.5121  val_acc 0.6137
+epoch  21  train_loss 0.6229  val_loss 0.7960  val_macroF1 0.4969  val_acc 0.5794
+epoch  22  train_loss 0.6206  val_loss 0.7760  val_macroF1 0.4794  val_acc 0.5050
+epoch  23  train_loss 0.6201  val_loss 0.7836  val_macroF1 0.4900  val_acc 0.5293
+epoch  24  train_loss 0.6175  val_loss 0.8190  val_macroF1 0.5041  val_acc 0.6023
+epoch  25  train_loss 0.6195  val_loss 0.7924  val_macroF1 0.4998  val_acc 0.5622
+epoch  26  train_loss 0.6192  val_loss 0.7854  val_macroF1 0.4807  val_acc 0.5093
+epoch  27  train_loss 0.6142  val_loss 0.7950  val_macroF1 0.5204  val_acc 0.5823
+epoch  28  train_loss 0.6192  val_loss 0.7948  val_macroF1 0.5081  val_acc 0.5951
+epoch  29  train_loss 0.6146  val_loss 0.7835  val_macroF1 0.5007  val_acc 0.5479
+epoch  30  train_loss 0.6189  val_loss 0.7890  val_macroF1 0.5244  val_acc 0.5737
+
+=== best epoch 7 ===
+validation  Macro-F1 0.5276  Accuracy 0.6266  F1_0 0.3113  F1_1 0.7439
+majority    Macro-F1 0.4349  Accuracy 0.7697
+confusion matrix [rows true 0/1, cols pred 0/1]: [[59, 102], [159, 379]]
+outputs -> outputs\image\20261006_code_fixes_validation_v2    checkpoint -> checkpoints\image\20261006_code_fixes_validation_v2\best.pt
+outputs/reproduction/20261006_code_fixes_validation_v2/checkpoint_validation/predictions_validation.csv: 699 rows, split=validation, model=clip_vitb32_frozen
+PREDICTIONS OK
+outputs/image/20261006_code_fixes_validation_v2/predictions_validation.csv: 699 rows, split=validation, model=clip_vitb32_frozen
+PREDICTIONS OK
+reported Macro-F1 0.527606 vs now 0.527606; difference=0.000000, tolerance=0.01 -> MATCH
+validation: Macro-F1 0.5276  Accuracy 0.6266  F1_0 0.3113  F1_1 0.7439
+confusion matrix [rows true 0/1, cols pred 0/1]: [[59, 102], [159, 379]]
+written to outputs\image\20261006_code_fixes_validation_v2\reeval
+reported Macro-F1 0.526579 vs now 0.527606; difference=0.001027, tolerance=0.01 -> MATCH
+REPRODUCTION OK
+reported Macro-F1 0.527606 vs now 0.527606; difference=0.000000, tolerance=0 -> MATCH
+Checkpoint reload predictions -> IDENTICAL
+REPRODUCTION OK
+Finished. Results: outputs/image/20261006_code_fixes_validation_v2 ; evidence: outputs/reproduction/20261006_code_fixes_validation_v2

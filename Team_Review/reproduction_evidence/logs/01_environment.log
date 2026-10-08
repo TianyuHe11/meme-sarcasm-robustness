@@ -1,0 +1,39 @@
+{
+  "recorded_utc": "2026-10-02T00:45:28.950657+00:00",
+  "experiment_date_local": "2026-10-01",
+  "timezone": "America/Los_Angeles",
+  "operator": "Zhihan Zhu, executed with agent assistance",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "machine": "AMD64",
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "transformers": "5.18.0",
+    "numpy": "2.5.2",
+    "pandas": "3.0.6",
+    "pillow": "12.3.0",
+    "scikit-learn": "1.9.1",
+    "huggingface-hub": "1.33.0"
+  },
+  "torch_cuda_build": "12.8",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "gpu_memory_bytes": 10736893952,
+  "gpu_compute_capability": [
+    8,
+    6
+  ],
+  "nvidia_smi": "name, memory.total [MiB], driver_version\nNVIDIA GeForce RTX 3080, 10240 MiB, 617.14",
+  "cuda_matmul_smoke_test": "passed",
+  "source_archive": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness_for_mac(1).zip",
+  "source_archive_sha256": "3f9559ba80d121ed3ca317f89636bd8a9fe21bcf529340b465fe7779033d4094",
+  "original_files_unchanged_at_start": true,
+  "dataset_metadata_sha256": {
+    "train": "dbb4908d159e0560c97cd5670e6f8a4870d6f8e4dce2ec018169f9acf85cc0b9",
+    "validation": "bd4f211eefaf5af8ea49c7b815bad5eae469f4e27d6d9d967121d7b9c875414c",
+    "test": "64943eb343381fd4fc326e1028d3a4e5da7fdef82f646ded203787ee4100f165"
+  },
+  "hf_home": "D:/CSCI 566/Project/meme-sarcasm-robustness/hf_cache"
+}

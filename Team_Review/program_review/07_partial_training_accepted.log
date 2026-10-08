@@ -1,0 +1,9 @@
+device=cuda  train=(128, 768)  validation=(128, 768)
+class weights (train only): w0=2.000  w1=0.667
+epoch   1  train_loss 0.7583  val_loss 0.6253  val_macroF1 0.5881  val_acc 0.6484  <- best so far, saved
+
+=== best epoch 1 ===
+validation  Macro-F1 0.5881  Accuracy 0.6484  F1_0 0.4304  F1_1 0.7458
+majority    Macro-F1 0.4435  Accuracy 0.7969
+confusion matrix [rows true 0/1, cols pred 0/1]: [[17, 9], [36, 66]]
+outputs -> outputs\image\review_partial    checkpoint -> checkpoints\image\review_partial\best.pt

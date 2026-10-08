@@ -1,0 +1,19 @@
+{
+  "command": [
+    "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\.venv\\Scripts\\python.exe",
+    "-m",
+    "src.image.extract_features",
+    "--splits",
+    "train",
+    "validation",
+    "--out_dir",
+    "features/20261006_code_fixes_validation_v2",
+    "--batch_size",
+    "64"
+  ],
+  "cwd": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness",
+  "started_utc": "2026-10-07T00:10:24.866786+00:00",
+  "finished_utc": "2026-10-07T00:11:11.587022+00:00",
+  "elapsed_seconds": 46.72,
+  "exit_code": 0
+}

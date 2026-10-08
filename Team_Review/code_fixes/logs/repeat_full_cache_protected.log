@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\CSCI 566\Project\meme-sarcasm-robustness\src\image\extract_features.py", line 133, in <module>
+    main()
+  File "D:\CSCI 566\Project\meme-sarcasm-robustness\src\image\extract_features.py", line 93, in main
+    require_new_paths(out_dir)  # fail before loading CLIP or touching cached files
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\CSCI 566\Project\meme-sarcasm-robustness\src\image\safety.py", line 14, in require_new_paths
+    raise FileExistsError(f"Existing output: {path}. Choose a new run_id or directory.")
+FileExistsError: Existing output: features\20261006_code_fixes_validation_v2. Choose a new run_id or directory.

@@ -1,0 +1,47 @@
+{
+  "evaluate_outside_tolerance": {
+    "exit_code": 1,
+    "expected_exit_code": 1,
+    "passed": true
+  },
+  "evaluate_missing_reference": {
+    "exit_code": 1,
+    "expected_exit_code": 1,
+    "passed": true
+  },
+  "repeat_run_protected": {
+    "exit_code": 1,
+    "expected_exit_code": 1,
+    "passed": true
+  },
+  "repeat_full_cache_protected": {
+    "exit_code": 1,
+    "expected_exit_code": 1,
+    "passed": true
+  },
+  "limited_overwrite_protected": {
+    "exit_code": 1,
+    "expected_exit_code": 1,
+    "passed": true
+  },
+  "real_limited_extraction": {
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "passed": true
+  },
+  "limited_training_rejected": {
+    "exit_code": 1,
+    "expected_exit_code": 1,
+    "passed": true
+  },
+  "limited_evaluation_rejected": {
+    "exit_code": 1,
+    "expected_exit_code": 1,
+    "passed": true
+  },
+  "compile_sources": {
+    "exit_code": 0,
+    "expected_exit_code": 0,
+    "passed": true
+  }
+}

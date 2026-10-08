@@ -1,0 +1,15 @@
+{
+  "command": [
+    "powershell",
+    "-NoProfile",
+    "-File",
+    "scripts/reproduce_image.ps1",
+    "-RunId",
+    "20261006_code_fixes_validation"
+  ],
+  "cwd": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness",
+  "started_utc": "2026-10-07T00:09:04.956285+00:00",
+  "finished_utc": "2026-10-07T00:09:05.205947+00:00",
+  "elapsed_seconds": 0.25,
+  "exit_code": 1
+}

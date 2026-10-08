@@ -1,0 +1,55 @@
+test_cache_ids_labels_dimensions_and_nonfinite_values_are_rejected (test_image_pipeline_safety.PipelineSafetyTests.test_cache_ids_labels_dimensions_and_nonfinite_values_are_rejected) ... ok
+test_cache_missing_metadata_is_rejected (test_image_pipeline_safety.PipelineSafetyTests.test_cache_missing_metadata_is_rejected) ... ok
+test_cache_provenance_and_partial_counts_are_rejected (test_image_pipeline_safety.PipelineSafetyTests.test_cache_provenance_and_partial_counts_are_rejected) ... ok
+test_complete_cache_is_accepted (test_image_pipeline_safety.PipelineSafetyTests.test_complete_cache_is_accepted) ... ok
+test_duplicate_and_invalid_extraction_arguments_are_rejected (test_image_pipeline_safety.PipelineSafetyTests.test_duplicate_and_invalid_extraction_arguments_are_rejected) ... usage: extract [-h] [--config CONFIG] [--data_dir DATA_DIR]
+               [--out_dir OUT_DIR]
+               [--splits {train,validation,test} [{train,validation,test} ...]]
+               [--batch_size BATCH_SIZE] [--revision REVISION] [--limit LIMIT]
+extract: error: batch_size and limit must be positive
+usage: extract [-h] [--config CONFIG] [--data_dir DATA_DIR]
+               [--out_dir OUT_DIR]
+               [--splits {train,validation,test} [{train,validation,test} ...]]
+               [--batch_size BATCH_SIZE] [--revision REVISION] [--limit LIMIT]
+extract: error: batch_size and limit must be positive
+usage: extract [-h] [--config CONFIG] [--data_dir DATA_DIR]
+               [--out_dir OUT_DIR]
+               [--splits {train,validation,test} [{train,validation,test} ...]]
+               [--batch_size BATCH_SIZE] [--revision REVISION] [--limit LIMIT]
+extract: error: batch_size and limit must be positive
+usage: extract [-h] [--config CONFIG] [--data_dir DATA_DIR]
+               [--out_dir OUT_DIR]
+               [--splits {train,validation,test} [{train,validation,test} ...]]
+               [--batch_size BATCH_SIZE] [--revision REVISION] [--limit LIMIT]
+extract: error: splits must not contain duplicates
+usage: extract [-h] [--config CONFIG] [--data_dir DATA_DIR]
+               [--out_dir OUT_DIR]
+               [--splits {train,validation,test} [{train,validation,test} ...]]
+               [--batch_size BATCH_SIZE] [--revision REVISION] [--limit LIMIT]
+extract: error: argument --splits: invalid choice: 'unknown' (choose from train, validation, test)
+ok
+test_existing_cache_rejected_before_loading_clip (test_image_pipeline_safety.PipelineSafetyTests.test_existing_cache_rejected_before_loading_clip) ... ok
+test_existing_output_and_checkpoint_are_protected (test_image_pipeline_safety.PipelineSafetyTests.test_existing_output_and_checkpoint_are_protected) ... ok
+test_incomplete_rows_rejected_even_if_meta_claims_complete (test_image_pipeline_safety.PipelineSafetyTests.test_incomplete_rows_rejected_even_if_meta_claims_complete) ... ok
+test_limited_default_cache_is_separate (test_image_pipeline_safety.PipelineSafetyTests.test_limited_default_cache_is_separate) ... device=cpu  model=openai/clip-vit-base-patch32@3d74acf  feature=pooler_output
+  saved features\clip_vitb32_pooler_smoke_2\validation.pt  shape=(2, 768)  0.0s
+done. meta -> features\clip_vitb32_pooler_smoke_2\meta.json
+ok
+test_new_cache_hash_detects_changed_feature_values (test_image_pipeline_safety.PipelineSafetyTests.test_new_cache_hash_detects_changed_feature_values) ... ok
+test_path_traversal_run_ids_are_rejected (test_image_pipeline_safety.PipelineSafetyTests.test_path_traversal_run_ids_are_rejected) ... ok
+test_reload_comparison_detects_different_probabilities (test_image_pipeline_safety.PipelineSafetyTests.test_reload_comparison_detects_different_probabilities) ... Checkpoint reload predictions -> IDENTICAL
+Checkpoint reload predictions -> DIFFERENT
+ok
+test_reproduction_failure_propagates_through_logged_command (test_image_pipeline_safety.PipelineSafetyTests.test_reproduction_failure_propagates_through_logged_command) ... ok
+test_reproduction_tolerance_and_invalid_references (test_image_pipeline_safety.PipelineSafetyTests.test_reproduction_tolerance_and_invalid_references) ... reported Macro-F1 0.500000 vs now 0.509000; difference=0.009000, tolerance=0.01 -> MATCH
+reported Macro-F1 0.500000 vs now 0.510000; difference=0.010000, tolerance=0.01 -> MATCH
+reported Macro-F1 0.500000 vs now 0.510000; difference=0.010000, tolerance=0.01 -> DIFFERENT
+reported Macro-F1 0.500000 vs now 0.511000; difference=0.011000, tolerance=0.01 -> DIFFERENT
+reported Macro-F1 0.500000 vs now 0.500000; difference=0.000000, tolerance=0 -> MATCH
+ok
+test_threshold_probabilities_survive_csv_and_verifier (test_image_pipeline_safety.PipelineSafetyTests.test_threshold_probabilities_survive_csv_and_verifier) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 13.274s
+
+OK

@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\CSCI 566\Project\meme-sarcasm-robustness\src\image\evaluate.py", line 92, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "D:\CSCI 566\Project\meme-sarcasm-robustness\src\image\evaluate.py", line 55, in main
+    raise FileNotFoundError(f"Missing reproduction reference: {reported}")
+FileNotFoundError: Missing reproduction reference: D:\CSCI 566\Project\meme-sarcasm-robustness\outputs\review\20261006_code_fixes\missing_reference.json

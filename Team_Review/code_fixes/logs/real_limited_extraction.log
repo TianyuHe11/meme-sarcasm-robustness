@@ -1,0 +1,14 @@
+device=cuda  model=openai/clip-vit-base-patch32@3d74acf  feature=pooler_output
+
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 398/398 [00:00<00:00, 49661.84it/s]
+
+     train:   0%|          | 0/1 [00:00<?, ?it/s]
+     train: 100%|██████████| 1/1 [00:00<00:00,  4.44it/s]
+     train: 100%|██████████| 1/1 [00:00<00:00,  4.44it/s]
+  saved D:\CSCI 566\Project\meme-sarcasm-robustness\outputs\review\20261006_code_fixes\real_smoke_cache\train.pt  shape=(3, 768)  0.3s
+
+validation:   0%|          | 0/1 [00:00<?, ?it/s]
+validation: 100%|██████████| 1/1 [00:00<00:00, 34.22it/s]
+  saved D:\CSCI 566\Project\meme-sarcasm-robustness\outputs\review\20261006_code_fixes\real_smoke_cache\validation.pt  shape=(3, 768)  0.0s
+done. meta -> D:\CSCI 566\Project\meme-sarcasm-robustness\outputs\review\20261006_code_fixes\real_smoke_cache\meta.json

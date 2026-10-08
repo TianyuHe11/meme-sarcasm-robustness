@@ -1,0 +1,2 @@
+outputs/reproduction/20261006_code_fixes_validation_v2/checkpoint_validation/predictions_validation.csv: 699 rows, split=validation, model=clip_vitb32_frozen
+PREDICTIONS OK

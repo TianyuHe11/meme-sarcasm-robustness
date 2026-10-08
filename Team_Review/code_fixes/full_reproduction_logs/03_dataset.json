@@ -1,0 +1,12 @@
+{
+  "command": [
+    "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\.venv\\Scripts\\python.exe",
+    "-m",
+    "scripts.verify_dataset"
+  ],
+  "cwd": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness",
+  "started_utc": "2026-10-07T00:10:03.935126+00:00",
+  "finished_utc": "2026-10-07T00:10:24.800356+00:00",
+  "elapsed_seconds": 20.865,
+  "exit_code": 0
+}

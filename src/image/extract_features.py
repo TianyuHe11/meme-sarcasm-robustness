@@ -6,7 +6,7 @@ means training the head later takes seconds instead of re-running CLIP every epo
 Usage (from the repo root, with MEMOTION_DATA_DIR set):
     python -m src.image.extract_features
     python -m src.image.extract_features --splits validation      # just one split
-    python -m src.image.extract_features --limit 128               # quick smoke test
+    python -m src.image.extract_features --limit 128               # separate smoke cache
 
 Output (git-ignored), one file per split:
     features/clip_vitb32_pooler/<split>.pt  ->  {"sample_id": list[str],
@@ -29,6 +29,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from src.common.data import SPLITS, load_image, load_split  # noqa: E402
 from src.common.reproducibility import get_device, set_seed  # noqa: E402
+from src.image.cache import file_sha256  # noqa: E402
+from src.image.safety import require_new_paths  # noqa: E402
 
 
 def load_clip(model_id: str, revision: str, device: torch.device):
@@ -74,12 +76,21 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default="configs/image_baseline.json")
     ap.add_argument("--data_dir", default=None)
-    ap.add_argument("--out_dir", default="features/clip_vitb32_pooler")
-    ap.add_argument("--splits", nargs="+", default=list(SPLITS))
+    ap.add_argument("--out_dir", default=None, help="must be a new directory")
+    ap.add_argument("--splits", nargs="+", choices=SPLITS, default=["train", "validation"])
     ap.add_argument("--batch_size", type=int, default=64)
     ap.add_argument("--revision", default=None, help="override the revision in the config")
     ap.add_argument("--limit", type=int, default=None, help="only the first N rows (smoke test)")
     args = ap.parse_args()
+    if args.batch_size <= 0 or (args.limit is not None and args.limit <= 0):
+        ap.error("batch_size and limit must be positive")
+    if len(set(args.splits)) != len(args.splits):
+        ap.error("splits must not contain duplicates")
+    default_dir = "features/clip_vitb32_pooler"
+    if args.limit is not None:
+        default_dir += f"_smoke_{args.limit}"
+    out_dir = Path(args.out_dir or default_dir)
+    require_new_paths(out_dir)  # fail before loading CLIP or touching cached files
 
     cfg = json.loads(Path(args.config).read_text(encoding="utf-8"))
     revision = args.revision or cfg["clip_revision"]
@@ -88,8 +99,7 @@ def main():
     print(f"device={device}  model={cfg['clip_model_id']}@{revision}  feature={cfg['feature']}")
 
     model, processor = load_clip(cfg["clip_model_id"], revision, device)
-    out_dir = Path(args.out_dir)
-    out_dir.mkdir(parents=True, exist_ok=True)
+    out_dir.mkdir(parents=True, exist_ok=False)
 
     meta = {
         "clip_model_id": cfg["clip_model_id"],
@@ -111,7 +121,8 @@ def main():
         assert torch.isfinite(f).all(), f"{split}: NaN/inf in features"
         torch.save(res, out_dir / f"{split}.pt")
         secs = time.time() - t0
-        meta["splits"][split] = {"n": f.shape[0], "dim": f.shape[1], "seconds": round(secs, 1)}
+        meta["splits"][split] = {"n": f.shape[0], "dim": f.shape[1], "seconds": round(secs, 1),
+                                 "sha256": file_sha256(out_dir / f"{split}.pt")}
         print(f"  saved {out_dir / (split + '.pt')}  shape={tuple(f.shape)}  {secs:.1f}s")
 
     (out_dir / "meta.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")

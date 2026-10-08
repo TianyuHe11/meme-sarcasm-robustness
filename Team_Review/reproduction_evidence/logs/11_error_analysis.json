@@ -1,0 +1,16 @@
+{
+  "command": [
+    "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\.venv\\Scripts\\python.exe",
+    "-m",
+    "src.image.error_analysis",
+    "--run_id",
+    "20261001_clip_vitb32_seed42_zhihan_rtx3080",
+    "--n",
+    "8"
+  ],
+  "cwd": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness",
+  "started_utc": "2026-10-02T01:06:38.447133+00:00",
+  "finished_utc": "2026-10-02T01:06:42.623265+00:00",
+  "elapsed_seconds": 4.176,
+  "exit_code": 0
+}

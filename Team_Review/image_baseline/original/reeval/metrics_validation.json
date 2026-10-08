@@ -1,0 +1,16 @@
+{
+  "model_name": "clip_vitb32_frozen",
+  "split": "validation",
+  "seed": 42,
+  "threshold": 0.5,
+  "macro_f1": 0.526579,
+  "accuracy": 0.625179,
+  "precision_0": 0.269406,
+  "recall_0": 0.36646,
+  "f1_0": 0.310526,
+  "precision_1": 0.7875,
+  "recall_1": 0.702602,
+  "f1_1": 0.742633,
+  "training_seconds": 0.0,
+  "checkpoint_epoch": 7
+}

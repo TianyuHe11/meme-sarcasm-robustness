@@ -1,0 +1,18 @@
+{
+  "command": [
+    "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\.venv\\Scripts\\python.exe",
+    "-m",
+    "src.image.evaluate",
+    "--run_id",
+    "20261001_clip_vitb32_seed42",
+    "--features_dir",
+    "features/clip_vitb32_pooler_zhihan_rtx3080",
+    "--out_dir",
+    "outputs/reproduction/20261001_zhihan_rtx3080/checkpoint_validation"
+  ],
+  "cwd": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness",
+  "started_utc": "2026-10-02T00:48:07.925588+00:00",
+  "finished_utc": "2026-10-02T00:48:12.941746+00:00",
+  "elapsed_seconds": 5.016,
+  "exit_code": 0
+}

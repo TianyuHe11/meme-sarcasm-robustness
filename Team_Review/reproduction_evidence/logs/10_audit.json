@@ -1,0 +1,11 @@
+{
+  "command": [
+    "D:\\CSCI 566\\Project\\meme-sarcasm-robustness\\.venv\\Scripts\\python.exe",
+    "scripts/audit_local_reproduction.py"
+  ],
+  "cwd": "D:\\CSCI 566\\Project\\meme-sarcasm-robustness",
+  "started_utc": "2026-10-02T00:49:07.975401+00:00",
+  "finished_utc": "2026-10-02T00:49:10.105289+00:00",
+  "elapsed_seconds": 2.13,
+  "exit_code": 0
+}

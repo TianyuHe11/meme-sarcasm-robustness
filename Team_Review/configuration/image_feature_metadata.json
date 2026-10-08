@@ -1,0 +1,22 @@
+{
+  "clip_model_id": "openai/clip-vit-base-patch32",
+  "clip_revision_requested": "3d74acf",
+  "clip_commit_resolved": null,
+  "feature": "pooler_output",
+  "torch": "2.11.0+cu128",
+  "transformers": "5.18.0",
+  "device": "cuda",
+  "limit": null,
+  "splits": {
+    "train": {
+      "n": 5593,
+      "dim": 768,
+      "seconds": 35.2
+    },
+    "validation": {
+      "n": 699,
+      "dim": 768,
+      "seconds": 4.7
+    }
+  }
+}

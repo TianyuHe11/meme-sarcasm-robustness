@@ -1,0 +1,168 @@
+{
+  "snapshot_date": "2026-10-06",
+  "timezone": "America/Los_Angeles",
+  "workspace": ".",
+  "top_level": [
+    {
+      "path": ".pip-cache",
+      "kind": "directory",
+      "files": 352,
+      "bytes": 2896334529,
+      "size_mib": 2762.16,
+      "role": "Existing installation cache; retained in place."
+    },
+    {
+      "path": ".review_csv_work",
+      "kind": "directory",
+      "files": 7835,
+      "bytes": 337896988,
+      "size_mib": 322.24,
+      "role": "Authoring scripts, previews, and backups from the spreadsheet work; retained in place."
+    },
+    {
+      "path": "CSCI566_Meme_Sarcasm_Project_README_中文版.md",
+      "kind": "file",
+      "bytes": 17287,
+      "role": "Existing project document or source archive; retained in place."
+    },
+    {
+      "path": "meme-sarcasm-robustness",
+      "kind": "directory",
+      "files": 40710,
+      "bytes": 6395459838,
+      "size_mib": 6099.19,
+      "role": "Source code, config, docs, checkpoints, caches, experiments, and review outputs."
+    },
+    {
+      "path": "meme-sarcasm-robustness_for_mac(1).zip",
+      "kind": "file",
+      "bytes": 6552826,
+      "role": "Existing project document or source archive; retained in place."
+    },
+    {
+      "path": "Meme_Sarcasm_Robustness_Project_Proposal_10Week_Final (1).docx",
+      "kind": "file",
+      "bytes": 13157,
+      "role": "Existing project document or source archive; retained in place."
+    },
+    {
+      "path": "test",
+      "kind": "directory",
+      "files": 701,
+      "bytes": 75679569,
+      "size_mib": 72.17,
+      "role": "Fixed Test dataset; retained in place, with no Test evaluation outputs."
+    },
+    {
+      "path": "train",
+      "kind": "directory",
+      "files": 5594,
+      "bytes": 592866564,
+      "size_mib": 565.4,
+      "role": "Fixed Train dataset; retained in place."
+    },
+    {
+      "path": "validation",
+      "kind": "directory",
+      "files": 700,
+      "bytes": 70987125,
+      "size_mib": 67.7,
+      "role": "Fixed Validation dataset; retained in place."
+    },
+    {
+      "path": "人工筛查_本机复现",
+      "kind": "directory",
+      "files": 262,
+      "bytes": 22229727,
+      "size_mib": 21.2,
+      "role": "Existing complete collection of 261 misclassified original images; linked from the index."
+    }
+  ],
+  "project_components": [
+    {
+      "path": "meme-sarcasm-robustness/.gitignore",
+      "kind": "file",
+      "bytes": 160
+    },
+    {
+      "path": "meme-sarcasm-robustness/.venv",
+      "kind": "directory",
+      "files": 40355,
+      "bytes": 5090817959,
+      "size_mib": 4854.98
+    },
+    {
+      "path": "meme-sarcasm-robustness/checkpoints",
+      "kind": "directory",
+      "files": 3,
+      "bytes": 25767,
+      "size_mib": 0.02
+    },
+    {
+      "path": "meme-sarcasm-robustness/configs",
+      "kind": "directory",
+      "files": 1,
+      "bytes": 368,
+      "size_mib": 0.0
+    },
+    {
+      "path": "meme-sarcasm-robustness/docs",
+      "kind": "directory",
+      "files": 5,
+      "bytes": 16386,
+      "size_mib": 0.02
+    },
+    {
+      "path": "meme-sarcasm-robustness/features",
+      "kind": "directory",
+      "files": 6,
+      "bytes": 39048268,
+      "size_mib": 37.24
+    },
+    {
+      "path": "meme-sarcasm-robustness/hf_cache",
+      "kind": "directory",
+      "files": 21,
+      "bytes": 1214027517,
+      "size_mib": 1157.79
+    },
+    {
+      "path": "meme-sarcasm-robustness/outputs",
+      "kind": "directory",
+      "files": 262,
+      "bytes": 51296692,
+      "size_mib": 48.92
+    },
+    {
+      "path": "meme-sarcasm-robustness/requirements-lock.txt",
+      "kind": "file",
+      "bytes": 1098
+    },
+    {
+      "path": "meme-sarcasm-robustness/requirements.txt",
+      "kind": "file",
+      "bytes": 552
+    },
+    {
+      "path": "meme-sarcasm-robustness/scripts",
+      "kind": "directory",
+      "files": 17,
+      "bytes": 64483,
+      "size_mib": 0.06
+    },
+    {
+      "path": "meme-sarcasm-robustness/src",
+      "kind": "directory",
+      "files": 35,
+      "bytes": 119769,
+      "size_mib": 0.11
+    },
+    {
+      "path": "meme-sarcasm-robustness/tests",
+      "kind": "directory",
+      "files": 2,
+      "bytes": 40819,
+      "size_mib": 0.04
+    }
+  ]
+}
