@@ -33,11 +33,8 @@ from src.common.metrics import (class_weights_from_labels, compute_metrics,  # n
                                 predictions_frame, save_confusion_matrix_png, save_json)
 from src.common.reproducibility import get_device, set_seed  # noqa: E402
 from src.image.model import ImageHead  # noqa: E402
-
-
-def load_features(features_dir: Path, split: str):
-    d = torch.load(features_dir / f"{split}.pt")
-    return d["sample_id"], d["features"].float(), d["labels"].long()
+from src.image.cache import load_features  # noqa: E402
+from src.image.safety import require_new_paths, validate_run_id  # noqa: E402
 
 
 @torch.no_grad()
@@ -61,6 +58,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default="configs/image_baseline.json")
     ap.add_argument("--features_dir", default="features/clip_vitb32_pooler")
+    ap.add_argument("--data_dir", default=None, help="dataset metadata for cache validation")
     ap.add_argument("--run_id", default=None, help="default: YYYYMMDD_clip_vitb32_seed<seed>")
     args = ap.parse_args()
 
@@ -68,18 +66,25 @@ def main():
     seed, threshold = cfg["seed"], cfg["threshold"]
     model_name = cfg["model_name"]
     run_id = args.run_id or f"{dt.date.today():%Y%m%d}_clip_vitb32_seed{seed}"
+    validate_run_id(run_id)
     out_dir = Path("outputs/image") / run_id
     ckpt_dir = Path("checkpoints/image") / run_id
-    out_dir.mkdir(parents=True, exist_ok=True)
-    ckpt_dir.mkdir(parents=True, exist_ok=True)
+    require_new_paths(out_dir, ckpt_dir)
 
     set_seed(seed)
     device = get_device()
     features_dir = Path(args.features_dir)
 
     # ---------------- data: cached CLIP vectors ----------------
-    _, x_train, y_train = load_features(features_dir, "train")
-    val_ids, x_val, y_val = load_features(features_dir, "validation")
+    _, x_train, y_train = load_features(features_dir, "train", cfg, args.data_dir)
+    val_ids, x_val, y_val = load_features(features_dir, "validation", cfg, args.data_dir)
+    # Exclusive creation also protects simultaneous commands with the same ID.
+    ckpt_dir.mkdir(parents=True, exist_ok=False)
+    try:
+        out_dir.mkdir(parents=True, exist_ok=False)
+    except OSError:
+        ckpt_dir.rmdir()  # remove only this invocation's empty reservation
+        raise
     print(f"device={device}  train={tuple(x_train.shape)}  validation={tuple(x_val.shape)}")
 
     weights = class_weights_from_labels(y_train.numpy())       # from TRAIN only
@@ -163,10 +168,13 @@ def main():
         f"Image-only baseline: frozen CLIP ViT-B/32 ({cfg['clip_revision']}) + "
         f"{'linear head' if not cfg['head']['hidden_dim'] else 'MLP head'}, seed {seed}.\n\n"
         "## Reproduce\n\n```\n"
-        "python -m src.image.extract_features\n"
-        f"python -m src.image.train {' '.join(sys.argv[1:])}\n"
+        "# Set MEMOTION_DATA_DIR and choose unused run/cache names.\n"
+        f'python -m src.image.extract_features --config "{args.config}" '
+        f'--splits train validation --out_dir "features/{run_id}_reproduction"\n'
+        f'python -m src.image.train --config "{args.config}" '
+        f'--features_dir "features/{run_id}_reproduction" --run_id {run_id}_reproduction\n'
         "python -m scripts.verify_predictions "
-        f"outputs/image/{run_id}/predictions_validation.csv\n```\n\n"
+        f"outputs/image/{run_id}_reproduction/predictions_validation.csv\n```\n\n"
         "## Validation (best epoch by Macro-F1)\n\n"
         "| model | Macro-F1 | Accuracy | F1 class 0 | F1 class 1 | best epoch | train time |\n"
         "|---|---:|---:|---:|---:|---:|---:|\n"

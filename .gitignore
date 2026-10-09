@@ -46,3 +46,23 @@ runs/
 # Generated experiment artifacts
 outputs/**
 !outputs/.gitkeep
+
+# Curated image handoff: one reference run and three small heads only.
+!checkpoints/image/20261001_clip_vitb32_seed42_zhihan_rtx3080/
+!checkpoints/image/20261001_clip_vitb32_seed42_zhihan_rtx3080/best.pt
+!checkpoints/image/20261006_code_fixes_validation_v2/
+!checkpoints/image/20261006_code_fixes_validation_v2/best.pt
+!outputs/
+outputs/*
+!outputs/.gitkeep
+!outputs/image/
+outputs/image/*
+!outputs/image/20261006_code_fixes_validation_v2/
+outputs/image/20261006_code_fixes_validation_v2/*
+!outputs/image/20261006_code_fixes_validation_v2/README.md
+!outputs/image/20261006_code_fixes_validation_v2/config.json
+!outputs/image/20261006_code_fixes_validation_v2/metrics_validation.json
+!outputs/image/20261006_code_fixes_validation_v2/predictions_validation.csv
+!outputs/image/20261006_code_fixes_validation_v2/training_log.csv
+!outputs/image/20261006_code_fixes_validation_v2/confusion_matrix_validation.png
+external/

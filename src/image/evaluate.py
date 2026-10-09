@@ -18,7 +18,10 @@ from src.common.metrics import (compute_metrics, get_confusion_matrix, metrics_j
                                 predictions_frame, save_confusion_matrix_png, save_json)
 from src.common.reproducibility import get_device  # noqa: E402
 from src.image.model import ImageHead  # noqa: E402
-from src.image.train import load_features, predict  # noqa: E402
+from src.image.train import predict  # noqa: E402
+from src.image.cache import load_features  # noqa: E402
+from src.image.safety import require_new_paths, validate_run_id  # noqa: E402
+from src.common.reproduction import compare_metrics  # noqa: E402
 
 
 def main():
@@ -30,7 +33,11 @@ def main():
     ap.add_argument("--out_dir", default=None,
                     help="default: outputs/image/<run_id>/reeval (validation) or "
                          "outputs/image/<run_id> (test)")
+    ap.add_argument("--data_dir", default=None)
+    ap.add_argument("--reference_metrics", default=None, help="validation defaults to the reported run metrics")
+    ap.add_argument("--tolerance", type=float, default=0.01)
     args = ap.parse_args()
+    validate_run_id(args.run_id)
 
     if args.split == "test":
         print("!! Scoring the TEST split. Do this once, at the end, never to pick settings.")
@@ -39,13 +46,19 @@ def main():
     ckpt_path = Path(args.checkpoint or f"checkpoints/image/{args.run_id}/best.pt")
     # validation re-evaluation goes to a subfolder so it never overwrites the training run's files
     out_dir = Path(args.out_dir or (run_dir / "reeval" if args.split == "validation" else run_dir))
-    out_dir.mkdir(parents=True, exist_ok=True)
+    tag = args.split
+    require_new_paths(*(out_dir / f"{name}_{tag}.{ext}" for name, ext in
+                        (("predictions", "csv"), ("metrics", "json"), ("confusion_matrix", "png"))))
+    reported = Path(args.reference_metrics) if args.reference_metrics else (
+        run_dir / f"metrics_{tag}.json" if tag == "validation" else None)
+    if reported is not None and not reported.is_file():
+        raise FileNotFoundError(f"Missing reproduction reference: {reported}")
 
     ckpt = torch.load(ckpt_path, map_location="cpu")
     cfg = ckpt["config"]
     device = get_device()
 
-    ids, x, y = load_features(Path(args.features_dir), args.split)
+    ids, x, y = load_features(Path(args.features_dir), args.split, cfg, args.data_dir)
     head = ImageHead(in_dim=x.shape[1], hidden_dim=cfg["head"]["hidden_dim"],
                      dropout=cfg["head"]["dropout"]).to(device)
     head.load_state_dict(ckpt["state_dict"])
@@ -55,12 +68,13 @@ def main():
     m = compute_metrics(y.numpy(), pred.numpy())
     cm = get_confusion_matrix(y.numpy(), pred.numpy())
 
-    tag = args.split
+    candidate = metrics_json(cfg["model_name"], tag, cfg["seed"], cfg["threshold"], m, 0.0,
+                             checkpoint_epoch=ckpt["epoch"])
+    passed = compare_metrics(reported, candidate, args.tolerance) if reported is not None else True
+    out_dir.mkdir(parents=True, exist_ok=True)
     predictions_frame(ids, y.numpy(), pred.numpy(), prob.numpy(), cfg["model_name"], tag,
                       cfg["seed"]).to_csv(out_dir / f"predictions_{tag}.csv", index=False)
-    save_json(metrics_json(cfg["model_name"], tag, cfg["seed"], cfg["threshold"], m, 0.0,
-                           checkpoint_epoch=ckpt["epoch"]),
-              out_dir / f"metrics_{tag}.json")
+    save_json(candidate, out_dir / f"metrics_{tag}.json")
     save_confusion_matrix_png(cm, out_dir / f"confusion_matrix_{tag}.png",
                               f"{cfg['model_name']} | {tag} | epoch {ckpt['epoch']}")
 
@@ -69,15 +83,10 @@ def main():
     print("confusion matrix [rows true 0/1, cols pred 0/1]:", cm.tolist())
     print("written to", out_dir)
 
-    # reproduction check: compare with the numbers the training run reported
-    reported = run_dir / f"metrics_{tag}.json"
-    if out_dir != run_dir and reported.exists():
-        import json
-        ref = json.loads(reported.read_text(encoding="utf-8"))["macro_f1"]
-        diff = abs(ref - m["macro_f1"])
-        verdict = "MATCH" if diff <= 0.01 else "DIFFERENT (>0.01)"
-        print(f"reported Macro-F1 {ref:.4f}  vs  now {m['macro_f1']:.4f}  ->  {verdict}")
+    if not passed:
+        print("REPRODUCTION FAILED: Macro-F1 exceeds the allowed tolerance.")
+    return 0 if passed else 1
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

@@ -1,148 +1,75 @@
 # Meme Sarcasm Robustness
 
-Reproducible baselines for binary meme sarcasm detection in CSCI 566:
+CSCI 566 baselines for binary meme sarcasm detection: text (DistilBERT), image (frozen CLIP ViT-B/32 + a linear head), and multimodal (frozen text/image encoders + a fusion MLP).
 
-- text: DistilBERT
-- image: CLIP ViT-B/32
-- multimodal: frozen DistilBERT + frozen CLIP features + a small fusion MLP
+CSCI 566 梗图讽刺二分类项目：文字模型 DistilBERT；图片模型使用冻结的 CLIP ViT-B/32 和线性分类头；多模态模型组合文字、图片特征和融合 MLP。
 
-The dataset, downloaded model files, cached features, virtual environments,
-experiment outputs, and all non-allow-listed checkpoints are deliberately
-excluded from GitHub.
+## Start here / 从这里开始
 
-## Current status
-
-- Shared dataset validation: complete
-- Image-only frozen CLIP baseline: complete
-- Multimodal frozen-encoder model and real-data forward smoke test: complete
-- Full multimodal feature caching/training/evaluation: not yet implemented
-
-## Fixed interfaces
-
-| Item | Value |
+| Goal / 目的 | Open / 查看 |
 |---|---|
-| Python | 3.12 |
-| PyTorch | 2.11.0 |
-| torchvision | 0.26.0 |
-| Transformers | 5.18.0 |
-| Text model | `distilbert/distilbert-base-uncased` |
-| Text revision | `1c4513b2eedbda136f57676a34eea67aba266e5c` |
-| Text feature | first token of `last_hidden_state`, 768-d |
-| Image model | `openai/clip-vit-base-patch32` |
-| Image revision | `3d74acf` |
-| Image feature | vision `pooler_output`, 768-d |
-| Multimodal feature | normalized concatenation, 1536-d |
-| Seed | 42 |
-| Primary metric | validation Macro-F1 |
+| Image results and 32 reviewed samples / 图片结果和 32 个人工检查样本 | [Team_Review/image/README.md](Team_Review/image/README.md) |
+| Cached or complete image reproduction / 缓存复现或完整图片复现 | [docs/Image_Reproduction.md](docs/Image_Reproduction.md) |
+| Latest clean-branch checks / 精简分支检测结果 | [docs/Image_Test_Results.md](docs/Image_Test_Results.md) |
+| External archives and cache download status / 云端审计资料和缓存下载状态 | [docs/Image_Cloud_Assets.md](docs/Image_Cloud_Assets.md) |
+| Shared decisions and experiment history / 共同决策与实验记录 | [docs/decisions.md](docs/decisions.md), [docs/experiment_log.md](docs/experiment_log.md) |
 
-## Clone and create the environment
+This branch keeps one final image reference run, three small classifier heads, and the current image code. The full `image-baseline` branch remains available for historical audits. Datasets, feature tensors, downloaded encoders, and new experiment outputs stay outside Git. Google Drive archives are prepared locally; download links will be added after upload.
 
-Windows PowerShell:
+本分支保留一套最终图片 reference run、三个小型分类头和当前图片代码。完整 `image-baseline` 分支继续保留历史审计。数据集、特征缓存、下载的编码器和新实验输出不提交到 Git。Google Drive 资料已在本地准备，实际上传后补充下载链接。
+
+## Status / 当前状态
+
+Shared dataset validation and the image baseline are complete. The multimodal model and real-data forward smoke test are implemented; full multimodal caching, training, and evaluation are not yet implemented. This image branch retains the existing text and multimodal files from `main`.
+
+共同数据验证与图片基线已完成。多模态模型和真实数据前向 smoke test 已实现，完整的多模态缓存、训练和评估尚未实现。本图片分支保留 `main` 的文字与多模态文件。
+
+## Environment / 环境
+
+Run every command below from the repository root. Use Python 3.12, PyTorch 2.11.0, torchvision 0.26.0, and Transformers 5.18.0. The lock file targets Windows/NVIDIA CUDA 12.8 and includes Apple Silicon platform markers. For different hardware, use its compatible PyTorch build with `requirements.txt` and record the installed versions.
+
+以下命令均从仓库根目录运行。使用 Python 3.12、PyTorch 2.11.0、torchvision 0.26.0 和 Transformers 5.18.0。锁定依赖面向 Windows/NVIDIA CUDA 12.8，包含 Apple Silicon 平台条件。其他硬件请安装兼容的 PyTorch 和 `requirements.txt`，并记录实际版本。
 
 ```powershell
-git clone <TEAM_REPOSITORY_URL>
-cd meme-sarcasm-robustness
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 python -m pip install -r requirements-lock.txt
-```
-
-The lock file reproduces the tested Windows/NVIDIA CUDA 12.8 environment and
-contains platform markers for Apple Silicon macOS. If the exact lock is not
-compatible with a member's hardware, install the matching PyTorch build first,
-then install `requirements.txt`, and record the actual versions used.
-
-Do not install a separate CUDA Toolkit or cuDNN for the PyTorch wheel. An
-up-to-date NVIDIA driver is sufficient for the tested Windows setup.
-
-Verify the environment:
-
-```powershell
-python -c "import torch, torchvision, transformers; print(torch.__version__); print(torchvision.__version__); print(transformers.__version__); print(torch.cuda.is_available()); print(torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'CPU')"
 python -m pip check
+python -m scripts.show_environment
 ```
 
-## Configure the dataset locally
+For the tested PyTorch wheel, an up-to-date NVIDIA driver is sufficient; a separate CUDA Toolkit or cuDNN installation is unnecessary.
 
-Each member obtains the team dataset separately and leaves it outside the Git
-repository. The dataset root must contain `train/`, `validation/`, and `test/`,
-with a `metadata.csv` inside every split.
+对于已测试的 PyTorch wheel，只需要适配的 NVIDIA 驱动，无需另装 CUDA Toolkit 或 cuDNN。
 
-For the current PowerShell session:
+## Dataset / 数据集
 
-```powershell
-$env:MEMOTION_DATA_DIR = "C:\path\to\MMSoc_Memotion_exported"
-```
+Obtain the team dataset separately. Its root contains `train/`, `validation/`, and `test/`, each with `metadata.csv` and the referenced images. Set `MEMOTION_DATA_DIR` in the terminal used for all commands. The code validates this data without changing it. Validation selects checkpoints; Test is reserved for the final evaluation.
 
-Optionally save it for future terminals:
+数据集由组员单独获取；根目录包含 `train/`、`validation/`、`test/`，每个划分都有 `metadata.csv` 和相应图片。所有运行统一在当前终端设置 `MEMOTION_DATA_DIR`。验证程序不修改数据；Validation 用于选择 checkpoint，Test 留到最终评估。
 
 ```powershell
-[Environment]::SetEnvironmentVariable(
-  "MEMOTION_DATA_DIR",
-  "C:\path\to\MMSoc_Memotion_exported",
-  "User"
-)
-```
-
-Validate the local copy without modifying it:
-
-```powershell
+$env:MEMOTION_DATA_DIR = 'D:\path\to\MMSoc_Memotion_exported'
 python -m scripts.verify_dataset
 ```
 
-Expected final line:
+Expected / 预期：`DATASET OK`.
 
-```text
-DATASET OK
-```
+## Image baseline / 图片基线
 
-## Run the image baseline
+Read [the image reproduction guide](docs/Image_Reproduction.md) for both cache-based and full extraction routes. The image encoder receives the original RGB meme through CLIP's official resize/center crop/normalization, including any visible text pixels. Do not deliberately mask text. `pooler_output` is 768-dimensional; the frozen encoder is followed by a 768-to-2 head, seed 42, threshold 0.5. Reference validation Macro-F1 is 0.527606 and accuracy is 0.626609.
 
-See [`src/image/README.md`](src/image/README.md) for the image group's exact
-feature extraction, training, evaluation, and reproduction commands.
+[图片复现说明](docs/Image_Reproduction.md)包含缓存快速复现和重新提取特征两种方式。编码器接收原始 RGB 梗图，使用 CLIP 官方缩放、中心裁剪与归一化，包含图中可见的文字像素；不故意遮挡文字。使用 768 维 `pooler_output` 和 768 到 2 的分类头，seed 42、阈值 0.5。最终 reference run 的 Validation Macro-F1 为 0.527606，准确率为 0.626609。
 
-## Run the multimodal smoke test
+## Multimodal smoke test / 多模态 smoke test
+
+The existing smoke test uses the pinned public text revision `1c4513b2eedbda136f57676a34eea67aba266e5c` and image revision `3d74acf`. Its first run downloads the encoders locally. See [src/multimodal/README.md](src/multimodal/README.md).
+
+现有 smoke test 使用固定文字模型 revision `1c4513b2eedbda136f57676a34eea67aba266e5c` 和图片 revision `3d74acf`。首次运行会在本地下载编码器。详见 [src/multimodal/README.md](src/multimodal/README.md)。
 
 ```powershell
 python -m src.multimodal.smoke_test --batch_size 2
 ```
 
-Expected shapes:
-
-```text
-text_features: (2, 768)
-image_features: (2, 768)
-fused_features: (2, 1536)
-logits: (2, 2)
-MULTIMODAL SMOKE TEST OK
-```
-
-The first run downloads the two fixed public model revisions into the local
-Hugging Face cache. Those downloaded files must not be committed.
-
-## Repository contents versus local-only files
-
-Commit:
-
-- `README.md`, `.gitignore`
-- `requirements.txt`, `requirements-lock.txt`
-- `configs/`
-- `src/`
-- `scripts/`
-- `docs/`
-- `outputs/.gitkeep`
-- `checkpoints/image/20261001_clip_vitb32_seed42/best.pt` (8.6 KB image-head baseline)
-
-Keep local or share separately through the team's approved storage:
-
-- `.venv/`
-- dataset folders and ZIP archives
-- `hf_cache/`
-- `features/`
-- all checkpoints except the explicitly allow-listed 8.6 KB image-head baseline
-- generated files under `outputs/`
-- API keys, tokens, `.env`, IDE settings, and machine-specific paths
-
-Never commit a large file and delete it in a later commit; it remains in Git
-history. Check `git status` before every commit.
+Expected / 预期：text `(2, 768)`, image `(2, 768)`, fused `(2, 1536)`, logits `(2, 2)`; `MULTIMODAL SMOKE TEST OK`.
