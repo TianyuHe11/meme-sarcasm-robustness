@@ -21,7 +21,7 @@ def main():
     ap.add_argument("--threshold", type=float, default=0.5)
     args = ap.parse_args()
 
-    df = pd.read_csv(args.csv)
+    df = pd.read_csv(args.csv, float_precision="round_trip")
     problems = []
 
     if list(df.columns) != PRED_COLUMNS:
