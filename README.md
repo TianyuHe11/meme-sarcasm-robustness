@@ -29,6 +29,20 @@ A label-independent classifier scores about 0.50. The signal comes from the imag
 
 不看标签的分类器约为 0.50；信号主要来自图片特征，冻结的文字特征贡献很小。Test 尚未评分。
 
+
+## Related Paths / 相关路径
+
+
+| 名称                                                         | 大小  | 说明                                                         |
+| ------------------------------------------------------------ | ----- | ------------------------------------------------------------ |
+| multimodal_yi (**Branch on github**)[https://github.com/TianyuHe11/meme-sarcasm-robustness/tree/multimodal_yi] | 13MB  | 168 个文件，包含 checkpoint 说明 docs/checkpoints.md（59 个分类头逐个标注：用途、epoch、验证 Macro-F1、读取方法） |
+| Checkpoints_merged_20261018 (**Google drive ckpts**)         | 32MB  | 3 个图片头 + 14 个多模态头，服务默认用 20261016_distilbert_clip_seed42 |
+| Checkpoints_overfitting_diagnostic_20261018_v2               | 51MB  | 42 个过拟合诊断头，只用于分析                                |
+| Feature_Caches_merged_20261018_v2                            | 98MB  | 5 份特征缓存，有了它不用下载编码器                           |
+| Run_Outputs_20261018_v2                                      | 1.6MB | 56 个实验目录和逐步日志                                      |
+
+
+
 ## Quick start / 快速启动
 
 Run from the repository root. / 以下命令均在仓库根目录运行。
