@@ -37,9 +37,9 @@ A label-independent classifier scores about 0.50. The signal comes from the imag
 | ------------------------------------------------------------ | ----- | ------------------------------------------------------------ |
 | multimodal_yi (**Branch on github**)[https://github.com/TianyuHe11/meme-sarcasm-robustness/tree/multimodal_yi] | 13MB  | 168 个文件，包含 checkpoint 说明 docs/checkpoints.md（59 个分类头逐个标注：用途、epoch、验证 Macro-F1、读取方法） |
 | Checkpoints_merged_20261018 (**Google drive ckpts**)         | 32MB  | 3 个图片头 + 14 个多模态头，服务默认用 20261016_distilbert_clip_seed42 |
-| Checkpoints_overfitting_diagnostic_20261018_v2               | 51MB  | 42 个过拟合诊断头，只用于分析                                |
-| Feature_Caches_merged_20261018_v2                            | 98MB  | 5 份特征缓存，有了它不用下载编码器                           |
-| Run_Outputs_20261018_v2                                      | 1.6MB | 56 个实验目录和逐步日志                                      |
+| Checkpoints_overfitting_diagnostic_20261018_v2 (**Google drive ckpts**)               | 51MB  | 42 个过拟合诊断头，只用于分析                                |
+| Feature_Caches_merged_20261018_v2 (**Google drive ckpts**)                            | 98MB  | 5 份特征缓存，有了它不用下载编码器                           |
+| Run_Outputs_20261018_v2 (**Google drive ckpts**)                                      | 1.6MB | 56 个实验目录和逐步日志                                      |
 
 
 
