@@ -32,6 +32,8 @@ A label-independent classifier scores about 0.50. The signal comes from the imag
 
 ## Related Paths / 相关路径
 
+# Note: Google drive URL: [https://drive.google.com/drive/u/0/folders/1RJDDM2l46YlQrkHBwcMgvrHS7DXJtwK7], If you don't have access to it, feel free to drop me an email. Thank you!
+
 
 | 名称  / Name                                                        | 大小 / Size  | 说明  / Desc                                                        |
 | ------------------------------------------------------------ | ----- | ------------------------------------------------------------ |
