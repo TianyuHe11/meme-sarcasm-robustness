@@ -1,0 +1,133 @@
+{
+  "status": "COMPLETED",
+  "same_recorded_environment_and_inputs": true,
+  "first_run_metrics": {
+    "model_name": "distilbert",
+    "split": "validation",
+    "seed": 42,
+    "threshold": 0.5,
+    "macro_f1": 0.48241463313927085,
+    "accuracy": 0.6151645207439199,
+    "precision_0": 0.20652173913043478,
+    "recall_0": 0.2360248447204969,
+    "f1_0": 0.22028985507246376,
+    "precision_1": 0.7611650485436893,
+    "recall_1": 0.7286245353159851,
+    "f1_1": 0.7445394112060779,
+    "validation_loss": 0.7881741542076007,
+    "training_seconds": 257.2646939754486
+  },
+  "second_run_metrics": {
+    "model_name": "distilbert",
+    "split": "validation",
+    "seed": 42,
+    "threshold": 0.5,
+    "macro_f1": 0.4833303914213848,
+    "accuracy": 0.6165951359084406,
+    "precision_0": 0.20765027322404372,
+    "recall_0": 0.2360248447204969,
+    "f1_0": 0.22093023255813954,
+    "precision_1": 0.7616279069767442,
+    "recall_1": 0.7304832713754646,
+    "f1_1": 0.74573055028463,
+    "validation_loss": 0.7883668654040035,
+    "training_seconds": 260.7853398323059
+  },
+  "metric_differences_second_minus_first": {
+    "macro_f1": 0.0009157582821139321,
+    "accuracy": 0.0014306151645206988,
+    "precision_0": 0.0011285340936089405,
+    "recall_0": 0.0,
+    "f1_0": 0.0006403774856757749,
+    "precision_1": 0.0004628584330549357,
+    "recall_1": 0.0018587360594795044,
+    "f1_1": 0.0011911390785520615,
+    "validation_loss": 0.00019271119640273948,
+    "training_seconds": 3.5206458568573
+  },
+  "first_training_log": [
+    {
+      "epoch": "1",
+      "training_loss": "0.6962904361883089",
+      "validation_loss": "0.7004561465185599",
+      "validation_macro_f1": "0.4317073170731707",
+      "validation_accuracy": "0.759656652360515"
+    },
+    {
+      "epoch": "2",
+      "training_loss": "0.6833033548385283",
+      "validation_loss": "0.7101470419606767",
+      "validation_macro_f1": "0.3791674205167848",
+      "validation_accuracy": "0.38197424892703863"
+    },
+    {
+      "epoch": "3",
+      "training_loss": "0.6398029531580848",
+      "validation_loss": "0.7881741542076007",
+      "validation_macro_f1": "0.48241463313927085",
+      "validation_accuracy": "0.6151645207439199"
+    }
+  ],
+  "second_training_log": [
+    {
+      "epoch": "1",
+      "training_loss": "0.6962904360177967",
+      "validation_loss": "0.7004561419991806",
+      "validation_macro_f1": "0.4317073170731707",
+      "validation_accuracy": "0.759656652360515"
+    },
+    {
+      "epoch": "2",
+      "training_loss": "0.683279444583942",
+      "validation_loss": "0.7102477177018259",
+      "validation_macro_f1": "0.3791674205167848",
+      "validation_accuracy": "0.38197424892703863"
+    },
+    {
+      "epoch": "3",
+      "training_loss": "0.6397551030757153",
+      "validation_loss": "0.7883668654040035",
+      "validation_macro_f1": "0.4833303914213848",
+      "validation_accuracy": "0.6165951359084406"
+    }
+  ],
+  "training_logs_byte_identical": false,
+  "prediction_csvs_byte_identical": false,
+  "prediction_rows": 699,
+  "prediction_label_agreement": 698,
+  "prediction_label_disagreement": 1,
+  "mean_probability_absolute_difference": 0.001457361832197132,
+  "max_probability_absolute_difference": 0.011715829372406006,
+  "second_confusion_matrix_true_rows_predicted_columns": [
+    [
+      38,
+      123
+    ],
+    [
+      145,
+      393
+    ]
+  ],
+  "second_best_epoch": 3,
+  "checkpoint_tensor_count": 102,
+  "changed_checkpoint_tensor_count": 102,
+  "checkpoint_tensors_exactly_equal": false,
+  "maximum_checkpoint_weight_absolute_difference": 0.000820506364107132,
+  "first_checkpoint_sha256": "7af6ebbad1a5a984c0184e19842006b76b877914fb86b0b6cae7e7b9cac24fcf",
+  "second_checkpoint_sha256": "2e86cddfae29d5952156b8af41fc4e72caec7c78325e102d03ea24e0634eeca5",
+  "first_run_files_and_original_inputs_preserved": true,
+  "test_scored": false,
+  "scope": "Two same-seed MPS runs under the same recorded environment; no dependency or device contrast and no general proof of determinism.",
+  "changed_prediction_details": [
+    {
+      "sample_id": "validation_000668",
+      "true_label": 1,
+      "first_probability": 0.49860796332359314,
+      "second_probability": 0.5040291547775269,
+      "first_prediction": 0,
+      "second_prediction": 1
+    }
+  ],
+  "independent_prediction_and_metric_checks": "PASS",
+  "full_pip_freeze_unchanged_since_first_run": true
+}

@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "problems": [],
+  "checked_at_utc": "2026-10-22T01:55:49.735794+00:00",
+  "git_commit": "f59b0938e9479365df1f5d1b76f5cca15beadf13",
+  "python_version": "3.12.4",
+  "platform": "macOS-14.8.9-arm64-arm-64bit",
+  "scope": "Artifact consistency against metadata; no training, checkpoint inference, or human semantic review.",
+  "numeric_absolute_tolerance": 1e-12,
+  "datasets": {
+    "train": {
+      "rows": 5593,
+      "class_counts": {
+        "1": 4367,
+        "0": 1226
+      },
+      "blank_text_rows": 1
+    },
+    "validation": {
+      "rows": 699,
+      "class_counts": {
+        "0": 161,
+        "1": 538
+      },
+      "blank_text_rows": 0
+    },
+    "test": {
+      "rows": 700,
+      "class_counts": {
+        "1": 543,
+        "0": 157
+      },
+      "blank_text_rows": 3
+    }
+  },
+  "prediction_rows": 699,
+  "confusion_matrix_true_rows_predicted_columns": [
+    [
+      48,
+      113
+    ],
+    [
+      176,
+      362
+    ]
+  ],
+  "recomputed_metrics": {
+    "accuracy": 0.586552217453505,
+    "precision_0": 0.21428571428571427,
+    "recall_0": 0.2981366459627329,
+    "f1_0": 0.24935064935064935,
+    "precision_1": 0.7621052631578947,
+    "recall_1": 0.6728624535315985,
+    "f1_1": 0.7147087857847977,
+    "macro_f1": 0.4820297175677235
+  },
+  "manual_review_rows": 32,
+  "manual_review_category_counts": {
+    "correct_class_0": 8,
+    "incorrect_class_0": 8,
+    "correct_class_1": 8,
+    "incorrect_class_1": 8
+  },
+  "best_logged_epoch": 3,
+  "limitations": [
+    "Text equality is checked only for the 32 review rows; the other prediction rows contain no text.",
+    "Loss and training duration cannot be recomputed from prediction CSVs; loss is compared only with the log.",
+    "Input hashes identify this dataset snapshot; no teammate-supplied hashes were available for comparison.",
+    "Test metadata is checked for integrity only; no Test predictions or scores are computed.",
+    "Review-note presence is checked, not the correctness of its interpretation."
+  ],
+  "input_sha256": {
+    "dataset/train/metadata.csv": "dbb4908d159e0560c97cd5670e6f8a4870d6f8e4dce2ec018169f9acf85cc0b9",
+    "dataset/validation/metadata.csv": "bd4f211eefaf5af8ea49c7b815bad5eae469f4e27d6d9d967121d7b9c875414c",
+    "dataset/test/metadata.csv": "64943eb343381fd4fc326e1028d3a4e5da7fdef82f646ded203787ee4100f165",
+    "configs/text_baseline.json": "c3ef4a09823f7613113df5594dfc94504e9a455c6174c694c1a6402e448c3393",
+    "review/config.json": "bb66fd1d30d685f53a41b389bc9856caef377abb2d23e45c48ad2c955b6cc63d",
+    "review/metrics_validation.json": "cc981d6af89dbe474f108722552e9d4f67cf85dabe1b2db07729044eb05e54a0",
+    "review/predictions_validation.csv": "d5bf7bbfb307a314870de00a48b8601cba64148af38b7a135aa15222d5e1cde3",
+    "review/manual_review.csv": "425151cea38134cada54260c2a0733604814ba86d7a921fb241aaf97378b6bff",
+    "review/training_log.csv": "fb09636c126a0111ba7cb2359e7a864b1290b3a5dee84687c3f8bd1c6ffb279d",
+    "checker/scripts/verify_text_artifacts.py": "363cfdcc8af667731fd8dc41cd9417225fedbc61366844ad3ce565c400891e4b",
+    "review/confusion_matrix_validation.png": "d41ecf8e83d14df72418f69405ada9f0d8d33bd30b4d514c0e27cf5734b644b0"
+  }
+}

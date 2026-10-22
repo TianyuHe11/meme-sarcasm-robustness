@@ -1,0 +1,68 @@
+{
+  "status": "COMPLETED",
+  "stages": [
+    {
+      "name": "inputs_base",
+      "exit_code": 0,
+      "elapsed_seconds": 9.232317999994848,
+      "command": [
+        "/usr/local/bin/python3",
+        "<repository>/outputs/text/locked_environment_20261021/input_fingerprint.py",
+        "<repository>",
+        "<repository>/outputs/text/locked_environment_20261021/inputs_base.json"
+      ]
+    },
+    {
+      "name": "inputs_locked",
+      "exit_code": 0,
+      "elapsed_seconds": 5.579115749977063,
+      "command": [
+        "/opt/anaconda3/envs/csci566-text-lock/bin/python",
+        "<repository>/outputs/text/locked_environment_20261021/input_fingerprint.py",
+        "<repository>",
+        "<repository>/outputs/text/locked_environment_20261021/inputs_locked.json"
+      ]
+    },
+    {
+      "name": "dataset",
+      "exit_code": 0,
+      "elapsed_seconds": 0.25886141700902954,
+      "command": [
+        "/opt/anaconda3/envs/csci566-text-lock/bin/python",
+        "src/verify_dataset.py"
+      ]
+    },
+    {
+      "name": "train",
+      "exit_code": 0,
+      "elapsed_seconds": 272.7630307080108,
+      "command": [
+        "/opt/anaconda3/envs/csci566-text-lock/bin/python",
+        "src/train.py"
+      ]
+    },
+    {
+      "name": "evaluate",
+      "exit_code": 0,
+      "elapsed_seconds": 24.86751629196806,
+      "command": [
+        "/opt/anaconda3/envs/csci566-text-lock/bin/python",
+        "src/evaluate.py"
+      ]
+    },
+    {
+      "name": "predictions",
+      "exit_code": 0,
+      "elapsed_seconds": 1.0640718750073574,
+      "command": [
+        "/opt/anaconda3/envs/csci566-text-lock/bin/python",
+        "-m",
+        "scripts.verify_predictions",
+        "<repository>/outputs/text/locked_environment_20261021/workspace/outputs/text/20261008_distilbert_frozen_seed42/predictions_validation.csv",
+        "--data_dir",
+        "<repository>/data/MMSoc_Memotion_exported"
+      ]
+    }
+  ],
+  "finished_at_utc": "2026-10-22T02:58:03.906858+00:00"
+}

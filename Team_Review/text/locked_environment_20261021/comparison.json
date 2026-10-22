@@ -1,0 +1,145 @@
+{
+  "status": "COMPLETED",
+  "locked_metrics": {
+    "model_name": "distilbert",
+    "split": "validation",
+    "seed": 42,
+    "threshold": 0.5,
+    "macro_f1": 0.48241463313927085,
+    "accuracy": 0.6151645207439199,
+    "precision_0": 0.20652173913043478,
+    "recall_0": 0.2360248447204969,
+    "f1_0": 0.22028985507246376,
+    "precision_1": 0.7611650485436893,
+    "recall_1": 0.7286245353159851,
+    "f1_1": 0.7445394112060779,
+    "validation_loss": 0.7881826068113461,
+    "training_seconds": 264.18904209136963
+  },
+  "recomputed_metrics": {
+    "accuracy": 0.6151645207439199,
+    "precision_0": 0.20652173913043478,
+    "recall_0": 0.2360248447204969,
+    "f1_0": 0.22028985507246376,
+    "precision_1": 0.7611650485436893,
+    "recall_1": 0.7286245353159851,
+    "f1_1": 0.7445394112060779,
+    "macro_f1": 0.48241463313927085
+  },
+  "best_logged_epoch": 3,
+  "confusion_matrix_true_rows_predicted_columns": [
+    [
+      38,
+      123
+    ],
+    [
+      146,
+      392
+    ]
+  ],
+  "train_validation_tokenized_inputs_match_base": true,
+  "comparisons": {
+    "teammate": {
+      "reference_metrics": {
+        "model_name": "distilbert",
+        "split": "validation",
+        "seed": 42,
+        "threshold": 0.5,
+        "macro_f1": 0.4820297175677235,
+        "accuracy": 0.586552217453505,
+        "precision_0": 0.21428571428571427,
+        "recall_0": 0.2981366459627329,
+        "f1_0": 0.24935064935064935,
+        "precision_1": 0.7621052631578947,
+        "recall_1": 0.6728624535315985,
+        "f1_1": 0.7147087857847977,
+        "validation_loss": 0.755567700608776,
+        "training_seconds": 251.57708835601807
+      },
+      "metric_difference_locked_minus_reference": {
+        "accuracy": 0.028612303290414864,
+        "precision_0": -0.00776397515527949,
+        "recall_0": -0.06211180124223603,
+        "f1_0": -0.029060794278185587,
+        "precision_1": -0.000940214614205459,
+        "recall_1": 0.055762081784386686,
+        "f1_1": 0.029830625421280232,
+        "macro_f1": 0.0003849155715473507
+      },
+      "different_prediction_count": 66,
+      "mean_probability_absolute_difference": 0.05138954626814661,
+      "max_probability_absolute_difference": 0.20408424735069275,
+      "within_team_D11_macro_f1_tolerance": true
+    },
+    "base_first": {
+      "reference_metrics": {
+        "model_name": "distilbert",
+        "split": "validation",
+        "seed": 42,
+        "threshold": 0.5,
+        "macro_f1": 0.48241463313927085,
+        "accuracy": 0.6151645207439199,
+        "precision_0": 0.20652173913043478,
+        "recall_0": 0.2360248447204969,
+        "f1_0": 0.22028985507246376,
+        "precision_1": 0.7611650485436893,
+        "recall_1": 0.7286245353159851,
+        "f1_1": 0.7445394112060779,
+        "validation_loss": 0.7881741542076007,
+        "training_seconds": 257.2646939754486
+      },
+      "metric_difference_locked_minus_reference": {
+        "accuracy": 0.0,
+        "precision_0": 0.0,
+        "recall_0": 0.0,
+        "f1_0": 0.0,
+        "precision_1": 0.0,
+        "recall_1": 0.0,
+        "f1_1": 0.0,
+        "macro_f1": 0.0
+      },
+      "different_prediction_count": 0,
+      "mean_probability_absolute_difference": 6.294192930147883e-05,
+      "max_probability_absolute_difference": 0.0004423856735229492,
+      "within_team_D11_macro_f1_tolerance": true
+    },
+    "base_repeat": {
+      "reference_metrics": {
+        "model_name": "distilbert",
+        "split": "validation",
+        "seed": 42,
+        "threshold": 0.5,
+        "macro_f1": 0.4833303914213848,
+        "accuracy": 0.6165951359084406,
+        "precision_0": 0.20765027322404372,
+        "recall_0": 0.2360248447204969,
+        "f1_0": 0.22093023255813954,
+        "precision_1": 0.7616279069767442,
+        "recall_1": 0.7304832713754646,
+        "f1_1": 0.74573055028463,
+        "validation_loss": 0.7883668654040035,
+        "training_seconds": 260.7853398323059
+      },
+      "metric_difference_locked_minus_reference": {
+        "accuracy": -0.0014306151645206988,
+        "precision_0": -0.0011285340936089405,
+        "recall_0": 0.0,
+        "f1_0": -0.0006403774856757749,
+        "precision_1": -0.0004628584330549357,
+        "recall_1": -0.0018587360594795044,
+        "f1_1": -0.0011911390785520615,
+        "macro_f1": -0.0009157582821139321
+      },
+      "different_prediction_count": 1,
+      "mean_probability_absolute_difference": 0.0013958827321962567,
+      "max_probability_absolute_difference": 0.011273443698883057,
+      "within_team_D11_macro_f1_tolerance": true
+    }
+  },
+  "previous_outputs_and_original_inputs_preserved": true,
+  "checkpoint_sha256": "5905a1148e6a3dc93f89256dddd7c1daedc07e2a8cbb67f76c14f3c691a1fa9b",
+  "test_scored": false,
+  "scope": "One locked-environment MPS training run compared with two base-environment runs and the teammate; not a causal attribution to a single package or backend.",
+  "locked_environment_pip_freeze_unchanged_during_run": true,
+  "original_environment_pip_freeze_unchanged": true
+}

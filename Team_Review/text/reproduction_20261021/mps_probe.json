@@ -1,0 +1,45 @@
+{
+  "python": "/usr/local/bin/python3",
+  "python_version": "3.12.4",
+  "platform": "macOS-14.8.9-arm64-arm-64bit",
+  "torch": "2.11.0",
+  "mps_built": true,
+  "mps_available": true,
+  "mps_fallback_environment": null,
+  "scope": "MPS device and repository classifier forward/backward/optimizer smoke check with randomly initialized full-size DistilBERT; no pretrained weights, tokenization, dataset training, or metric reproduction.",
+  "tensor_check": {
+    "device": "mps:0",
+    "loss": 14.0,
+    "gradient": [
+      2.0,
+      4.0,
+      6.0
+    ]
+  },
+  "model_check": {
+    "transformers": "5.18.0",
+    "encoder_weights": "random initialization; standard DistilBERT architecture",
+    "parameters": 66364418,
+    "batch_size": 2,
+    "sequence_length": 128,
+    "layers": 6,
+    "hidden_dimension": 768,
+    "parameter_devices": [
+      "mps:0"
+    ],
+    "logits_device": "mps:0",
+    "logits_shape": [
+      2,
+      2
+    ],
+    "loss": 0.8218592405319214,
+    "encoder_gradient_norm": 14.466595649719238,
+    "classifier_gradient_norm": 19.73997688293457,
+    "all_gradients_finite": true,
+    "adamw_updated_classifier": true,
+    "evaluation_forward_passed": true,
+    "mps_allocated_bytes": 1189721600
+  },
+  "status": "PASS",
+  "elapsed_seconds": 12.419995542004472
+}

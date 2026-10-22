@@ -1,0 +1,27 @@
+{
+  "tokenizer_class": "BertTokenizer",
+  "is_fast": true,
+  "max_length": 128,
+  "splits": {
+    "train": {
+      "rows": 5593,
+      "sha256": {
+        "input_ids": "a577a520d9a0385c897c3c378386893e1b9dfaee01adc050daf8f1321dc3c06d",
+        "attention_mask": "3c02eedc30ee03897d564b0ed1bf892dfddef88d73c288e2d80106ec968af8a6",
+        "labels": "96095c9cd5ca507c99564c9b1fa90b41aa1f5ee386225173d756d94c9fe1032c",
+        "sample_ids": "e9b3a3a431c575c3dbaa9a5a3059d5bd199762791d9b85ca9d9b6e45269971a8",
+        "normalized_text": "40f001a1c275f7094d2e72cb89f12a27fe100104034cafa4326985fc1ffaaa69"
+      }
+    },
+    "validation": {
+      "rows": 699,
+      "sha256": {
+        "input_ids": "e4001b57e58a764cd45e0d7ca84fb6310b2083cfee4ca316d38edb1e3238d39e",
+        "attention_mask": "9ce054aed4a05a321a55d326b723fa40ab5df03ad9856b69d00c23952ce614a7",
+        "labels": "3e2b58f0684427d9172676ef6f9dad5cdf4e1c0123e6463a88400ca008013e41",
+        "sample_ids": "52ddd3be5c43418fbc0949ac59806140c4227c668657d555e2327e1b4089118c",
+        "normalized_text": "bf19fbfc63f5a89b9db4212f0f3f122270f7d8101f6c40b6f9481577c0de0095"
+      }
+    }
+  }
+}

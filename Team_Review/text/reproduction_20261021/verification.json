@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "scope": "Newly trained checkpoint reloaded for Validation evaluation; checks of prediction-label alignment, independently recomputed metrics, and agreement with the best logged epoch.",
+  "numeric_absolute_tolerance": 1e-12,
+  "confusion_matrix_true_rows_predicted_columns": [
+    [
+      38,
+      123
+    ],
+    [
+      146,
+      392
+    ]
+  ],
+  "recomputed_metrics": {
+    "accuracy": 0.6151645207439199,
+    "precision_0": 0.20652173913043478,
+    "recall_0": 0.2360248447204969,
+    "f1_0": 0.22028985507246376,
+    "precision_1": 0.7611650485436893,
+    "recall_1": 0.7286245353159851,
+    "f1_1": 0.7445394112060779,
+    "macro_f1": 0.48241463313927085
+  },
+  "best_logged_epoch": 3,
+  "prediction_rows": 699,
+  "metadata_label_mismatches": 0,
+  "threshold_label_mismatches": 0,
+  "reference_prediction_agreement_count": 633,
+  "reference_prediction_agreement_fraction": 0.9055793991416309,
+  "reference_probability_absolute_difference_mean": 0.05139040851030227,
+  "reference_probability_absolute_difference_max": 0.20406576991081238,
+  "checkpoint_sha256": "7af6ebbad1a5a984c0184e19842006b76b877914fb86b0b6cae7e7b9cac24fcf",
+  "source_and_reference_hashes_unchanged": true,
+  "test_scored": false,
+  "comparison_tolerance": "Shared decision D11 in docs/decisions.md has affects=all and an absolute Validation Macro-F1 tolerance of 0.01. The observed absolute difference is 0.0003849155715473507 and satisfies that criterion. This does not establish identical per-sample predictions or identify the source of differences.",
+  "team_macro_f1_tolerance_satisfied": true
+}

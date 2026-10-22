@@ -1,0 +1,47 @@
+{
+  "status": "COMPLETED",
+  "stages": [
+    {
+      "name": "dataset",
+      "command": [
+        "/usr/local/bin/python3",
+        "src/verify_dataset.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.6107239580014721
+    },
+    {
+      "name": "train",
+      "command": [
+        "/usr/local/bin/python3",
+        "src/train.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 292.80864445801126
+    },
+    {
+      "name": "evaluate",
+      "command": [
+        "/usr/local/bin/python3",
+        "src/evaluate.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 24.596547708002618
+    },
+    {
+      "name": "predictions",
+      "command": [
+        "/usr/local/bin/python3",
+        "-m",
+        "scripts.verify_predictions",
+        "<repository>/outputs/text/20261008_distilbert_frozen_seed42/predictions_validation.csv",
+        "--data_dir",
+        "data/MMSoc_Memotion_exported"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.99464308298775
+    }
+  ],
+  "scope": "Unchanged text training and reloaded-checkpoint Validation evaluation; Test is not scored.",
+  "finished_at_utc": "2026-10-22T02:17:59.519832+00:00"
+}

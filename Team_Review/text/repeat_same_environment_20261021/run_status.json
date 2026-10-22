@@ -1,0 +1,37 @@
+{
+  "status": "COMPLETED",
+  "stages": [
+    {
+      "name": "train",
+      "command": [
+        "/usr/local/bin/python3",
+        "src/train.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 267.7079541669809
+    },
+    {
+      "name": "evaluate",
+      "command": [
+        "/usr/local/bin/python3",
+        "src/evaluate.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 10.139735832985025
+    },
+    {
+      "name": "predictions",
+      "command": [
+        "/usr/local/bin/python3",
+        "-m",
+        "scripts.verify_predictions",
+        "<repository>/outputs/text/repeat_same_environment_20261021/workspace/outputs/text/20261008_distilbert_frozen_seed42/predictions_validation.csv",
+        "--data_dir",
+        "<repository>/data/MMSoc_Memotion_exported"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.8119392920052633
+    }
+  ],
+  "finished_at_utc": "2026-10-22T02:34:46.531355+00:00"
+}

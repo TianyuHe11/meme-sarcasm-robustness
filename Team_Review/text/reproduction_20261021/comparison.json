@@ -1,0 +1,53 @@
+{
+  "reference_metrics": {
+    "model_name": "distilbert",
+    "split": "validation",
+    "seed": 42,
+    "threshold": 0.5,
+    "macro_f1": 0.4820297175677235,
+    "accuracy": 0.586552217453505,
+    "precision_0": 0.21428571428571427,
+    "recall_0": 0.2981366459627329,
+    "f1_0": 0.24935064935064935,
+    "precision_1": 0.7621052631578947,
+    "recall_1": 0.6728624535315985,
+    "f1_1": 0.7147087857847977,
+    "validation_loss": 0.755567700608776,
+    "training_seconds": 251.57708835601807
+  },
+  "reproduction_metrics": {
+    "model_name": "distilbert",
+    "split": "validation",
+    "seed": 42,
+    "threshold": 0.5,
+    "macro_f1": 0.48241463313927085,
+    "accuracy": 0.6151645207439199,
+    "precision_0": 0.20652173913043478,
+    "recall_0": 0.2360248447204969,
+    "f1_0": 0.22028985507246376,
+    "precision_1": 0.7611650485436893,
+    "recall_1": 0.7286245353159851,
+    "f1_1": 0.7445394112060779,
+    "validation_loss": 0.7881741542076007,
+    "training_seconds": 257.2646939754486
+  },
+  "differences_reproduction_minus_reference": {
+    "macro_f1": 0.0003849155715473507,
+    "accuracy": 0.028612303290414864,
+    "precision_0": -0.00776397515527949,
+    "recall_0": -0.06211180124223603,
+    "f1_0": -0.029060794278185587,
+    "precision_1": -0.000940214614205459,
+    "recall_1": 0.055762081784386686,
+    "f1_1": 0.029830625421280232,
+    "validation_loss": 0.03260645359882475,
+    "training_seconds": 5.687605619430542
+  },
+  "interpretation": "Shared decision D11 in docs/decisions.md has affects=all and an absolute Validation Macro-F1 tolerance of 0.01. The observed absolute difference is 0.0003849155715473507 and satisfies that criterion. This does not establish identical per-sample predictions or identify the source of differences.",
+  "team_decision_D11": {
+    "affects": "all",
+    "absolute_macro_f1_tolerance": 0.01,
+    "absolute_macro_f1_difference": 0.0003849155715473507,
+    "within_tolerance": true
+  }
+}
