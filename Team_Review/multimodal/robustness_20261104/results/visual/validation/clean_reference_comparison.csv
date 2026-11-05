@@ -1,0 +1,4 @@
+seed,run_id,historical_clean_macro_f1,shared_clean_macro_f1,absolute_difference,tolerance,status
+42,20261016_distilbert_clip_seed42,0.533637,0.5336372734348939,2.734348938382425e-07,0.01,passed
+43,20261016_distilbert_clip_frozen_seed43,0.531473,0.531472516797539,4.832024609324748e-07,0.01,passed
+44,20261016_distilbert_clip_frozen_seed44,0.544058,0.5440583491461101,3.491461100235682e-07,0.01,passed

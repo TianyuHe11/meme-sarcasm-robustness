@@ -1,0 +1,21 @@
+# Python 3.12. Install torch==2.11.0 and torchvision==0.26.0 separately
+# for your platform. CPU evaluation is sufficient; see the handoff README.
+# Exact versions used for the 2026-11-04 robustness evaluation, without changing
+# the original training environment lock or serving dependencies.
+transformers==5.18.0
+huggingface-hub==1.33.0
+tokenizers==0.23.2
+safetensors==0.8.0
+numpy==2.5.2
+pandas==3.0.6
+scikit-learn==1.9.1
+scipy==1.18.1
+matplotlib==3.11.2
+pillow==12.3.0
+tqdm==4.70.1
+PyYAML==6.0.3
+packaging==26.3
+filelock==3.32.3
+regex==2026.9.29
+httpx==0.28.1
+fsspec==2026.7.0

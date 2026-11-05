@@ -1,5 +1,7 @@
 # Multimodal results and review / 多模态结果与核对
 
+2026-11-04 follow-up / 后续：[视觉与文本鲁棒性交接](robustness_20261104/README.md)，含配对图片 MLP 对照、固定文本噪声、精简结果、完整 ZIP 的复现命令和待组员审核事项。下面保留原基线报告。
+
 Validation split only (699 samples), threshold 0.5, model selection by validation Macro-F1, weighted cross-entropy with train-only class weights (w0 = 2.281, w1 = 0.640). Test was not scored. All multimodal training ran on CPU; the baseline's image features are the image group's CUDA cache.
 
 仅 Validation（699 个样本）；阈值 0.5；按 Validation Macro-F1 选择模型；加权交叉熵，类别权重只来自 Train（w0 = 2.281，w1 = 0.640）。Test 未评分。所有多模态训练都在 CPU 上完成；基线的图片特征是图片组的 CUDA 缓存。

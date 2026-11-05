@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "prediction_files": 24,
+  "shared_prediction_files": 24,
+  "rows_per_file": 699,
+  "prediction_rows": 16776,
+  "metric_records": 24,
+  "aggregate_records": 8,
+  "original_outputs_hash_checked": 74,
+  "source_validation_metadata_unchanged": true,
+  "gray_true_negative_counts": {
+    "42": 0,
+    "43": 0,
+    "44": 1
+  },
+  "gray_predicted_zero_counts": {
+    "42": 3,
+    "43": 2,
+    "44": 10
+  },
+  "historical_clean_drift": [
+    {
+      "seed": 42,
+      "label_disagreements": 0,
+      "max_absolute_probability_drift": 0.016284555196762085,
+      "mean_absolute_probability_drift": 0.000591912145941393
+    },
+    {
+      "seed": 43,
+      "label_disagreements": 0,
+      "max_absolute_probability_drift": 0.027423858642578125,
+      "mean_absolute_probability_drift": 0.0005297914982769367
+    },
+    {
+      "seed": 44,
+      "label_disagreements": 0,
+      "max_absolute_probability_drift": 0.009427249431610107,
+      "mean_absolute_probability_drift": 0.0005037876188112836
+    }
+  ],
+  "method": "Independent confusion-count formulas; sample SD ddof=1; no model fitting",
+  "training_performed": false,
+  "test_scored": false
+}

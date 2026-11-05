@@ -1,5 +1,7 @@
 # Meme Sarcasm Robustness
 
+2026-11-04 update / 更新：[多模态鲁棒性交接、精简结果与组员复现入口](Team_Review/multimodal/robustness_20261104/README.md)。基于既有冻结模型完成视觉/文本压力测试，未训练新模型、未评分 Test。
+
 CSCI 566 baselines for binary meme sarcasm detection on Memotion: an image model (frozen CLIP ViT-B/32 + a linear head), a multimodal model (frozen DistilBERT + frozen CLIP + a fusion MLP) with unimodal ablations, and an HTTP service for the multimodal model. Everything runs on CPU.
 
 CSCI 566 梗图讽刺二分类项目（Memotion）：图片模型（冻结 CLIP ViT-B/32 + 线性分类头）、多模态模型（冻结 DistilBERT + 冻结 CLIP + 融合 MLP）及单模态对照，以及多模态模型的 HTTP 服务。全部可在 CPU 上运行。

@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "prediction_sets": 66,
+  "rows_per_set": 699,
+  "derived_strings_checked": 7689,
+  "metrics_independently_recounted": true,
+  "probability_diagnostics_recounted": true,
+  "aggregates_checked": 22,
+  "protocol_fingerprint": "ff6e690078fa5391d64764b92da0cc2351a34cef58b779b3bdc456ffb124b834",
+  "clean_feature_parity": {
+    "max_abs_error": 8.106231689453125e-06,
+    "mean_abs_error": 2.126017903947286e-07,
+    "max_abs_tolerance": 0.0001,
+    "passed": true
+  },
+  "clean_prediction_drift": [
+    {
+      "seed": 42,
+      "label_disagreements": 0,
+      "max_abs_probability_difference": 2.115964889526367e-06
+    },
+    {
+      "seed": 43,
+      "label_disagreements": 0,
+      "max_abs_probability_difference": 2.9206275939941406e-06
+    },
+    {
+      "seed": 44,
+      "label_disagreements": 0,
+      "max_abs_probability_difference": 1.7285346984863281e-06
+    }
+  ],
+  "training_performed": false,
+  "test_scored": false,
+  "source_manifest_sha256": "91026ecb668c5accbe9bee6bff5358f636a389bc5c8af10074ebea8a4e2a933d",
+  "image_control_manifest_sha256": "c437b662875cea806ed38207b286cb02c8345aa09f1f82c192702bf31236b62d",
+  "analysis_script_sha256": "e5da3a107dd6de085f09a8c6b6224a19ba4db84e4d6587404222520691648f5a",
+  "bootstrap": {
+    "replicates": 4000,
+    "seed": 20261104,
+    "pairing": "same sampled IDs for every condition/model/seed",
+    "scope": "conditional on fixed checkpoints and one synthetic perturbation realization",
+    "multiple_comparisons_adjusted": false
+  },
+  "case_count": 6,
+  "team_semantic_review_completed": false
+}

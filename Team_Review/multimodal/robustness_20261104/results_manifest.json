@@ -1,0 +1,104 @@
+{
+  "results/visual/validation/aggregate.csv": {
+    "source": "outputs/multimodal_visual/visual_v1_20261104/validation/aggregate.csv",
+    "source_sha256": "4cf466b14ce2ee796687c97b339a5390adcba085657d1ab9d8503d1ac3e12805",
+    "curated_sha256": "4cf466b14ce2ee796687c97b339a5390adcba085657d1ab9d8503d1ac3e12805",
+    "transformation": "byte-identical copy"
+  },
+  "results/visual/validation/clean_reference_comparison.csv": {
+    "source": "outputs/multimodal_visual/visual_v1_20261104/validation/clean_reference_comparison.csv",
+    "source_sha256": "0c64cef279054045d1a2ec54d658dbb4b8a8c2affcedfb3f73f8638c27ad6f92",
+    "curated_sha256": "0c64cef279054045d1a2ec54d658dbb4b8a8c2affcedfb3f73f8638c27ad6f92",
+    "transformation": "byte-identical copy"
+  },
+  "results/visual/validation/analysis/audit.json": {
+    "source": "outputs/multimodal_visual/visual_v1_20261104/validation/analysis/audit.json",
+    "source_sha256": "876cedb9b3b522e2966f70930b53274755a25ae52d9d74897fcef09627701553",
+    "curated_sha256": "876cedb9b3b522e2966f70930b53274755a25ae52d9d74897fcef09627701553",
+    "transformation": "byte-identical copy"
+  },
+  "results/visual/validation/analysis/visual_macro_f1_comparison.png": {
+    "source": "outputs/multimodal_visual/visual_v1_20261104/validation/analysis/visual_macro_f1_comparison.png",
+    "source_sha256": "6969b28af95929381164cb35fe316a0e062c67aeba676cbb7c7b6ae5b6a306aa",
+    "curated_sha256": "6969b28af95929381164cb35fe316a0e062c67aeba676cbb7c7b6ae5b6a306aa",
+    "transformation": "byte-identical copy"
+  },
+  "results/image_mlp/validation/aggregate.csv": {
+    "source": "outputs/multimodal_visual/image_mlp_control_20261104/validation/aggregate.csv",
+    "source_sha256": "497f6c1756e993b531ba834ba636dd661063233efb4d6869bcaf20943151367d",
+    "curated_sha256": "497f6c1756e993b531ba834ba636dd661063233efb4d6869bcaf20943151367d",
+    "transformation": "byte-identical copy"
+  },
+  "results/image_mlp/analysis/comparison.csv": {
+    "source": "outputs/multimodal_visual/image_mlp_control_20261104/analysis/comparison.csv",
+    "source_sha256": "d95703370005d87a86f804c3f920504ecb2e1695d39b7406a3a7e04d822e2c85",
+    "curated_sha256": "d95703370005d87a86f804c3f920504ecb2e1695d39b7406a3a7e04d822e2c85",
+    "transformation": "byte-identical copy"
+  },
+  "results/image_mlp/analysis/comparison_by_seed.csv": {
+    "source": "outputs/multimodal_visual/image_mlp_control_20261104/analysis/comparison_by_seed.csv",
+    "source_sha256": "25dbff10a1c8ae52b6cec1a1248102326055aefc8aa578a224b9115895c284b3",
+    "curated_sha256": "25dbff10a1c8ae52b6cec1a1248102326055aefc8aa578a224b9115895c284b3",
+    "transformation": "byte-identical copy"
+  },
+  "results/image_mlp/analysis/audit.json": {
+    "source": "outputs/multimodal_visual/image_mlp_control_20261104/analysis/audit.json",
+    "source_sha256": "4215060f874decbe0166124061f29b5108a636a58a63cdfb21393bed7431598f",
+    "curated_sha256": "4215060f874decbe0166124061f29b5108a636a58a63cdfb21393bed7431598f",
+    "transformation": "byte-identical copy"
+  },
+  "results/image_mlp/analysis/three_model_comparison.png": {
+    "source": "outputs/multimodal_visual/image_mlp_control_20261104/analysis/three_model_comparison.png",
+    "source_sha256": "3faca2bb438622b890e16133d2c844a15c1b58d7ddad620fc4b7ad470ef6b931",
+    "curated_sha256": "3faca2bb438622b890e16133d2c844a15c1b58d7ddad620fc4b7ad470ef6b931",
+    "transformation": "byte-identical copy"
+  },
+  "results/image_mlp/analysis/review_cases.csv": {
+    "source": "outputs/multimodal_visual/image_mlp_control_20261104/analysis/review_cases.csv",
+    "source_sha256": "5896e63ed3bc33bd8fda86e7af0f573430ccc3f7f32355343398dd5f6193bedb",
+    "curated_sha256": "3c07ca3a8707cb3272aedc357ed9dc5f7860592c7f92f517ecf6a37bc53b0c7b",
+    "transformation": "absolute image path replaced by dataset-relative path"
+  },
+  "results/text/validation/aggregate.csv": {
+    "source": "outputs/multimodal_text/text_v1_20261104/validation/aggregate.csv",
+    "source_sha256": "754c244a788e51f57d59ed608c32f42acebcf4f16ec2a2f41965a1f583fcbbf2",
+    "curated_sha256": "754c244a788e51f57d59ed608c32f42acebcf4f16ec2a2f41965a1f583fcbbf2",
+    "transformation": "byte-identical copy"
+  },
+  "results/text/validation/effective_text_changes.csv": {
+    "source": "outputs/multimodal_text/text_v1_20261104/validation/effective_text_changes.csv",
+    "source_sha256": "500074f53c6e46ef8aff34e5a9219fb161dce56101021c1f0aa032f6ee5033dd",
+    "curated_sha256": "500074f53c6e46ef8aff34e5a9219fb161dce56101021c1f0aa032f6ee5033dd",
+    "transformation": "byte-identical copy"
+  },
+  "results/text/analysis/verified_comparison.csv": {
+    "source": "outputs/multimodal_text/text_v1_20261104/analysis/verified_comparison.csv",
+    "source_sha256": "77dfe061ca654389fd308f07fa538319b78987210b19f07f76864c00406085c4",
+    "curated_sha256": "77dfe061ca654389fd308f07fa538319b78987210b19f07f76864c00406085c4",
+    "transformation": "byte-identical copy"
+  },
+  "results/text/analysis/audit.json": {
+    "source": "outputs/multimodal_text/text_v1_20261104/analysis/audit.json",
+    "source_sha256": "5df26c79342b1ecf87b943c53f33d24fc225266ff91ff46166e09e20761d80ef",
+    "curated_sha256": "5df26c79342b1ecf87b943c53f33d24fc225266ff91ff46166e09e20761d80ef",
+    "transformation": "byte-identical copy"
+  },
+  "results/text/analysis/text_noise_curves.png": {
+    "source": "outputs/multimodal_text/text_v1_20261104/analysis/text_noise_curves.png",
+    "source_sha256": "4616b98e96465b9a0b83d2262db5dc107243a2904a73b097e4144c1ff33cde53",
+    "curated_sha256": "4616b98e96465b9a0b83d2262db5dc107243a2904a73b097e4144c1ff33cde53",
+    "transformation": "byte-identical copy"
+  },
+  "results/text/analysis/text_missing_diagnostic.png": {
+    "source": "outputs/multimodal_text/text_v1_20261104/analysis/text_missing_diagnostic.png",
+    "source_sha256": "29ce895726a7e9f3c5909ae0a04bdd211767c1da663792fd1c45e4a9f2c9d588",
+    "curated_sha256": "29ce895726a7e9f3c5909ae0a04bdd211767c1da663792fd1c45e4a9f2c9d588",
+    "transformation": "byte-identical copy"
+  },
+  "results/text/analysis/review_cases.csv": {
+    "source": "outputs/multimodal_text/text_v1_20261104/analysis/review_cases.csv",
+    "source_sha256": "89e24a599b502d5a280b685439b3bc98155021aaa97dc960ebed4af59f84099e",
+    "curated_sha256": "89e24a599b502d5a280b685439b3bc98155021aaa97dc960ebed4af59f84099e",
+    "transformation": "byte-identical copy"
+  }
+}
