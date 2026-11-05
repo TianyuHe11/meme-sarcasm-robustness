@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "validated_utc": "2026-11-05T02:36:24.386884+00:00",
+  "archive_name": "multimodal-robustness-handoff-20261104.zip",
+  "archive_bytes": 320901184,
+  "archive_sha256": "7e64decf4e2e5f0f130f0ae44f51808e8f6e15032385afc5760a24e15e6e1456",
+  "archive_code_revision": "036e0ad41ea5730dda1be05f5c39b06e09ec0f8d",
+  "github_note": "This post-build QA record follows the archive core commit; no evaluation source changed.",
+  "primary_mlp_heads": 9,
+  "inherited_small_linear_heads": 3,
+  "qa": {
+    "fresh_directory_extracted_from_zip": true,
+    "verify_passed": true,
+    "audit_passed": true,
+    "smoke_passed_as_part_of_full": true,
+    "full_passed": true,
+    "related_unit_tests_passed": 14,
+    "full_prediction_sets_compared": 114,
+    "prediction_rows_compared": 79686,
+    "label_disagreements_with_reference": 0,
+    "max_abs_probability_difference": 0.0,
+    "max_absolute_metric_difference": 0.0,
+    "training_performed": false,
+    "test_scored": false,
+    "reused_existing_python_environment": true,
+    "fresh_environment_installation_tested": false,
+    "independent_teammate_reproduction_completed": false,
+    "team_semantic_review_completed": false
+  },
+  "log_sha256": {
+    "qa_verify_20261104.log": "b781c4e9f419d1d8a1529cd4ea66da5bd04e1dc8e595e31d05c71d460b4d3976",
+    "qa_audit_20261104.log": "14c6878f338210fb715349c2b10f931b687ddef79c6184910fabcc2e642ccaa4",
+    "qa_full_20261104.log": "4a0834f72227e05434010a860a0d4366d1051aad50ed10bdc96765472d480995"
+  }
+}
