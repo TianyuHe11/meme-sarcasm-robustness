@@ -1,0 +1,4 @@
+3.12.11 (main, Jul 23 2025, 00:32:20) [MSC v.1944 64 bit (AMD64)]
+2.11.0+cpu 0.26.0+cpu 5.18.0
+CUDA: False
+CPU/MPS

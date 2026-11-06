@@ -1,0 +1,12 @@
+condition,operation,rate,n,text_changed,token_input_changed,truncated,no_text,eligible_units,changed_units,realized_rate_weighted
+clean,clean,0.0,699,0,0,0,0,0,0,0.0
+char_delete_05,char_delete,0.05,699,667,667,0,0,46427,1996,0.04299222435220884
+char_delete_10,char_delete,0.1,699,693,693,0,0,46427,4332,0.0933077734938721
+char_delete_20,char_delete,0.2,699,698,698,0,0,46427,9003,0.1939173325866414
+char_substitute_05,char_substitute,0.05,699,667,667,0,0,46427,1996,0.04299222435220884
+char_substitute_10,char_substitute,0.1,699,693,693,0,0,46427,4332,0.0933077734938721
+char_substitute_20,char_substitute,0.2,699,698,698,2,0,46427,9003,0.1939173325866414
+word_delete_10,word_delete,0.1,699,489,489,0,0,10214,701,0.06863129038574506
+word_delete_20,word_delete,0.2,699,669,669,0,0,10214,1768,0.17309575093009594
+word_delete_30,word_delete,0.3,699,680,680,0,0,10214,2758,0.27002153906402976
+no_text,no_text,1.0,699,699,699,0,699,0,0,0.0

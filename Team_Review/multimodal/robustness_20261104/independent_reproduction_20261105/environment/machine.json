@@ -1,0 +1,11 @@
+{
+  "recorded_by": "PowerShell Get-CimInstance (Win32_Processor / Win32_ComputerSystem / Win32_OperatingSystem) and nvidia-smi, 2026-11-05",
+  "computer": "LENOVO 82JQ (laptop)",
+  "cpu": "AMD Ryzen 7 5800H with Radeon Graphics, 8 cores / 16 logical processors (AMD64 Family 25 Model 80 Stepping 0)",
+  "torch_cpu_capability": "AVX2 (torch.backends.cpu.get_cpu_capability)",
+  "ram_gb": 15.9,
+  "os": "Microsoft Windows 11 Pro (专业版) 10.0.26200, build 26200, 64-bit",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU (driver 581.42) - NOT used: torch 2.11.0+cpu wheel, all inference on CPU",
+  "evaluation_threads": "OMP_NUM_THREADS=4 and MKL_NUM_THREADS=4 for every step (set by reproduce_multimodal_handoff.py); evaluate_image_mlp_control.py and evaluate_text_robustness.py additionally call torch.set_num_threads(4)",
+  "python": "CPython 3.12.11 (main, Jul 23 2025) [MSC v.1944 64 bit (AMD64)], uv-managed build, fresh venv created with: uv venv --python 3.12.11 --seed"
+}

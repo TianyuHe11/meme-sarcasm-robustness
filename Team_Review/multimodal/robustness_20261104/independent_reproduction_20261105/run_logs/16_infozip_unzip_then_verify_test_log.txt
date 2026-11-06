@@ -1,0 +1,19 @@
+### 2026-11-05T16:28:42-08:00 test: extract the handoff ZIP with Git-Bash Info-ZIP unzip, then run verify
+UnZip 6.00 of 20 April 2009, by Info-ZIP.  Maintained by C. Spieler.  Send
+unzip exit=0
+names of the Chinese files as written by unzip:
+SUMMARY_õ©¡µûç.md
+ÕÅéµò¦þí«ޫñÕø×Õñ쵿íµØ+.txt
+README_Þ+ÉÞíî޻¦µÄ.txt
+þ+ÖÕñܵ¿íµÇüþ+äþÜäµÂêµü».txt
+ڬî޻üޫ¦բò.txt
+Traceback (most recent call last):
+  File "E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\tmp_infozip_unzip_test\multimodal-robustness-handoff-20261104\repo\scripts\reproduce_multimodal_handoff.py", line 117, in <module>
+    main()
+  File "E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\tmp_infozip_unzip_test\multimodal-robustness-handoff-20261104\repo\scripts\reproduce_multimodal_handoff.py", line 59, in main
+    manifest = verify_handoff(root)
+               ^^^^^^^^^^^^^^^^^^^^
+  File "E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\tmp_infozip_unzip_test\multimodal-robustness-handoff-20261104\repo\scripts\reproduce_multimodal_handoff.py", line 38, in verify_handoff
+    raise ValueError(f'Unsafe/missing handoff member: {relative}')
+ValueError: Unsafe/missing handoff member: assets/image_visual_handoff/README_运行说明.txt
+verify exit=1

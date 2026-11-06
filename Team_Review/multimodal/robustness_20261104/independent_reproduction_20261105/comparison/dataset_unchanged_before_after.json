@@ -1,0 +1,8 @@
+{
+  "dataset_root": "E:/Project/USC_master/Courses/cs566/big_proj/data/MMSoc_Memotion_exported (extracted from MMSoc_Memotion_exported.zip)",
+  "files": 6995,
+  "tree_digest_before": "701f958c50cb5e3617b4d0bd3cbca6fa326c9a1765405321bc42391bb2145b4a",
+  "tree_digest_after": "701f958c50cb5e3617b4d0bd3cbca6fa326c9a1765405321bc42391bb2145b4a",
+  "identical_before_after": true,
+  "note": "tree digest = SHA256 of the TSV manifest (relative_path, size, sha256 of every file); full TSVs kept in the local evidence archive"
+}

@@ -1,0 +1,4 @@
+zip: multimodal-visual-handoff-20261103 3(1).zip sha256: cfec12ac87f818a8baeef461dc4486b65fea424f1a2607cb86f25f08945d6271
+members: 67 top-level prefixes: ['multimodal-visual-handoff-20261103 3']
+identical=67 different=0 only_in_original_zip=0
+only in handoff assets/image_visual_handoff: []

@@ -1,0 +1,2 @@
+E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\semantic_review\figures\core_cases_visual_8.jpg 8
+E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\semantic_review\figures\core_cases_text_5.jpg 5

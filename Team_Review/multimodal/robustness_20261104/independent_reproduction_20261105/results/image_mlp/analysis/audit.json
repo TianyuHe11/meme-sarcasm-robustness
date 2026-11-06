@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "audited_prediction_sets": 48,
+  "rows_per_set": 699,
+  "threshold": 0.5,
+  "training_performed": false,
+  "test_scored": false,
+  "source_validation_sha256": "bd4f211eefaf5af8ea49c7b815bad5eae469f4e27d6d9d967121d7b9c875414c",
+  "control_manifest_sha256": "f48ec66f938cc89f57cba04bb7b908c53e308e38730cb0f93ffae8feb4ab98b9",
+  "fusion_manifest_sha256": "5412e61d0de3592cbc2d8fbee8e22c6002423f6565d0332014edc92b6c0fc8a0",
+  "analysis_script_sha256": "ad1e176eac9c201911c179e60c8fe4a752314f9ae52a49160e1905839b0d3e39",
+  "bootstrap": {
+    "replicates": 4000,
+    "seed": 20261104,
+    "sampling": "paired sample IDs with replacement; average F1 across saved seeds",
+    "scope": "conditional on these fixed checkpoints, this validation set, and one perturbation realization",
+    "multiple_comparisons_adjusted": false,
+    "causal_or_confirmatory_claim": false
+  },
+  "case_population_counts": {
+    "clean_fusion_helps_all_3_seeds": 4,
+    "clean_fusion_hurts_all_3_seeds": 12,
+    "occlusion25_rescue_all_3_seeds": 8,
+    "gray_loses_class0_clean_majority_correct": 40
+  },
+  "cases_selected": 8,
+  "human_semantic_review_completed": false
+}

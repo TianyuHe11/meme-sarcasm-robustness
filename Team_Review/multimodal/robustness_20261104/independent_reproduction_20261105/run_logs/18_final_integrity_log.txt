@@ -1,0 +1,25 @@
+### 2026-11-05T17:18:20-08:00 FINAL integrity check (after all runs, unit tests and supplementary checks)
+## 1. handoff SHA256SUMS (CRLF stripped):
+all 722 listed files OK
+files on disk under handoff (excluding SHA256SUMS.txt): 722
+unlisted files under handoff:
+(end)
+__pycache__/.pytest_cache dirs under handoff: 0
+## 2. handoff verify mode:
+VERIFIED: 721 files; code revision 036e0ad41ea5730dda1be05f5c39b06e09ec0f8d
+verify exit=0
+## 3. dataset tree FINAL vs BEFORE:
+root=E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported
+files=6995 bytes=739533258
+tree_digest_sha256=701f958c50cb5e3617b4d0bd3cbca6fa326c9a1765405321bc42391bb2145b4a
+BEFORE vs FINAL identical: yes
+## 4. original ZIPs:
+7e64decf4e2e5f0f130f0ae44f51808e8f6e15032385afc5760a24e15e6e1456 */e/Project/USC_master/Courses/cs566/big_proj/lastest/multimodal-robustness-handoff-20261104.zip
+9d019fb4b7a7427cd23154916c79075d372602bc8e83b8237af271a579ae330c */e/Project/USC_master/Courses/cs566/big_proj/data/MMSoc_Memotion_exported.zip
+## 5. handoff ZIP vs GitHub multimodal_yi Team_Review/multimodal/robustness_20261104/handoff_release.json (commit dc06cd0): archive_sha256 7e64decf4e2e5f0f130f0ae44f51808e8f6e15032385afc5760a24e15e6e1456, archive_bytes 320901184
+local ZIP bytes: 320901184
+## 6. new full outputs still match their own manifests (output_sha256):
+visual/validation entries 74 mismatched 0
+image_mlp/validation entries 27 mismatched 0
+text/validation entries 92 mismatched 0
+### 2026-11-05T17:18:37-08:00 done

@@ -1,0 +1,9 @@
+### first attempt (raw 'sha256sum -c SHA256SUMS.txt') failed for every line because SHA256SUMS.txt uses CRLF line endings; head of that output:
+### 2026-11-05T16:09:02-08:00 independent check: sha256sum -c SHA256SUMS.txt (GNU coreutils, not the handoff's own code)
+sha256sum (GNU coreutils) 8.32
+sha256sum: 'MANIFEST.json'$'\r': No such file or directory
+MANIFEST.json: FAILED open or read
+sha256sum: 'README.md'$'\r': No such file or directory
+README.md: FAILED open or read
+... (722 lines 'FAILED open or read')
+CRLF lines in SHA256SUMS.txt: 722 of 722

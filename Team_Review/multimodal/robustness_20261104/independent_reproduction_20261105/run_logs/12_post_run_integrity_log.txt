@@ -1,0 +1,23 @@
+### 2026-11-05T16:24:35-08:00 post-run integrity checks
+## 1. full log tail (handoff re-verified at the end of full):
+3:VERIFIED: 721 files; code revision 036e0ad41ea5730dda1be05f5c39b06e09ec0f8d
+318:VERIFIED: 721 files; code revision 036e0ad41ea5730dda1be05f5c39b06e09ec0f8d
+319:FULL COMPLETE: E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105; no training or Test scoring
+320:### exit=0
+## 2. dataset tree AFTER all runs:
+root=E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported
+files=6995 bytes=739533258
+tree_digest_sha256=701f958c50cb5e3617b4d0bd3cbca6fa326c9a1765405321bc42391bb2145b4a
+BEFORE vs AFTER manifests identical: yes
+## 3. handoff SHA256SUMS (CRLF stripped) after all runs:
+all 722 listed files OK
+files on disk under handoff (excluding SHA256SUMS.txt): 722
+unlisted files under handoff:
+(end)
+directories named __pycache__/.pytest_cache under handoff: 0
+## 4. handoff verify mode again:
+VERIFIED: 721 files; code revision 036e0ad41ea5730dda1be05f5c39b06e09ec0f8d
+verify exit=0
+## 5. original zips unchanged:
+7e64decf4e2e5f0f130f0ae44f51808e8f6e15032385afc5760a24e15e6e1456 */e/Project/USC_master/Courses/cs566/big_proj/lastest/multimodal-robustness-handoff-20261104.zip
+9d019fb4b7a7427cd23154916c79075d372602bc8e83b8237af271a579ae330c */e/Project/USC_master/Courses/cs566/big_proj/data/MMSoc_Memotion_exported.zip

@@ -1,0 +1,7 @@
+relative_path,in_ref,in_new,bytes_identical,csv_rows_ref,csv_rows_new,csv_header_equal,csv_numeric_cells_different,csv_max_abs_numeric_diff,csv_text_cells_different
+audit.json,True,True,True,,,,,,
+comparison.csv,True,True,True,,,,,,
+comparison_by_seed.csv,True,True,True,,,,,,
+paired_correctness_by_class.csv,True,True,True,,,,,,
+review_cases.csv,True,True,False,9,9,True,0,0.0,8
+three_model_comparison.png,True,True,True,,,,,,

@@ -1,0 +1,13 @@
+### 2026-11-05T16:08:05-08:00
+handoff_zip:
+7e64decf4e2e5f0f130f0ae44f51808e8f6e15032385afc5760a24e15e6e1456 */e/Project/USC_master/Courses/cs566/big_proj/lastest/multimodal-robustness-handoff-20261104.zip
+data_zip:
+9d019fb4b7a7427cd23154916c79075d372602bc8e83b8237af271a579ae330c */e/Project/USC_master/Courses/cs566/big_proj/data/MMSoc_Memotion_exported.zip
+metadata.csv:
+dbb4908d159e0560c97cd5670e6f8a4870d6f8e4dce2ec018169f9acf85cc0b9 */e/Project/USC_master/Courses/cs566/big_proj/data/MMSoc_Memotion_exported/train/metadata.csv
+bd4f211eefaf5af8ea49c7b815bad5eae469f4e27d6d9d967121d7b9c875414c */e/Project/USC_master/Courses/cs566/big_proj/data/MMSoc_Memotion_exported/validation/metadata.csv
+64943eb343381fd4fc326e1028d3a4e5da7fdef82f646ded203787ee4100f165 */e/Project/USC_master/Courses/cs566/big_proj/data/MMSoc_Memotion_exported/test/metadata.csv
+expected validation metadata (MANIFEST.json dataset_validation_metadata_sha256): bd4f211eefaf5af8ea49c7b815bad5eae469f4e27d6d9d967121d7b9c875414c
+external .sha256 files next to the zip:
+ls: cannot access '/e/Project/USC_master/Courses/cs566/big_proj/lastest/*.sha256': No such file or directory
+ls: cannot access '/e/Project/USC_master/Courses/cs566/big_proj/lastest/*/*.sha256': No such file or directory

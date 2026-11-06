@@ -1,0 +1,2 @@
+# Keep review evidence byte-identical on every platform (SHA256 values in results_manifest.json).
+* -text

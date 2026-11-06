@@ -1,0 +1,167 @@
+### 2026-11-05T16:14:48-08:00 cwd=E:/Project/USC_master/Courses/cs566/big_proj/lastest/repro_20261105/handoff/multimodal-robustness-handoff-20261104
+### CMD: E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\venv312\Scripts\python.exe repo/scripts/reproduce_multimodal_handoff.py --mode audit --data E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported --out E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\audit_20261105
+VERIFIED: 721 files; code revision 036e0ad41ea5730dda1be05f5c39b06e09ec0f8d
+RUN E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\venv312\Scripts\python.exe -X utf8 E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\repo\scripts\summarize_visual_validation.py --run-dir E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\audit_20261105\visual\validation --bundle E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\image_visual_handoff --data E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported
+{
+  "passed": true,
+  "prediction_files": 24,
+  "shared_prediction_files": 24,
+  "rows_per_file": 699,
+  "prediction_rows": 16776,
+  "metric_records": 24,
+  "aggregate_records": 8,
+  "original_outputs_hash_checked": 74,
+  "source_validation_metadata_unchanged": true,
+  "gray_true_negative_counts": {
+    "42": 0,
+    "43": 0,
+    "44": 1
+  },
+  "gray_predicted_zero_counts": {
+    "42": 3,
+    "43": 2,
+    "44": 10
+  },
+  "historical_clean_drift": [
+    {
+      "seed": 42,
+      "label_disagreements": 0,
+      "max_absolute_probability_drift": 0.016284555196762085,
+      "mean_absolute_probability_drift": 0.000591912145941393
+    },
+    {
+      "seed": 43,
+      "label_disagreements": 0,
+      "max_absolute_probability_drift": 0.027423858642578125,
+      "mean_absolute_probability_drift": 0.0005297914982769367
+    },
+    {
+      "seed": 44,
+      "label_disagreements": 0,
+      "max_absolute_probability_drift": 0.009427249431610107,
+      "mean_absolute_probability_drift": 0.0005037876188112836
+    }
+  ],
+  "method": "Independent confusion-count formulas; sample SD ddof=1; no model fitting",
+  "training_performed": false,
+  "test_scored": false
+}
+clean           image=0.529866 fusion=0.536389 image_drop=+0.000000 fusion_drop=+0.000000
+blur_sigma1     image=0.503398 fusion=0.513608 image_drop=+0.026467 fusion_drop=+0.022781
+blur_sigma2     image=0.459904 fusion=0.518537 image_drop=+0.069962 fusion_drop=+0.017853
+blur_sigma4     image=0.463543 fusion=0.468100 image_drop=+0.066323 fusion_drop=+0.068290
+occlusion_10    image=0.510958 fusion=0.528947 image_drop=+0.018908 fusion_drop=+0.007442
+occlusion_25    image=0.495759 fusion=0.540597 image_drop=+0.034107 fusion_drop=-0.004208
+occlusion_40    image=0.510918 fusion=0.528913 image_drop=+0.018948 fusion_drop=+0.007476
+gray            image=0.434923 fusion=0.434846 image_drop=+0.094942 fusion_drop=+0.101543
+RUN E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\venv312\Scripts\python.exe -X utf8 E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\repo\scripts\analyze_image_mlp_control.py --control E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\audit_20261105\image_mlp\validation --fusion E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\audit_20261105\visual\validation --bundle E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\image_visual_handoff --data E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported
+{
+  "passed": true,
+  "audited_prediction_sets": 48,
+  "rows_per_set": 699,
+  "threshold": 0.5,
+  "training_performed": false,
+  "test_scored": false,
+  "source_validation_sha256": "bd4f211eefaf5af8ea49c7b815bad5eae469f4e27d6d9d967121d7b9c875414c",
+  "control_manifest_sha256": "c437b662875cea806ed38207b286cb02c8345aa09f1f82c192702bf31236b62d",
+  "fusion_manifest_sha256": "c91135f1a8f27a8130f6f4f8af49113d70a6c9ac86027c724729fb7465201b30",
+  "analysis_script_sha256": "ad1e176eac9c201911c179e60c8fe4a752314f9ae52a49160e1905839b0d3e39",
+  "bootstrap": {
+    "replicates": 4000,
+    "seed": 20261104,
+    "sampling": "paired sample IDs with replacement; average F1 across saved seeds",
+    "scope": "conditional on these fixed checkpoints, this validation set, and one perturbation realization",
+    "multiple_comparisons_adjusted": false,
+    "causal_or_confirmatory_claim": false
+  },
+  "case_population_counts": {
+    "clean_fusion_helps_all_3_seeds": 4,
+    "clean_fusion_hurts_all_3_seeds": 12,
+    "occlusion25_rescue_all_3_seeds": 8,
+    "gray_loses_class0_clean_majority_correct": 40
+  },
+  "cases_selected": 8,
+  "human_semantic_review_completed": false
+}
+clean            image MLP 0.545903; fusion 0.536389; delta -0.009514; CI [-0.035511, +0.017998]
+blur_sigma1      image MLP 0.511751; fusion 0.513608; delta +0.001858; CI [-0.028038, +0.032270]
+blur_sigma2      image MLP 0.517779; fusion 0.518537; delta +0.000758; CI [-0.028964, +0.032028]
+blur_sigma4      image MLP 0.447919; fusion 0.468100; delta +0.020181; CI [-0.008154, +0.050336]
+occlusion_10     image MLP 0.512288; fusion 0.528947; delta +0.016659; CI [-0.008602, +0.043162]
+occlusion_25     image MLP 0.522355; fusion 0.540597; delta +0.018242; CI [-0.007245, +0.044363]
+occlusion_40     image MLP 0.530315; fusion 0.528913; delta -0.001403; CI [-0.029204, +0.026462]
+gray             image MLP 0.434923; fusion 0.434846; delta -0.000077; CI [-0.003390, +0.005010]
+RUN E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\venv312\Scripts\python.exe -X utf8 E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\repo\scripts\analyze_text_robustness.py --run E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\audit_20261105\text\validation --bundle E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\image_visual_handoff --data E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported --image-control E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\audit_20261105\image_mlp\validation --fusion-reference E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\audit_20261105\visual\validation
+{
+  "passed": true,
+  "prediction_sets": 66,
+  "rows_per_set": 699,
+  "derived_strings_checked": 7689,
+  "metrics_independently_recounted": true,
+  "probability_diagnostics_recounted": true,
+  "aggregates_checked": 22,
+  "protocol_fingerprint": "ff6e690078fa5391d64764b92da0cc2351a34cef58b779b3bdc456ffb124b834",
+  "clean_feature_parity": {
+    "max_abs_error": 8.106231689453125e-06,
+    "mean_abs_error": 2.126017903947286e-07,
+    "max_abs_tolerance": 0.0001,
+    "passed": true
+  },
+  "clean_prediction_drift": [
+    {
+      "seed": 42,
+      "label_disagreements": 0,
+      "max_abs_probability_difference": 2.115964889526367e-06
+    },
+    {
+      "seed": 43,
+      "label_disagreements": 0,
+      "max_abs_probability_difference": 2.9206275939941406e-06
+    },
+    {
+      "seed": 44,
+      "label_disagreements": 0,
+      "max_abs_probability_difference": 1.7285346984863281e-06
+    }
+  ],
+  "training_performed": false,
+  "test_scored": false,
+  "source_manifest_sha256": "91026ecb668c5accbe9bee6bff5358f636a389bc5c8af10074ebea8a4e2a933d",
+  "image_control_manifest_sha256": "c437b662875cea806ed38207b286cb02c8345aa09f1f82c192702bf31236b62d",
+  "analysis_script_sha256": "e5da3a107dd6de085f09a8c6b6224a19ba4db84e4d6587404222520691648f5a",
+  "bootstrap": {
+    "replicates": 4000,
+    "seed": 20261104,
+    "pairing": "same sampled IDs for every condition/model/seed",
+    "scope": "conditional on fixed checkpoints and one synthetic perturbation realization",
+    "multiple_comparisons_adjusted": false
+  },
+  "case_count": 6,
+  "team_semantic_review_completed": false
+}
+text_mlp clean                F1=0.486212; drop=+0.000000; flip=0.0000; drop CI=[+0.000000, +0.000000]
+text_mlp char_delete_05       F1=0.480588; drop=+0.005624; flip=0.1106; drop CI=[-0.017823, +0.029873]
+text_mlp char_delete_10       F1=0.459052; drop=+0.027160; flip=0.2251; drop CI=[-0.005726, +0.060085]
+text_mlp char_delete_20       F1=0.412641; drop=+0.073571; flip=0.4173; drop CI=[+0.035399, +0.112531]
+text_mlp char_substitute_05   F1=0.476287; drop=+0.009924; flip=0.1574; drop CI=[-0.016880, +0.037149]
+text_mlp char_substitute_10   F1=0.430192; drop=+0.056019; flip=0.3228; drop CI=[+0.022925, +0.090360]
+text_mlp char_substitute_20   F1=0.306154; drop=+0.180058; flip=0.5641; drop CI=[+0.138319, +0.220936]
+text_mlp word_delete_10       F1=0.478333; drop=+0.007879; flip=0.0348; drop CI=[-0.004666, +0.020736]
+text_mlp word_delete_20       F1=0.475434; drop=+0.010778; flip=0.1102; drop CI=[-0.011915, +0.034100]
+text_mlp word_delete_30       F1=0.482103; drop=+0.004109; flip=0.1483; drop CI=[-0.022628, +0.030257]
+text_mlp no_text              F1=0.187209; drop=+0.299002; flip=0.7115; drop CI=[+0.260013, +0.338443]
+fusion   clean                F1=0.536389; drop=+0.000000; flip=0.0000; drop CI=[+0.000000, +0.000000]
+fusion   char_delete_05       F1=0.524212; drop=+0.012177; flip=0.0582; drop CI=[-0.002776, +0.027995]
+fusion   char_delete_10       F1=0.533347; drop=+0.003042; flip=0.1073; drop CI=[-0.020231, +0.024641]
+fusion   char_delete_20       F1=0.515653; drop=+0.020737; flip=0.1826; drop CI=[-0.008945, +0.048572]
+fusion   char_substitute_05   F1=0.528673; drop=+0.007717; flip=0.0782; drop CI=[-0.011464, +0.025862]
+fusion   char_substitute_10   F1=0.536429; drop=-0.000039; flip=0.1512; drop CI=[-0.026481, +0.025252]
+fusion   char_substitute_20   F1=0.526799; drop=+0.009590; flip=0.2113; drop CI=[-0.019428, +0.038475]
+fusion   word_delete_10       F1=0.531383; drop=+0.005006; flip=0.0296; drop CI=[-0.004884, +0.015594]
+fusion   word_delete_20       F1=0.533193; drop=+0.003196; flip=0.0644; drop CI=[-0.013648, +0.019131]
+fusion   word_delete_30       F1=0.527019; drop=+0.009371; flip=0.0773; drop CI=[-0.009650, +0.029363]
+fusion   no_text              F1=0.515554; drop=+0.020835; flip=0.2413; drop CI=[-0.010655, +0.051262]
+VERIFIED: 721 files; code revision 036e0ad41ea5730dda1be05f5c39b06e09ec0f8d
+AUDIT COMPLETE: E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\audit_20261105; no training or Test scoring
+### exit=0
+### 2026-11-05T16:15:21-08:00
