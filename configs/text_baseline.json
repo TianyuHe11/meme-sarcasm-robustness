@@ -1,0 +1,13 @@
+{
+  "model_name": "distilbert",
+  "model_id": "distilbert/distilbert-base-uncased",
+  "revision": "1c4513b2eedbda136f57676a34eea67aba266e5c",
+  "max_length": 128,
+  "seed": 42,
+  "threshold": 0.5,
+  "batch_size": 16,
+  "learning_rate": 0.00001,
+  "epochs": 3,
+  "weight_decay": 0.01,
+  "freeze_encoder": false
+}
