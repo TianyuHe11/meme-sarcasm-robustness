@@ -1,0 +1,22 @@
+{
+    "perturbation_seed": 2026,
+    "rates": [
+        0.05,
+        0.1,
+        0.2
+    ],
+    "perturbations": [
+        "char_delete",
+        "char_substitute",
+        "word_delete"
+    ],
+    "character_rate_denominator": "Number of non-whitespace characters in text_input.",
+    "word_rate_denominator": "Number of whitespace-separated words in text_input.",
+    "count_rule": "round(rate * eligible_count)",
+    "character_deletion_rule": "Randomly delete selected non-whitespace characters.",
+    "character_substitution_rule": "Replace selected non-whitespace characters with a randomly chosen ASCII letter or digit different from the original character.",
+    "word_deletion_rule": "Randomly remove selected whitespace-separated words.",
+    "empty_text_handling": "[NO_TEXT]",
+    "sample_alignment": "Original validation sample_id and row order are preserved.",
+    "image_handling": "Images are unchanged. Multimodal evaluation should use the same sample_id and perturbed_text."
+}

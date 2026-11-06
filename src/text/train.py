@@ -1,9 +1,8 @@
+import argparse
 import json
-import random
 import time
 from pathlib import Path
 
-import numpy as np
 import pandas as pd
 import torch
 import torch.nn as nn
@@ -12,24 +11,68 @@ from sklearn.metrics import accuracy_score, f1_score
 from torch.utils.data import DataLoader
 from transformers import AutoTokenizer
 
-from dataset import MemeTextDataset
-from model import DistilBertSarcasmClassifier
+from src.common.data import load_split
+from src.common.reproducibility import get_device, set_seed
+from src.text.dataset import MemeTextDataset
+from src.text.model import DistilBertSarcasmClassifier
 
-TRAIN_PATH = "data/MMSoc_Memotion_exported/train/metadata.csv"
 
-VALIDATION_PATH = (
-    "data/MMSoc_Memotion_exported/validation/metadata.csv"
+# ============================================================
+# ARGUMENTS
+# ============================================================
+
+parser = argparse.ArgumentParser(
+    description="Train DistilBERT text-only sarcasm classifier."
 )
 
-CONFIG_PATH = "configs/text_baseline.json"
-
-OUTPUT_DIR = Path(
-    "outputs/text/20261008_distilbert_frozen_seed42"
+parser.add_argument(
+    "--config",
+    default="configs/text_baseline.json",
+    help="Path to the text model config JSON."
 )
 
+parser.add_argument(
+    "--data_dir",
+    default=None,
+    help=(
+        "Path to MMSoc_Memotion_exported. "
+        "If omitted, MEMOTION_DATA_DIR is used."
+    )
+)
+
+parser.add_argument(
+    "--run_id",
+    required=True,
+    help="Unique run name under outputs/text/."
+)
+
+parser.add_argument(
+    "--seed",
+    type=int,
+    default=None,
+    help="Optional seed override."
+)
+
+parser.add_argument(
+    "--overwrite",
+    action="store_true",
+    help="Allow writing into an existing non-empty run directory."
+)
+
+args = parser.parse_args()
+
+
+# ============================================================
+# CONFIG
+# ============================================================
+
+CONFIG_PATH = args.config
 
 with open(CONFIG_PATH, "r") as file:
     config = json.load(file)
+
+if args.seed is not None:
+    config["seed"] = args.seed
 
 
 SEED = config["seed"]
@@ -40,11 +83,48 @@ MAX_LENGTH = config["max_length"]
 WEIGHT_DECAY = config["weight_decay"]
 THRESHOLD = config["threshold"]
 
+
+# ============================================================
+# OUTPUT DIRECTORY
+# ============================================================
+
+OUTPUT_DIR = (
+    Path("outputs")
+    / "text"
+    / args.run_id
+)
+
+if (
+    OUTPUT_DIR.exists()
+    and any(OUTPUT_DIR.iterdir())
+    and not args.overwrite
+):
+    raise RuntimeError(
+        f"{OUTPUT_DIR} already contains files. "
+        "Use a new --run_id or explicitly pass --overwrite."
+    )
+
 OUTPUT_DIR.mkdir(
     parents=True,
     exist_ok=True
 )
 
+
+# Save the resolved configuration used for this run.
+resolved_config = dict(config)
+
+resolved_config["run_id"] = args.run_id
+resolved_config["data_source"] = (
+    args.data_dir
+    if args.data_dir is not None
+    else "MEMOTION_DATA_DIR"
+)
+
+resolved_config["encoder_mode"] = (
+    "frozen"
+    if config["freeze_encoder"]
+    else "fine_tuned"
+)
 
 with open(
     OUTPUT_DIR / "config.json",
@@ -52,52 +132,75 @@ with open(
 ) as file:
 
     json.dump(
-        config,
+        resolved_config,
         file,
         indent=4
     )
 
-random.seed(SEED)
 
-np.random.seed(SEED)
+# ============================================================
+# REPRODUCIBILITY / DEVICE
+# ============================================================
 
-torch.manual_seed(SEED)
+set_seed(SEED)
 
-if torch.cuda.is_available():
-    torch.cuda.manual_seed_all(SEED)
-
-if torch.cuda.is_available():
-
-    device = torch.device("cuda")
-
-elif torch.backends.mps.is_available():
-
-    device = torch.device("mps")
-
-else:
-
-    device = torch.device("cpu")
-
+device = get_device()
 
 print(
     "Using device:",
     device
 )
 
+print(
+    "Run ID:",
+    args.run_id
+)
+
+print(
+    "Encoder mode:",
+    resolved_config["encoder_mode"]
+)
+
+print(
+    "Seed:",
+    SEED
+)
+
+
+# ============================================================
+# TOKENIZER
+# ============================================================
+
 tokenizer = AutoTokenizer.from_pretrained(
     config["model_id"],
     revision=config["revision"]
 )
 
+
+# ============================================================
+# DATA
+# ============================================================
+
+train_df = load_split(
+    "train",
+    args.data_dir
+)
+
+validation_df = load_split(
+    "validation",
+    args.data_dir
+)
+
+
 train_dataset = MemeTextDataset(
-    TRAIN_PATH,
+    train_df,
     tokenizer,
     max_length=MAX_LENGTH
 )
 
 
 validation_dataset = MemeTextDataset(
-    VALIDATION_PATH,
+    validation_df,
     tokenizer,
     max_length=MAX_LENGTH
 )
@@ -113,10 +216,23 @@ print(
     len(validation_dataset)
 )
 
+
+# ============================================================
+# DATA LOADERS
+# ============================================================
+
+train_generator = torch.Generator()
+
+train_generator.manual_seed(
+    SEED
+)
+
+
 train_loader = DataLoader(
     train_dataset,
     batch_size=BATCH_SIZE,
-    shuffle=True
+    shuffle=True,
+    generator=train_generator
 )
 
 
@@ -126,10 +242,10 @@ validation_loader = DataLoader(
     shuffle=False
 )
 
-train_df = pd.read_csv(
-    TRAIN_PATH
-)
 
+# ============================================================
+# CLASS WEIGHTS
+# ============================================================
 
 label_counts = (
     train_df["sarcasm_binary"]
@@ -144,19 +260,22 @@ class_1_count = label_counts[1]
 
 
 total_count = (
-    class_0_count +
+    class_0_count
+    +
     class_1_count
 )
 
 
 class_0_weight = (
-    total_count /
+    total_count
+    /
     (2 * class_0_count)
 )
 
 
 class_1_weight = (
-    total_count /
+    total_count
+    /
     (2 * class_1_count)
 )
 
@@ -185,6 +304,11 @@ print(
     class_weights
 )
 
+
+# ============================================================
+# MODEL
+# ============================================================
+
 model = DistilBertSarcasmClassifier(
     freeze_encoder=config["freeze_encoder"]
 )
@@ -192,13 +316,15 @@ model = DistilBertSarcasmClassifier(
 
 model = model.to(device)
 
+
 criterion = nn.CrossEntropyLoss(
     weight=class_weights
 )
 
+
 trainable_parameters = filter(
     lambda parameter:
-    parameter.requires_grad,
+        parameter.requires_grad,
     model.parameters()
 )
 
@@ -209,6 +335,11 @@ optimizer = torch.optim.AdamW(
     weight_decay=WEIGHT_DECAY
 )
 
+
+# ============================================================
+# VALIDATION FUNCTION
+# ============================================================
+
 def evaluate(
     model,
     data_loader,
@@ -218,7 +349,6 @@ def evaluate(
 ):
 
     model.eval()
-
 
     total_loss = 0.0
 
@@ -266,7 +396,8 @@ def evaluate(
 
 
             total_loss += (
-                loss.item() *
+                loss.item()
+                *
                 labels.size(0)
             )
 
@@ -283,7 +414,9 @@ def evaluate(
 
 
             predictions = (
-                probability_1 >= threshold
+                probability_1
+                >=
+                threshold
             ).long()
 
 
@@ -308,7 +441,8 @@ def evaluate(
 
 
     average_loss = (
-        total_loss /
+        total_loss
+        /
         len(data_loader.dataset)
     )
 
@@ -349,7 +483,14 @@ def evaluate(
             all_sample_ids
     }
 
+
+# ============================================================
+# TRAINING
+# ============================================================
+
 best_macro_f1 = -1.0
+
+best_epoch = None
 
 training_log = []
 
@@ -362,7 +503,8 @@ for epoch in range(
 ):
 
     print(
-        "\n" +
+        "\n"
+        +
         "=" * 60
     )
 
@@ -431,7 +573,8 @@ for epoch in range(
 
 
         total_train_loss += (
-            loss.item() *
+            loss.item()
+            *
             batch_size
         )
 
@@ -451,9 +594,11 @@ for epoch in range(
 
 
     average_train_loss = (
-        total_train_loss /
+        total_train_loss
+        /
         total_train_samples
     )
+
 
     validation_results = evaluate(
         model,
@@ -508,6 +653,7 @@ for epoch in range(
         f"{accuracy:.4f}"
     )
 
+
     training_log.append(
         {
             "epoch":
@@ -527,15 +673,19 @@ for epoch in range(
         }
     )
 
+
     if macro_f1 > best_macro_f1:
 
         best_macro_f1 = (
             macro_f1
         )
 
+        best_epoch = epoch
+
 
         checkpoint_path = (
-            OUTPUT_DIR /
+            OUTPUT_DIR
+            /
             "best_model.pt"
         )
 
@@ -556,17 +706,24 @@ for epoch in range(
             f"{best_macro_f1:.4f}"
         )
 
+
+# ============================================================
+# TRAINING COMPLETE
+# ============================================================
+
 training_end_time = time.time()
 
 
 training_seconds = (
-    training_end_time -
+    training_end_time
+    -
     training_start_time
 )
 
 
 print(
-    "\n" +
+    "\n"
+    +
     "=" * 60
 )
 
@@ -586,9 +743,20 @@ print(
 
 
 print(
+    "Best epoch:",
+    best_epoch
+)
+
+
+print(
     "Training seconds:",
     f"{training_seconds:.2f}"
 )
+
+
+# ============================================================
+# SAVE TRAINING LOG
+# ============================================================
 
 training_log_df = pd.DataFrame(
     training_log
@@ -596,13 +764,48 @@ training_log_df = pd.DataFrame(
 
 
 training_log_df.to_csv(
-    OUTPUT_DIR /
+    OUTPUT_DIR
+    /
     "training_log.csv",
 
     index=False
 )
 
+
+# ============================================================
+# SAVE TRAINING INFO
+# ============================================================
+
 training_info = {
+    "run_id":
+        args.run_id,
+
+    "seed":
+        SEED,
+
+    "encoder_mode":
+        resolved_config[
+            "encoder_mode"
+        ],
+
+    "freeze_encoder":
+        config[
+            "freeze_encoder"
+        ],
+
+    "model_id":
+        config[
+            "model_id"
+        ],
+
+    "model_revision":
+        config[
+            "revision"
+        ],
+
+    "best_epoch":
+        best_epoch,
+
     "training_seconds":
         training_seconds,
 
@@ -612,7 +815,8 @@ training_info = {
 
 
 with open(
-    OUTPUT_DIR /
+    OUTPUT_DIR
+    /
     "training_info.json",
 
     "w"

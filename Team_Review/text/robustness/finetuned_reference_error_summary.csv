@@ -1,0 +1,10 @@
+condition,perturbation,rate,stayed_correct,corruption_hurt,corruption_helped,stayed_wrong
+char_delete_5pct,char_delete,0.05,365,45,70,219
+char_delete_10pct,char_delete,0.1,347,63,82,207
+char_delete_20pct,char_delete,0.2,339,71,134,155
+char_substitute_5pct,char_substitute,0.05,345,65,62,227
+char_substitute_10pct,char_substitute,0.1,311,99,93,196
+char_substitute_20pct,char_substitute,0.2,245,165,103,186
+word_delete_5pct,word_delete,0.05,400,10,21,268
+word_delete_10pct,word_delete,0.1,380,30,26,263
+word_delete_20pct,word_delete,0.2,357,53,48,241

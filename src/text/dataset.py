@@ -6,9 +6,12 @@ from torch.utils.data import Dataset
 
 class MemeTextDataset(Dataset):
 
-    def __init__(self, csv_path, tokenizer, max_length=128):
+    def __init__(self, data, tokenizer, max_length=128):
 
-        self.data = pd.read_csv(csv_path)
+        if isinstance(data, pd.DataFrame):
+            self.data = data.copy()
+        else:
+            self.data = pd.read_csv(data)
 
         self.data["text_input"] = (
             self.data["text_input"]
