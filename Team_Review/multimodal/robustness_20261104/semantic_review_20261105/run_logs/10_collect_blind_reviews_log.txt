@@ -1,0 +1,95 @@
+{
+  "packets_planned": 65,
+  "packets_returned": 65,
+  "packets_missing": [],
+  "problems": [],
+  "samples": 181,
+  "complete": 181,
+  "incomplete": [],
+  "agreement_A_vs_B": {
+    "sarcasm_3way": {
+      "n": 181,
+      "raw_agreement": 0.9061,
+      "cohen_kappa": 0.698
+    },
+    "sarcasm_forced": {
+      "n": 181,
+      "raw_agreement": 0.9724,
+      "cohen_kappa": 0.8625
+    },
+    "ocr_fidelity": {
+      "n": 181,
+      "raw_agreement": 0.9779
+    },
+    "key_text_in_crop": {
+      "n": 181,
+      "raw_agreement": 0.9779
+    },
+    "crop_text_legible": {
+      "n": 181,
+      "raw_agreement": 0.9669
+    },
+    "text_alone_sufficient": {
+      "n": 181,
+      "raw_agreement": 0.9006
+    },
+    "image_alone_sufficient": {
+      "n": 181,
+      "raw_agreement": 0.9779
+    },
+    "picture_content_needed": {
+      "n": 181,
+      "raw_agreement": 0.9337
+    },
+    "occ25_key_cue_removed": {
+      "n": 181,
+      "raw_agreement": 0.8785
+    },
+    "cs20_readability": {
+      "n": 181,
+      "raw_agreement": 0.9116
+    },
+    "cs20_meaning_preserved": {
+      "n": 181,
+      "raw_agreement": 0.9448
+    },
+    "wd30_meaning_preserved": {
+      "n": 181,
+      "raw_agreement": 0.895
+    },
+    "humor_present": {
+      "n": 181,
+      "raw_agreement": 0.9669
+    },
+    "offensive_level": {
+      "n": 181,
+      "raw_agreement": 0.9613
+    },
+    "missing_visible_text": {
+      "n": 181,
+      "raw_agreement": 1.0
+    },
+    "mocking_or_ridicule": {
+      "n": 181,
+      "raw_agreement": 0.8895
+    },
+    "mocking_target": {
+      "n": 181,
+      "raw_agreement": 0.8619
+    }
+  },
+  "to_adjudicate": 121,
+  "adjudication_reasons": {
+    "consensus_differs_from_label": 98,
+    "split": 54,
+    "core_case": 13,
+    "sarcasm_split": 5
+  },
+  "split_fields": {
+    "split:cs20_meaning_preserved": 10,
+    "split:occ25_key_cue_removed": 13,
+    "split:wd30_meaning_preserved": 16,
+    "split:key_text_in_crop": 3,
+    "split:text_alone_sufficient": 12
+  }
+}

@@ -1,0 +1,5 @@
+### 2026-11-05T16:08:46-08:00 cwd=/e/Project/USC_master/Courses/cs566/big_proj/lastest/repro_20261105/handoff/multimodal-robustness-handoff-20261104
+### CMD: /e/Project/USC_master/Courses/cs566/big_proj/lastest/repro_20261105/venv312/Scripts/python.exe repo/scripts/reproduce_multimodal_handoff.py --mode verify
+VERIFIED: 721 files; code revision 036e0ad41ea5730dda1be05f5c39b06e09ec0f8d
+### exit=0
+### 2026-11-05T16:08:52-08:00

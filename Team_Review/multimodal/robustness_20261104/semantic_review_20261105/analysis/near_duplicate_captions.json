@@ -1,0 +1,254 @@
+{
+  "normalization": "lowercase, keep [a-z0-9] only",
+  "min_normalized_length": 20,
+  "validation_groups_with_same_caption": 2,
+  "validation_groups_with_conflicting_binary_label": 1,
+  "validation_groups": [
+    [
+      {
+        "sample_id": "validation_000333",
+        "label": 1,
+        "sarcasm": "general",
+        "image_path": "images/validation_000333.jpg"
+      },
+      {
+        "sample_id": "validation_000605",
+        "label": 0,
+        "sarcasm": "not_sarcastic",
+        "image_path": "images/validation_000605.jpg"
+      }
+    ],
+    [
+      {
+        "sample_id": "validation_000548",
+        "label": 1,
+        "sarcasm": "general",
+        "image_path": "images/validation_000548.png"
+      },
+      {
+        "sample_id": "validation_000557",
+        "label": 1,
+        "sarcasm": "general",
+        "image_path": "images/validation_000557.jpg"
+      }
+    ]
+  ],
+  "validation_captions_also_in_train": 12,
+  "validation_captions_also_in_train_with_conflicting_label": 3,
+  "cross_split_groups": [
+    {
+      "validation": [
+        {
+          "sample_id": "validation_000027",
+          "label": 1,
+          "sarcasm": "general",
+          "image_path": "images/validation_000027.jpg"
+        }
+      ],
+      "train": [
+        {
+          "sample_id": "train_000071",
+          "label": 1,
+          "sarcasm": "general"
+        }
+      ]
+    },
+    {
+      "validation": [
+        {
+          "sample_id": "validation_000191",
+          "label": 0,
+          "sarcasm": "not_sarcastic",
+          "image_path": "images/validation_000191.jpg"
+        }
+      ],
+      "train": [
+        {
+          "sample_id": "train_002935",
+          "label": 1,
+          "sarcasm": "general"
+        },
+        {
+          "sample_id": "train_004050",
+          "label": 0,
+          "sarcasm": "not_sarcastic"
+        }
+      ]
+    },
+    {
+      "validation": [
+        {
+          "sample_id": "validation_000241",
+          "label": 1,
+          "sarcasm": "twisted_meaning",
+          "image_path": "images/validation_000241.jpg"
+        }
+      ],
+      "train": [
+        {
+          "sample_id": "train_000857",
+          "label": 0,
+          "sarcasm": "not_sarcastic"
+        }
+      ]
+    },
+    {
+      "validation": [
+        {
+          "sample_id": "validation_000392",
+          "label": 0,
+          "sarcasm": "not_sarcastic",
+          "image_path": "images/validation_000392.jpg"
+        }
+      ],
+      "train": [
+        {
+          "sample_id": "train_000241",
+          "label": 1,
+          "sarcasm": "general"
+        }
+      ]
+    },
+    {
+      "validation": [
+        {
+          "sample_id": "validation_000466",
+          "label": 1,
+          "sarcasm": "general",
+          "image_path": "images/validation_000466.jpg"
+        }
+      ],
+      "train": [
+        {
+          "sample_id": "train_004320",
+          "label": 1,
+          "sarcasm": "twisted_meaning"
+        }
+      ]
+    },
+    {
+      "validation": [
+        {
+          "sample_id": "validation_000467",
+          "label": 1,
+          "sarcasm": "general",
+          "image_path": "images/validation_000467.jpg"
+        }
+      ],
+      "train": [
+        {
+          "sample_id": "train_003688",
+          "label": 1,
+          "sarcasm": "twisted_meaning"
+        }
+      ]
+    },
+    {
+      "validation": [
+        {
+          "sample_id": "validation_000540",
+          "label": 1,
+          "sarcasm": "general",
+          "image_path": "images/validation_000540.jpg"
+        }
+      ],
+      "train": [
+        {
+          "sample_id": "train_003278",
+          "label": 1,
+          "sarcasm": "general"
+        }
+      ]
+    },
+    {
+      "validation": [
+        {
+          "sample_id": "validation_000550",
+          "label": 1,
+          "sarcasm": "twisted_meaning",
+          "image_path": "images/validation_000550.jpg"
+        }
+      ],
+      "train": [
+        {
+          "sample_id": "train_003012",
+          "label": 1,
+          "sarcasm": "general"
+        },
+        {
+          "sample_id": "train_003100",
+          "label": 1,
+          "sarcasm": "general"
+        }
+      ]
+    },
+    {
+      "validation": [
+        {
+          "sample_id": "validation_000565",
+          "label": 1,
+          "sarcasm": "general",
+          "image_path": "images/validation_000565.png"
+        }
+      ],
+      "train": [
+        {
+          "sample_id": "train_004200",
+          "label": 1,
+          "sarcasm": "twisted_meaning"
+        }
+      ]
+    },
+    {
+      "validation": [
+        {
+          "sample_id": "validation_000633",
+          "label": 0,
+          "sarcasm": "not_sarcastic",
+          "image_path": "images/validation_000633.jpg"
+        }
+      ],
+      "train": [
+        {
+          "sample_id": "train_003085",
+          "label": 0,
+          "sarcasm": "not_sarcastic"
+        }
+      ]
+    },
+    {
+      "validation": [
+        {
+          "sample_id": "validation_000640",
+          "label": 0,
+          "sarcasm": "not_sarcastic",
+          "image_path": "images/validation_000640.jpg"
+        }
+      ],
+      "train": [
+        {
+          "sample_id": "train_001667",
+          "label": 0,
+          "sarcasm": "not_sarcastic"
+        }
+      ]
+    },
+    {
+      "validation": [
+        {
+          "sample_id": "validation_000682",
+          "label": 1,
+          "sarcasm": "very_twisted",
+          "image_path": "images/validation_000682.jpg"
+        }
+      ],
+      "train": [
+        {
+          "sample_id": "train_000272",
+          "label": 1,
+          "sarcasm": "twisted_meaning"
+        }
+      ]
+    }
+  ]
+}

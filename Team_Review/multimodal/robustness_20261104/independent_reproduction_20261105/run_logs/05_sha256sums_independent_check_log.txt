@@ -1,0 +1,9 @@
+### 2026-11-05T16:09:18-08:00 independent check: tr -d '\r' < SHA256SUMS.txt | sha256sum -c --quiet - (GNU coreutils, not the handoff's own code)
+sha256sum (GNU coreutils) 8.32
+### exit=0 (quiet mode prints only failures)
+lines in SHA256SUMS.txt: 722
+files on disk (excluding SHA256SUMS.txt itself): 722
+files on disk not listed in SHA256SUMS.txt:
+(end of unlisted list)
+listed but missing on disk:
+(end of missing list)

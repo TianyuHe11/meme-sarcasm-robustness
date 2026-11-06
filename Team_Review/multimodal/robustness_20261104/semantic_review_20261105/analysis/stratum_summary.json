@@ -1,0 +1,2220 @@
+{
+  "base_class0": {
+    "n": 30,
+    "label1": 0,
+    "final_sarcasm_equals_label": [
+      0.8333,
+      0.6644,
+      0.9266
+    ],
+    "blind_majority_equals_label": [
+      0.8,
+      0.6269,
+      0.9049
+    ],
+    "blind_split": [
+      0.0333,
+      0.0059,
+      0.1667
+    ],
+    "label_assessment": {
+      "consistent_clear": 21,
+      "contestable": 4,
+      "consistent_boundary": 4,
+      "inconsistent_with_definition": 1
+    },
+    "label_contestable_or_inconsistent": [
+      0.1667,
+      0.0734,
+      0.3356
+    ],
+    "final_3way": {
+      "not_sarcastic": 24,
+      "ambiguous": 3,
+      "split:ambiguous|not_sarcastic": 1,
+      "sarcastic": 2
+    },
+    "ocr_major_or_empty": [
+      0.0,
+      0.0,
+      0.1135
+    ],
+    "ocr_exact": [
+      0.7,
+      0.5212,
+      0.8334
+    ],
+    "extra_text_not_in_image": [
+      0.0333,
+      0.0059,
+      0.1667
+    ],
+    "watermark_or_ui_text": [
+      0.5333,
+      0.3614,
+      0.6977
+    ],
+    "missing_visible_text": [
+      0.0,
+      0.0,
+      0.1135
+    ],
+    "key_text_all_in_crop": [
+      0.4,
+      0.2459,
+      0.5768
+    ],
+    "key_text_part_or_none_in_crop": [
+      0.6,
+      0.4232,
+      0.7541
+    ],
+    "no_text_in_image": [
+      0.0,
+      0.0,
+      0.1135
+    ],
+    "text_alone_sufficient_yes": [
+      0.5333,
+      0.3614,
+      0.6977
+    ],
+    "image_alone_sufficient_yes": [
+      0.9333,
+      0.7868,
+      0.9815
+    ],
+    "picture_content_needed_yes": [
+      0.4667,
+      0.3023,
+      0.6386
+    ],
+    "occ25_key_cue_removed_yes_or_partly": [
+      0.7333,
+      0.5555,
+      0.8582
+    ],
+    "occ25_covers_text": [
+      0.5333,
+      0.3614,
+      0.6977
+    ],
+    "occ25_covers_face_or_person": [
+      0.8333,
+      0.6644,
+      0.9266
+    ],
+    "cs20_readability_easy": [
+      0.1333,
+      0.0531,
+      0.2968
+    ],
+    "cs20_meaning_preserved_yes": [
+      0.9,
+      0.7438,
+      0.9654
+    ],
+    "cs20_meaning_preserved_no": [
+      0.0,
+      0.0,
+      0.1135
+    ],
+    "wd30_meaning_preserved_yes": [
+      0.2333,
+      0.1179,
+      0.4093
+    ],
+    "wd30_meaning_preserved_no": [
+      0.0667,
+      0.0185,
+      0.2132
+    ],
+    "humor_present_yes": [
+      0.9,
+      0.7438,
+      0.9654
+    ],
+    "mocking_or_ridicule_yes": [
+      0.4333,
+      0.2738,
+      0.608
+    ],
+    "final_strict_sarcastic": [
+      0.1667,
+      0.0734,
+      0.3356
+    ],
+    "boundary_types": {
+      "mocking_without_irony": 7,
+      "depends_on_image": 5,
+      "needs_background_knowledge": 5,
+      "none": 4,
+      "offensive_or_insult_vs_sarcasm": 2,
+      "humor_vs_sarcasm": 1,
+      "ocr_or_attached_text": 1
+    },
+    "text_mlp_clean_majority_correct": [
+      0.2333,
+      0.1179,
+      0.4093
+    ],
+    "image_mlp_clean_majority_correct": [
+      0.1333,
+      0.0531,
+      0.2968
+    ]
+  },
+  "base_class1": {
+    "n": 30,
+    "label1": 30,
+    "final_sarcasm_equals_label": [
+      0.1333,
+      0.0531,
+      0.2968
+    ],
+    "blind_majority_equals_label": [
+      0.1333,
+      0.0531,
+      0.2968
+    ],
+    "blind_split": [
+      0.0333,
+      0.0059,
+      0.1667
+    ],
+    "label_assessment": {
+      "contestable": 14,
+      "consistent_clear": 2,
+      "inconsistent_with_definition": 12,
+      "consistent_boundary": 2
+    },
+    "label_contestable_or_inconsistent": [
+      0.8667,
+      0.7032,
+      0.9469
+    ],
+    "final_3way": {
+      "ambiguous": 5,
+      "sarcastic": 3,
+      "not_sarcastic": 22
+    },
+    "ocr_major_or_empty": [
+      0.0,
+      0.0,
+      0.1135
+    ],
+    "ocr_exact": [
+      0.8333,
+      0.6644,
+      0.9266
+    ],
+    "extra_text_not_in_image": [
+      0.0,
+      0.0,
+      0.1135
+    ],
+    "watermark_or_ui_text": [
+      0.5333,
+      0.3614,
+      0.6977
+    ],
+    "missing_visible_text": [
+      0.0,
+      0.0,
+      0.1135
+    ],
+    "key_text_all_in_crop": [
+      0.3667,
+      0.2187,
+      0.5449
+    ],
+    "key_text_part_or_none_in_crop": [
+      0.6333,
+      0.4551,
+      0.7813
+    ],
+    "no_text_in_image": [
+      0.0,
+      0.0,
+      0.1135
+    ],
+    "text_alone_sufficient_yes": [
+      0.4667,
+      0.3023,
+      0.6386
+    ],
+    "image_alone_sufficient_yes": [
+      1.0,
+      0.8865,
+      1.0
+    ],
+    "picture_content_needed_yes": [
+      0.5333,
+      0.3614,
+      0.6977
+    ],
+    "occ25_key_cue_removed_yes_or_partly": [
+      0.5,
+      0.3315,
+      0.6685
+    ],
+    "occ25_covers_text": [
+      0.6333,
+      0.4551,
+      0.7813
+    ],
+    "occ25_covers_face_or_person": [
+      0.8667,
+      0.7032,
+      0.9469
+    ],
+    "cs20_readability_easy": [
+      0.1333,
+      0.0531,
+      0.2968
+    ],
+    "cs20_meaning_preserved_yes": [
+      0.9333,
+      0.7868,
+      0.9815
+    ],
+    "cs20_meaning_preserved_no": [
+      0.0,
+      0.0,
+      0.1135
+    ],
+    "wd30_meaning_preserved_yes": [
+      0.3667,
+      0.2187,
+      0.5449
+    ],
+    "wd30_meaning_preserved_no": [
+      0.1333,
+      0.0531,
+      0.2968
+    ],
+    "humor_present_yes": [
+      0.9667,
+      0.8333,
+      0.9941
+    ],
+    "mocking_or_ridicule_yes": [
+      0.5667,
+      0.392,
+      0.7262
+    ],
+    "final_strict_sarcastic": [
+      0.1333,
+      0.0531,
+      0.2968
+    ],
+    "boundary_types": {
+      "needs_background_knowledge": 14,
+      "mocking_without_irony": 13,
+      "humor_vs_sarcasm": 14,
+      "depends_on_image": 13,
+      "criticism_or_hypocrisy_vs_sarcasm": 5,
+      "wholesome_or_motivational": 1,
+      "offensive_or_insult_vs_sarcasm": 3,
+      "ocr_or_attached_text": 1
+    },
+    "text_mlp_clean_majority_correct": [
+      0.5667,
+      0.392,
+      0.7262
+    ],
+    "image_mlp_clean_majority_correct": [
+      0.9333,
+      0.7868,
+      0.9815
+    ]
+  },
+  "core_case": {
+    "n": 13,
+    "label1": 6,
+    "final_sarcasm_equals_label": [
+      0.5385,
+      0.2914,
+      0.7679
+    ],
+    "blind_majority_equals_label": [
+      0.5385,
+      0.2914,
+      0.7679
+    ],
+    "blind_split": [
+      0.0,
+      0.0,
+      0.2281
+    ],
+    "label_assessment": {
+      "consistent_clear": 5,
+      "inconsistent_with_definition": 5,
+      "consistent_boundary": 2,
+      "contestable": 1
+    },
+    "label_contestable_or_inconsistent": [
+      0.4615,
+      0.2321,
+      0.7086
+    ],
+    "final_3way": {
+      "not_sarcastic": 11,
+      "ambiguous": 2
+    },
+    "ocr_major_or_empty": [
+      0.0,
+      0.0,
+      0.2281
+    ],
+    "ocr_exact": [
+      0.6923,
+      0.4237,
+      0.8732
+    ],
+    "extra_text_not_in_image": [
+      0.0,
+      0.0,
+      0.2281
+    ],
+    "watermark_or_ui_text": [
+      0.6154,
+      0.3552,
+      0.8229
+    ],
+    "missing_visible_text": [
+      0.0,
+      0.0,
+      0.2281
+    ],
+    "key_text_all_in_crop": [
+      0.6154,
+      0.3552,
+      0.8229
+    ],
+    "key_text_part_or_none_in_crop": [
+      0.3846,
+      0.1771,
+      0.6448
+    ],
+    "no_text_in_image": [
+      0.0,
+      0.0,
+      0.2281
+    ],
+    "text_alone_sufficient_yes": [
+      0.6154,
+      0.3552,
+      0.8229
+    ],
+    "image_alone_sufficient_yes": [
+      1.0,
+      0.7719,
+      1.0
+    ],
+    "picture_content_needed_yes": [
+      0.3846,
+      0.1771,
+      0.6448
+    ],
+    "occ25_key_cue_removed_yes_or_partly": [
+      1.0,
+      0.7719,
+      1.0
+    ],
+    "occ25_covers_text": [
+      0.8462,
+      0.5777,
+      0.9567
+    ],
+    "occ25_covers_face_or_person": [
+      1.0,
+      0.7719,
+      1.0
+    ],
+    "cs20_readability_easy": [
+      0.0769,
+      0.0137,
+      0.3331
+    ],
+    "cs20_meaning_preserved_yes": [
+      0.7692,
+      0.4974,
+      0.9182
+    ],
+    "cs20_meaning_preserved_no": [
+      0.0,
+      0.0,
+      0.2281
+    ],
+    "wd30_meaning_preserved_yes": [
+      0.3077,
+      0.1268,
+      0.5763
+    ],
+    "wd30_meaning_preserved_no": [
+      0.0,
+      0.0,
+      0.2281
+    ],
+    "humor_present_yes": [
+      0.7692,
+      0.4974,
+      0.9182
+    ],
+    "mocking_or_ridicule_yes": [
+      0.5385,
+      0.2914,
+      0.7679
+    ],
+    "final_strict_sarcastic": [
+      0.1538,
+      0.0433,
+      0.4223
+    ],
+    "boundary_types": {
+      "mocking_without_irony": 6,
+      "depends_on_image": 4,
+      "humor_vs_sarcasm": 4,
+      "needs_background_knowledge": 5,
+      "ocr_or_attached_text": 1,
+      "wholesome_or_motivational": 1,
+      "criticism_or_hypocrisy_vs_sarcasm": 4,
+      "none": 3,
+      "offensive_or_insult_vs_sarcasm": 1
+    },
+    "text_mlp_clean_majority_correct": [
+      0.4615,
+      0.2321,
+      0.7086
+    ],
+    "image_mlp_clean_majority_correct": [
+      0.3846,
+      0.1771,
+      0.6448
+    ]
+  },
+  "pop:T_cs20_breaks": {
+    "n": 28,
+    "label1": 28,
+    "final_sarcasm_equals_label": [
+      0.1071,
+      0.0371,
+      0.272
+    ],
+    "blind_majority_equals_label": [
+      0.1071,
+      0.0371,
+      0.272
+    ],
+    "blind_split": [
+      0.0,
+      0.0,
+      0.1206
+    ],
+    "label_assessment": {
+      "contestable": 6,
+      "inconsistent_with_definition": 19,
+      "consistent_boundary": 3
+    },
+    "label_contestable_or_inconsistent": [
+      0.8929,
+      0.728,
+      0.9629
+    ],
+    "final_3way": {
+      "not_sarcastic": 25,
+      "ambiguous": 2,
+      "sarcastic": 1
+    },
+    "ocr_major_or_empty": [
+      0.0357,
+      0.0063,
+      0.1771
+    ],
+    "ocr_exact": [
+      0.6786,
+      0.4934,
+      0.8207
+    ],
+    "extra_text_not_in_image": [
+      0.0357,
+      0.0063,
+      0.1771
+    ],
+    "watermark_or_ui_text": [
+      0.4643,
+      0.2953,
+      0.6419
+    ],
+    "missing_visible_text": [
+      0.0357,
+      0.0063,
+      0.1771
+    ],
+    "key_text_all_in_crop": [
+      0.4643,
+      0.2953,
+      0.6419
+    ],
+    "key_text_part_or_none_in_crop": [
+      0.5357,
+      0.3581,
+      0.7047
+    ],
+    "no_text_in_image": [
+      0.0,
+      0.0,
+      0.1206
+    ],
+    "text_alone_sufficient_yes": [
+      0.4643,
+      0.2953,
+      0.6419
+    ],
+    "image_alone_sufficient_yes": [
+      1.0,
+      0.8794,
+      1.0
+    ],
+    "picture_content_needed_yes": [
+      0.4286,
+      0.2651,
+      0.6093
+    ],
+    "occ25_key_cue_removed_yes_or_partly": [
+      0.7857,
+      0.6046,
+      0.8979
+    ],
+    "occ25_covers_text": [
+      0.6786,
+      0.4934,
+      0.8207
+    ],
+    "occ25_covers_face_or_person": [
+      0.8214,
+      0.6441,
+      0.9212
+    ],
+    "cs20_readability_easy": [
+      0.0357,
+      0.0063,
+      0.1771
+    ],
+    "cs20_meaning_preserved_yes": [
+      0.7857,
+      0.6046,
+      0.8979
+    ],
+    "cs20_meaning_preserved_no": [
+      0.0,
+      0.0,
+      0.1206
+    ],
+    "wd30_meaning_preserved_yes": [
+      0.25,
+      0.1268,
+      0.4336
+    ],
+    "wd30_meaning_preserved_no": [
+      0.0714,
+      0.0198,
+      0.2265
+    ],
+    "humor_present_yes": [
+      0.8214,
+      0.6441,
+      0.9212
+    ],
+    "mocking_or_ridicule_yes": [
+      0.4286,
+      0.2651,
+      0.6093
+    ],
+    "final_strict_sarcastic": [
+      0.1071,
+      0.0371,
+      0.272
+    ],
+    "boundary_types": {
+      "offensive_or_insult_vs_sarcasm": 4,
+      "mocking_without_irony": 11,
+      "needs_background_knowledge": 15,
+      "depends_on_image": 12,
+      "humor_vs_sarcasm": 15,
+      "criticism_or_hypocrisy_vs_sarcasm": 2,
+      "wholesome_or_motivational": 2,
+      "ocr_or_attached_text": 2,
+      "none": 1
+    },
+    "text_mlp_clean_majority_correct": [
+      0.7857,
+      0.6046,
+      0.8979
+    ],
+    "image_mlp_clean_majority_correct": [
+      0.9643,
+      0.8229,
+      0.9937
+    ]
+  },
+  "pop:T_cs20_corrects": {
+    "n": 14,
+    "label1": 1,
+    "final_sarcasm_equals_label": [
+      0.7143,
+      0.4535,
+      0.8828
+    ],
+    "blind_majority_equals_label": [
+      0.6429,
+      0.3876,
+      0.8366
+    ],
+    "blind_split": [
+      0.0714,
+      0.0127,
+      0.3147
+    ],
+    "label_assessment": {
+      "consistent_clear": 8,
+      "contestable": 3,
+      "consistent_boundary": 2,
+      "inconsistent_with_definition": 1
+    },
+    "label_contestable_or_inconsistent": [
+      0.2857,
+      0.1172,
+      0.5465
+    ],
+    "final_3way": {
+      "not_sarcastic": 11,
+      "sarcastic": 2,
+      "ambiguous": 1
+    },
+    "ocr_major_or_empty": [
+      0.0,
+      0.0,
+      0.2153
+    ],
+    "ocr_exact": [
+      0.5714,
+      0.3259,
+      0.7862
+    ],
+    "extra_text_not_in_image": [
+      0.0,
+      0.0,
+      0.2153
+    ],
+    "watermark_or_ui_text": [
+      0.5,
+      0.268,
+      0.732
+    ],
+    "missing_visible_text": [
+      0.0,
+      0.0,
+      0.2153
+    ],
+    "key_text_all_in_crop": [
+      0.5,
+      0.268,
+      0.732
+    ],
+    "key_text_part_or_none_in_crop": [
+      0.5,
+      0.268,
+      0.732
+    ],
+    "no_text_in_image": [
+      0.0,
+      0.0,
+      0.2153
+    ],
+    "text_alone_sufficient_yes": [
+      0.3571,
+      0.1634,
+      0.6124
+    ],
+    "image_alone_sufficient_yes": [
+      0.9286,
+      0.6853,
+      0.9873
+    ],
+    "picture_content_needed_yes": [
+      0.6429,
+      0.3876,
+      0.8366
+    ],
+    "occ25_key_cue_removed_yes_or_partly": [
+      0.7857,
+      0.5241,
+      0.9243
+    ],
+    "occ25_covers_text": [
+      0.6429,
+      0.3876,
+      0.8366
+    ],
+    "occ25_covers_face_or_person": [
+      0.7143,
+      0.4535,
+      0.8828
+    ],
+    "cs20_readability_easy": [
+      0.0714,
+      0.0127,
+      0.3147
+    ],
+    "cs20_meaning_preserved_yes": [
+      0.9286,
+      0.6853,
+      0.9873
+    ],
+    "cs20_meaning_preserved_no": [
+      0.0,
+      0.0,
+      0.2153
+    ],
+    "wd30_meaning_preserved_yes": [
+      0.5714,
+      0.3259,
+      0.7862
+    ],
+    "wd30_meaning_preserved_no": [
+      0.0714,
+      0.0127,
+      0.3147
+    ],
+    "humor_present_yes": [
+      0.7143,
+      0.4535,
+      0.8828
+    ],
+    "mocking_or_ridicule_yes": [
+      0.6429,
+      0.3876,
+      0.8366
+    ],
+    "final_strict_sarcastic": [
+      0.2143,
+      0.0757,
+      0.4759
+    ],
+    "boundary_types": {
+      "mocking_without_irony": 5,
+      "needs_background_knowledge": 4,
+      "depends_on_image": 4,
+      "criticism_or_hypocrisy_vs_sarcasm": 2,
+      "offensive_or_insult_vs_sarcasm": 1,
+      "none": 1,
+      "humor_vs_sarcasm": 2,
+      "ocr_or_attached_text": 1
+    },
+    "text_mlp_clean_majority_correct": [
+      0.1429,
+      0.0401,
+      0.3994
+    ],
+    "image_mlp_clean_majority_correct": [
+      0.2143,
+      0.0757,
+      0.4759
+    ]
+  },
+  "pop:T_notext_breaks": {
+    "n": 40,
+    "label1": 40,
+    "final_sarcasm_equals_label": [
+      0.075,
+      0.0258,
+      0.1986
+    ],
+    "blind_majority_equals_label": [
+      0.075,
+      0.0258,
+      0.1986
+    ],
+    "blind_split": [
+      0.0,
+      0.0,
+      0.0876
+    ],
+    "label_assessment": {
+      "inconsistent_with_definition": 31,
+      "contestable": 6,
+      "consistent_boundary": 3
+    },
+    "label_contestable_or_inconsistent": [
+      0.925,
+      0.8014,
+      0.9742
+    ],
+    "final_3way": {
+      "not_sarcastic": 37,
+      "ambiguous": 2,
+      "sarcastic": 1
+    },
+    "ocr_major_or_empty": [
+      0.025,
+      0.0044,
+      0.1288
+    ],
+    "ocr_exact": [
+      0.7,
+      0.5457,
+      0.8193
+    ],
+    "extra_text_not_in_image": [
+      0.0,
+      0.0,
+      0.0876
+    ],
+    "watermark_or_ui_text": [
+      0.5,
+      0.352,
+      0.648
+    ],
+    "missing_visible_text": [
+      0.025,
+      0.0044,
+      0.1288
+    ],
+    "key_text_all_in_crop": [
+      0.425,
+      0.2851,
+      0.578
+    ],
+    "key_text_part_or_none_in_crop": [
+      0.575,
+      0.422,
+      0.7149
+    ],
+    "no_text_in_image": [
+      0.0,
+      0.0,
+      0.0876
+    ],
+    "text_alone_sufficient_yes": [
+      0.525,
+      0.375,
+      0.6706
+    ],
+    "image_alone_sufficient_yes": [
+      0.975,
+      0.8712,
+      0.9956
+    ],
+    "picture_content_needed_yes": [
+      0.375,
+      0.2422,
+      0.5297
+    ],
+    "occ25_key_cue_removed_yes_or_partly": [
+      0.775,
+      0.625,
+      0.8768
+    ],
+    "occ25_covers_text": [
+      0.625,
+      0.4703,
+      0.7578
+    ],
+    "occ25_covers_face_or_person": [
+      0.725,
+      0.5717,
+      0.8389
+    ],
+    "cs20_readability_easy": [
+      0.1,
+      0.0396,
+      0.2305
+    ],
+    "cs20_meaning_preserved_yes": [
+      0.875,
+      0.7389,
+      0.9454
+    ],
+    "cs20_meaning_preserved_no": [
+      0.0,
+      0.0,
+      0.0876
+    ],
+    "wd30_meaning_preserved_yes": [
+      0.15,
+      0.0706,
+      0.2907
+    ],
+    "wd30_meaning_preserved_no": [
+      0.05,
+      0.0138,
+      0.165
+    ],
+    "humor_present_yes": [
+      0.925,
+      0.8014,
+      0.9742
+    ],
+    "mocking_or_ridicule_yes": [
+      0.45,
+      0.3071,
+      0.6017
+    ],
+    "final_strict_sarcastic": [
+      0.075,
+      0.0258,
+      0.1986
+    ],
+    "boundary_types": {
+      "humor_vs_sarcasm": 28,
+      "wholesome_or_motivational": 5,
+      "mocking_without_irony": 17,
+      "offensive_or_insult_vs_sarcasm": 6,
+      "needs_background_knowledge": 13,
+      "depends_on_image": 13,
+      "criticism_or_hypocrisy_vs_sarcasm": 3,
+      "ocr_or_attached_text": 1
+    },
+    "text_mlp_clean_majority_correct": [
+      0.925,
+      0.8014,
+      0.9742
+    ],
+    "image_mlp_clean_majority_correct": [
+      0.875,
+      0.7389,
+      0.9454
+    ]
+  },
+  "pop:T_notext_corrects": {
+    "n": 15,
+    "label1": 1,
+    "final_sarcasm_equals_label": [
+      0.8,
+      0.5481,
+      0.9295
+    ],
+    "blind_majority_equals_label": [
+      0.8,
+      0.5481,
+      0.9295
+    ],
+    "blind_split": [
+      0.0,
+      0.0,
+      0.2039
+    ],
+    "label_assessment": {
+      "consistent_clear": 9,
+      "consistent_boundary": 3,
+      "inconsistent_with_definition": 1,
+      "contestable": 2
+    },
+    "label_contestable_or_inconsistent": [
+      0.2,
+      0.0705,
+      0.4519
+    ],
+    "final_3way": {
+      "not_sarcastic": 13,
+      "ambiguous": 1,
+      "sarcastic": 1
+    },
+    "ocr_major_or_empty": [
+      0.0,
+      0.0,
+      0.2039
+    ],
+    "ocr_exact": [
+      0.8,
+      0.5481,
+      0.9295
+    ],
+    "extra_text_not_in_image": [
+      0.0,
+      0.0,
+      0.2039
+    ],
+    "watermark_or_ui_text": [
+      0.4667,
+      0.2481,
+      0.6988
+    ],
+    "missing_visible_text": [
+      0.0,
+      0.0,
+      0.2039
+    ],
+    "key_text_all_in_crop": [
+      0.4667,
+      0.2481,
+      0.6988
+    ],
+    "key_text_part_or_none_in_crop": [
+      0.5333,
+      0.3012,
+      0.7519
+    ],
+    "no_text_in_image": [
+      0.0,
+      0.0,
+      0.2039
+    ],
+    "text_alone_sufficient_yes": [
+      0.4,
+      0.1982,
+      0.6425
+    ],
+    "image_alone_sufficient_yes": [
+      0.9333,
+      0.7018,
+      0.9881
+    ],
+    "picture_content_needed_yes": [
+      0.6,
+      0.3575,
+      0.8018
+    ],
+    "occ25_key_cue_removed_yes_or_partly": [
+      0.8,
+      0.5481,
+      0.9295
+    ],
+    "occ25_covers_text": [
+      0.6,
+      0.3575,
+      0.8018
+    ],
+    "occ25_covers_face_or_person": [
+      0.8667,
+      0.6212,
+      0.9626
+    ],
+    "cs20_readability_easy": [
+      0.0667,
+      0.0119,
+      0.2982
+    ],
+    "cs20_meaning_preserved_yes": [
+      0.8667,
+      0.6212,
+      0.9626
+    ],
+    "cs20_meaning_preserved_no": [
+      0.0,
+      0.0,
+      0.2039
+    ],
+    "wd30_meaning_preserved_yes": [
+      0.4667,
+      0.2481,
+      0.6988
+    ],
+    "wd30_meaning_preserved_no": [
+      0.0,
+      0.0,
+      0.2039
+    ],
+    "humor_present_yes": [
+      0.7333,
+      0.4805,
+      0.891
+    ],
+    "mocking_or_ridicule_yes": [
+      0.6,
+      0.3575,
+      0.8018
+    ],
+    "final_strict_sarcastic": [
+      0.1333,
+      0.0374,
+      0.3788
+    ],
+    "boundary_types": {
+      "none": 2,
+      "mocking_without_irony": 3,
+      "criticism_or_hypocrisy_vs_sarcasm": 2,
+      "needs_background_knowledge": 2,
+      "ocr_or_attached_text": 1,
+      "humor_vs_sarcasm": 1,
+      "depends_on_image": 1
+    },
+    "text_mlp_clean_majority_correct": [
+      0.1333,
+      0.0374,
+      0.3788
+    ],
+    "image_mlp_clean_majority_correct": [
+      0.2,
+      0.0705,
+      0.4519
+    ]
+  },
+  "pop:T_wd30_breaks": {
+    "n": 3,
+    "label1": 2,
+    "final_sarcasm_equals_label": [
+      0.3333,
+      0.0615,
+      0.7923
+    ],
+    "blind_majority_equals_label": [
+      0.0,
+      0.0,
+      0.5615
+    ],
+    "blind_split": [
+      0.3333,
+      0.0615,
+      0.7923
+    ],
+    "label_assessment": {
+      "inconsistent_with_definition": 2,
+      "consistent_boundary": 1
+    },
+    "label_contestable_or_inconsistent": [
+      0.6667,
+      0.2077,
+      0.9385
+    ],
+    "final_3way": {
+      "not_sarcastic": 2,
+      "ambiguous": 1
+    },
+    "ocr_major_or_empty": [
+      0.0,
+      0.0,
+      0.5615
+    ],
+    "ocr_exact": [
+      1.0,
+      0.4385,
+      1.0
+    ],
+    "extra_text_not_in_image": [
+      0.0,
+      0.0,
+      0.5615
+    ],
+    "watermark_or_ui_text": [
+      0.3333,
+      0.0615,
+      0.7923
+    ],
+    "missing_visible_text": [
+      0.0,
+      0.0,
+      0.5615
+    ],
+    "key_text_all_in_crop": [
+      1.0,
+      0.4385,
+      1.0
+    ],
+    "key_text_part_or_none_in_crop": [
+      0.0,
+      0.0,
+      0.5615
+    ],
+    "no_text_in_image": [
+      0.0,
+      0.0,
+      0.5615
+    ],
+    "text_alone_sufficient_yes": [
+      0.3333,
+      0.0615,
+      0.7923
+    ],
+    "image_alone_sufficient_yes": [
+      1.0,
+      0.4385,
+      1.0
+    ],
+    "picture_content_needed_yes": [
+      0.3333,
+      0.0615,
+      0.7923
+    ],
+    "occ25_key_cue_removed_yes_or_partly": [
+      1.0,
+      0.4385,
+      1.0
+    ],
+    "occ25_covers_text": [
+      1.0,
+      0.4385,
+      1.0
+    ],
+    "occ25_covers_face_or_person": [
+      0.6667,
+      0.2077,
+      0.9385
+    ],
+    "cs20_readability_easy": [
+      0.3333,
+      0.0615,
+      0.7923
+    ],
+    "cs20_meaning_preserved_yes": [
+      0.6667,
+      0.2077,
+      0.9385
+    ],
+    "cs20_meaning_preserved_no": [
+      0.0,
+      0.0,
+      0.5615
+    ],
+    "wd30_meaning_preserved_yes": [
+      0.6667,
+      0.2077,
+      0.9385
+    ],
+    "wd30_meaning_preserved_no": [
+      0.0,
+      0.0,
+      0.5615
+    ],
+    "humor_present_yes": [
+      1.0,
+      0.4385,
+      1.0
+    ],
+    "mocking_or_ridicule_yes": [
+      0.6667,
+      0.2077,
+      0.9385
+    ],
+    "final_strict_sarcastic": [
+      0.0,
+      0.0,
+      0.5615
+    ],
+    "boundary_types": {
+      "mocking_without_irony": 2,
+      "humor_vs_sarcasm": 2,
+      "needs_background_knowledge": 2,
+      "depends_on_image": 2,
+      "criticism_or_hypocrisy_vs_sarcasm": 1
+    },
+    "text_mlp_clean_majority_correct": [
+      0.6667,
+      0.2077,
+      0.9385
+    ],
+    "image_mlp_clean_majority_correct": [
+      0.6667,
+      0.2077,
+      0.9385
+    ]
+  },
+  "pop:T_wd30_corrects": {
+    "n": 1,
+    "label1": 0,
+    "final_sarcasm_equals_label": [
+      1.0,
+      0.2065,
+      1.0
+    ],
+    "blind_majority_equals_label": [
+      1.0,
+      0.2065,
+      1.0
+    ],
+    "blind_split": [
+      0.0,
+      0.0,
+      0.7935
+    ],
+    "label_assessment": {
+      "consistent_clear": 1
+    },
+    "label_contestable_or_inconsistent": [
+      0.0,
+      0.0,
+      0.7935
+    ],
+    "final_3way": {
+      "not_sarcastic": 1
+    },
+    "ocr_major_or_empty": [
+      0.0,
+      0.0,
+      0.7935
+    ],
+    "ocr_exact": [
+      1.0,
+      0.2065,
+      1.0
+    ],
+    "extra_text_not_in_image": [
+      0.0,
+      0.0,
+      0.7935
+    ],
+    "watermark_or_ui_text": [
+      1.0,
+      0.2065,
+      1.0
+    ],
+    "missing_visible_text": [
+      0.0,
+      0.0,
+      0.7935
+    ],
+    "key_text_all_in_crop": [
+      1.0,
+      0.2065,
+      1.0
+    ],
+    "key_text_part_or_none_in_crop": [
+      0.0,
+      0.0,
+      0.7935
+    ],
+    "no_text_in_image": [
+      0.0,
+      0.0,
+      0.7935
+    ],
+    "text_alone_sufficient_yes": [
+      0.0,
+      0.0,
+      0.7935
+    ],
+    "image_alone_sufficient_yes": [
+      1.0,
+      0.2065,
+      1.0
+    ],
+    "picture_content_needed_yes": [
+      1.0,
+      0.2065,
+      1.0
+    ],
+    "occ25_key_cue_removed_yes_or_partly": [
+      1.0,
+      0.2065,
+      1.0
+    ],
+    "occ25_covers_text": [
+      1.0,
+      0.2065,
+      1.0
+    ],
+    "occ25_covers_face_or_person": [
+      1.0,
+      0.2065,
+      1.0
+    ],
+    "cs20_readability_easy": [
+      0.0,
+      0.0,
+      0.7935
+    ],
+    "cs20_meaning_preserved_yes": [
+      1.0,
+      0.2065,
+      1.0
+    ],
+    "cs20_meaning_preserved_no": [
+      0.0,
+      0.0,
+      0.7935
+    ],
+    "wd30_meaning_preserved_yes": [
+      0.0,
+      0.0,
+      0.7935
+    ],
+    "wd30_meaning_preserved_no": [
+      0.0,
+      0.0,
+      0.7935
+    ],
+    "humor_present_yes": [
+      0.0,
+      0.0,
+      0.7935
+    ],
+    "mocking_or_ridicule_yes": [
+      0.0,
+      0.0,
+      0.7935
+    ],
+    "final_strict_sarcastic": [
+      0.0,
+      0.0,
+      0.7935
+    ],
+    "boundary_types": {
+      "none": 1
+    },
+    "text_mlp_clean_majority_correct": [
+      0.0,
+      0.0,
+      0.7935
+    ],
+    "image_mlp_clean_majority_correct": [
+      0.0,
+      0.0,
+      0.7935
+    ]
+  },
+  "pop:V_clean_fusion_helps": {
+    "n": 4,
+    "label1": 2,
+    "final_sarcasm_equals_label": [
+      0.75,
+      0.3006,
+      0.9544
+    ],
+    "blind_majority_equals_label": [
+      0.75,
+      0.3006,
+      0.9544
+    ],
+    "blind_split": [
+      0.0,
+      0.0,
+      0.4899
+    ],
+    "label_assessment": {
+      "consistent_clear": 2,
+      "inconsistent_with_definition": 1,
+      "consistent_boundary": 1
+    },
+    "label_contestable_or_inconsistent": [
+      0.25,
+      0.0456,
+      0.6994
+    ],
+    "final_3way": {
+      "not_sarcastic": 3,
+      "ambiguous": 1
+    },
+    "ocr_major_or_empty": [
+      0.0,
+      0.0,
+      0.4899
+    ],
+    "ocr_exact": [
+      0.75,
+      0.3006,
+      0.9544
+    ],
+    "extra_text_not_in_image": [
+      0.0,
+      0.0,
+      0.4899
+    ],
+    "watermark_or_ui_text": [
+      1.0,
+      0.5101,
+      1.0
+    ],
+    "missing_visible_text": [
+      0.0,
+      0.0,
+      0.4899
+    ],
+    "key_text_all_in_crop": [
+      0.5,
+      0.15,
+      0.85
+    ],
+    "key_text_part_or_none_in_crop": [
+      0.5,
+      0.15,
+      0.85
+    ],
+    "no_text_in_image": [
+      0.0,
+      0.0,
+      0.4899
+    ],
+    "text_alone_sufficient_yes": [
+      0.75,
+      0.3006,
+      0.9544
+    ],
+    "image_alone_sufficient_yes": [
+      1.0,
+      0.5101,
+      1.0
+    ],
+    "picture_content_needed_yes": [
+      0.25,
+      0.0456,
+      0.6994
+    ],
+    "occ25_key_cue_removed_yes_or_partly": [
+      1.0,
+      0.5101,
+      1.0
+    ],
+    "occ25_covers_text": [
+      0.75,
+      0.3006,
+      0.9544
+    ],
+    "occ25_covers_face_or_person": [
+      0.75,
+      0.3006,
+      0.9544
+    ],
+    "cs20_readability_easy": [
+      0.0,
+      0.0,
+      0.4899
+    ],
+    "cs20_meaning_preserved_yes": [
+      0.75,
+      0.3006,
+      0.9544
+    ],
+    "cs20_meaning_preserved_no": [
+      0.0,
+      0.0,
+      0.4899
+    ],
+    "wd30_meaning_preserved_yes": [
+      0.25,
+      0.0456,
+      0.6994
+    ],
+    "wd30_meaning_preserved_no": [
+      0.0,
+      0.0,
+      0.4899
+    ],
+    "humor_present_yes": [
+      1.0,
+      0.5101,
+      1.0
+    ],
+    "mocking_or_ridicule_yes": [
+      0.75,
+      0.3006,
+      0.9544
+    ],
+    "final_strict_sarcastic": [
+      0.25,
+      0.0456,
+      0.6994
+    ],
+    "boundary_types": {
+      "mocking_without_irony": 3,
+      "depends_on_image": 1,
+      "humor_vs_sarcasm": 1,
+      "needs_background_knowledge": 3,
+      "ocr_or_attached_text": 1
+    },
+    "text_mlp_clean_majority_correct": [
+      0.5,
+      0.15,
+      0.85
+    ],
+    "image_mlp_clean_majority_correct": [
+      0.0,
+      0.0,
+      0.4899
+    ]
+  },
+  "pop:V_clean_fusion_hurts": {
+    "n": 12,
+    "label1": 10,
+    "final_sarcasm_equals_label": [
+      0.1667,
+      0.047,
+      0.448
+    ],
+    "blind_majority_equals_label": [
+      0.1667,
+      0.047,
+      0.448
+    ],
+    "blind_split": [
+      0.0,
+      0.0,
+      0.2425
+    ],
+    "label_assessment": {
+      "inconsistent_with_definition": 7,
+      "contestable": 3,
+      "consistent_boundary": 2
+    },
+    "label_contestable_or_inconsistent": [
+      0.8333,
+      0.552,
+      0.953
+    ],
+    "final_3way": {
+      "not_sarcastic": 9,
+      "ambiguous": 3
+    },
+    "ocr_major_or_empty": [
+      0.0,
+      0.0,
+      0.2425
+    ],
+    "ocr_exact": [
+      0.75,
+      0.4677,
+      0.9111
+    ],
+    "extra_text_not_in_image": [
+      0.0,
+      0.0,
+      0.2425
+    ],
+    "watermark_or_ui_text": [
+      0.6667,
+      0.3906,
+      0.8619
+    ],
+    "missing_visible_text": [
+      0.0833,
+      0.0149,
+      0.3539
+    ],
+    "key_text_all_in_crop": [
+      0.4167,
+      0.1933,
+      0.6805
+    ],
+    "key_text_part_or_none_in_crop": [
+      0.5833,
+      0.3195,
+      0.8067
+    ],
+    "no_text_in_image": [
+      0.0,
+      0.0,
+      0.2425
+    ],
+    "text_alone_sufficient_yes": [
+      0.25,
+      0.0889,
+      0.5323
+    ],
+    "image_alone_sufficient_yes": [
+      1.0,
+      0.7575,
+      1.0
+    ],
+    "picture_content_needed_yes": [
+      0.75,
+      0.4677,
+      0.9111
+    ],
+    "occ25_key_cue_removed_yes_or_partly": [
+      0.8333,
+      0.552,
+      0.953
+    ],
+    "occ25_covers_text": [
+      0.75,
+      0.4677,
+      0.9111
+    ],
+    "occ25_covers_face_or_person": [
+      0.6667,
+      0.3906,
+      0.8619
+    ],
+    "cs20_readability_easy": [
+      0.25,
+      0.0889,
+      0.5323
+    ],
+    "cs20_meaning_preserved_yes": [
+      0.75,
+      0.4677,
+      0.9111
+    ],
+    "cs20_meaning_preserved_no": [
+      0.0,
+      0.0,
+      0.2425
+    ],
+    "wd30_meaning_preserved_yes": [
+      0.4167,
+      0.1933,
+      0.6805
+    ],
+    "wd30_meaning_preserved_no": [
+      0.1667,
+      0.047,
+      0.448
+    ],
+    "humor_present_yes": [
+      0.9167,
+      0.6461,
+      0.9851
+    ],
+    "mocking_or_ridicule_yes": [
+      0.3333,
+      0.1381,
+      0.6094
+    ],
+    "final_strict_sarcastic": [
+      0.0,
+      0.0,
+      0.2425
+    ],
+    "boundary_types": {
+      "humor_vs_sarcasm": 9,
+      "needs_background_knowledge": 7,
+      "depends_on_image": 8,
+      "mocking_without_irony": 3,
+      "offensive_or_insult_vs_sarcasm": 2,
+      "criticism_or_hypocrisy_vs_sarcasm": 2
+    },
+    "text_mlp_clean_majority_correct": [
+      0.25,
+      0.0889,
+      0.5323
+    ],
+    "image_mlp_clean_majority_correct": [
+      1.0,
+      0.7575,
+      1.0
+    ]
+  },
+  "pop:V_gray_class0_loss": {
+    "n": 40,
+    "label1": 0,
+    "final_sarcasm_equals_label": [
+      0.925,
+      0.8014,
+      0.9742
+    ],
+    "blind_majority_equals_label": [
+      0.85,
+      0.7093,
+      0.9294
+    ],
+    "blind_split": [
+      0.075,
+      0.0258,
+      0.1986
+    ],
+    "label_assessment": {
+      "consistent_boundary": 13,
+      "consistent_clear": 23,
+      "contestable": 4
+    },
+    "label_contestable_or_inconsistent": [
+      0.1,
+      0.0396,
+      0.2305
+    ],
+    "final_3way": {
+      "not_sarcastic": 31,
+      "ambiguous": 6,
+      "split:ambiguous|not_sarcastic": 2,
+      "sarcastic": 1
+    },
+    "ocr_major_or_empty": [
+      0.025,
+      0.0044,
+      0.1288
+    ],
+    "ocr_exact": [
+      0.775,
+      0.625,
+      0.8768
+    ],
+    "extra_text_not_in_image": [
+      0.05,
+      0.0138,
+      0.165
+    ],
+    "watermark_or_ui_text": [
+      0.575,
+      0.422,
+      0.7149
+    ],
+    "missing_visible_text": [
+      0.025,
+      0.0044,
+      0.1288
+    ],
+    "key_text_all_in_crop": [
+      0.55,
+      0.3983,
+      0.6929
+    ],
+    "key_text_part_or_none_in_crop": [
+      0.45,
+      0.3071,
+      0.6017
+    ],
+    "no_text_in_image": [
+      0.0,
+      0.0,
+      0.0876
+    ],
+    "text_alone_sufficient_yes": [
+      0.425,
+      0.2851,
+      0.578
+    ],
+    "image_alone_sufficient_yes": [
+      1.0,
+      0.9124,
+      1.0
+    ],
+    "picture_content_needed_yes": [
+      0.55,
+      0.3983,
+      0.6929
+    ],
+    "occ25_key_cue_removed_yes_or_partly": [
+      0.775,
+      0.625,
+      0.8768
+    ],
+    "occ25_covers_text": [
+      0.525,
+      0.375,
+      0.6706
+    ],
+    "occ25_covers_face_or_person": [
+      0.925,
+      0.8014,
+      0.9742
+    ],
+    "cs20_readability_easy": [
+      0.175,
+      0.0875,
+      0.3195
+    ],
+    "cs20_meaning_preserved_yes": [
+      0.875,
+      0.7389,
+      0.9454
+    ],
+    "cs20_meaning_preserved_no": [
+      0.0,
+      0.0,
+      0.0876
+    ],
+    "wd30_meaning_preserved_yes": [
+      0.325,
+      0.2008,
+      0.4798
+    ],
+    "wd30_meaning_preserved_no": [
+      0.1,
+      0.0396,
+      0.2305
+    ],
+    "humor_present_yes": [
+      0.875,
+      0.7389,
+      0.9454
+    ],
+    "mocking_or_ridicule_yes": [
+      0.45,
+      0.3071,
+      0.6017
+    ],
+    "final_strict_sarcastic": [
+      0.075,
+      0.0258,
+      0.1986
+    ],
+    "boundary_types": {
+      "mocking_without_irony": 4,
+      "depends_on_image": 4,
+      "humor_vs_sarcasm": 7,
+      "needs_background_knowledge": 7,
+      "ocr_or_attached_text": 1,
+      "criticism_or_hypocrisy_vs_sarcasm": 1,
+      "none": 2
+    },
+    "text_mlp_clean_majority_correct": [
+      0.45,
+      0.3071,
+      0.6017
+    ],
+    "image_mlp_clean_majority_correct": [
+      0.675,
+      0.5202,
+      0.7992
+    ]
+  },
+  "pop:V_occ25_rescue": {
+    "n": 8,
+    "label1": 4,
+    "final_sarcasm_equals_label": [
+      0.5,
+      0.2152,
+      0.7848
+    ],
+    "blind_majority_equals_label": [
+      0.5,
+      0.2152,
+      0.7848
+    ],
+    "blind_split": [
+      0.0,
+      0.0,
+      0.3244
+    ],
+    "label_assessment": {
+      "contestable": 3,
+      "inconsistent_with_definition": 1,
+      "consistent_clear": 4
+    },
+    "label_contestable_or_inconsistent": [
+      0.5,
+      0.2152,
+      0.7848
+    ],
+    "final_3way": {
+      "ambiguous": 1,
+      "not_sarcastic": 7
+    },
+    "ocr_major_or_empty": [
+      0.0,
+      0.0,
+      0.3244
+    ],
+    "ocr_exact": [
+      0.75,
+      0.4093,
+      0.9285
+    ],
+    "extra_text_not_in_image": [
+      0.0,
+      0.0,
+      0.3244
+    ],
+    "watermark_or_ui_text": [
+      0.25,
+      0.0715,
+      0.5907
+    ],
+    "missing_visible_text": [
+      0.0,
+      0.0,
+      0.3244
+    ],
+    "key_text_all_in_crop": [
+      0.875,
+      0.5291,
+      0.9776
+    ],
+    "key_text_part_or_none_in_crop": [
+      0.125,
+      0.0224,
+      0.4709
+    ],
+    "no_text_in_image": [
+      0.0,
+      0.0,
+      0.3244
+    ],
+    "text_alone_sufficient_yes": [
+      0.625,
+      0.3057,
+      0.8632
+    ],
+    "image_alone_sufficient_yes": [
+      1.0,
+      0.6756,
+      1.0
+    ],
+    "picture_content_needed_yes": [
+      0.25,
+      0.0715,
+      0.5907
+    ],
+    "occ25_key_cue_removed_yes_or_partly": [
+      0.875,
+      0.5291,
+      0.9776
+    ],
+    "occ25_covers_text": [
+      0.875,
+      0.5291,
+      0.9776
+    ],
+    "occ25_covers_face_or_person": [
+      0.75,
+      0.4093,
+      0.9285
+    ],
+    "cs20_readability_easy": [
+      0.0,
+      0.0,
+      0.3244
+    ],
+    "cs20_meaning_preserved_yes": [
+      0.875,
+      0.5291,
+      0.9776
+    ],
+    "cs20_meaning_preserved_no": [
+      0.0,
+      0.0,
+      0.3244
+    ],
+    "wd30_meaning_preserved_yes": [
+      0.375,
+      0.1368,
+      0.6943
+    ],
+    "wd30_meaning_preserved_no": [
+      0.125,
+      0.0224,
+      0.4709
+    ],
+    "humor_present_yes": [
+      0.625,
+      0.3057,
+      0.8632
+    ],
+    "mocking_or_ridicule_yes": [
+      0.5,
+      0.2152,
+      0.7848
+    ],
+    "final_strict_sarcastic": [
+      0.0,
+      0.0,
+      0.3244
+    ],
+    "boundary_types": {
+      "mocking_without_irony": 3,
+      "needs_background_knowledge": 3,
+      "depends_on_image": 1,
+      "wholesome_or_motivational": 1,
+      "criticism_or_hypocrisy_vs_sarcasm": 2,
+      "none": 2,
+      "offensive_or_insult_vs_sarcasm": 1,
+      "humor_vs_sarcasm": 1
+    },
+    "text_mlp_clean_majority_correct": [
+      0.625,
+      0.3057,
+      0.8632
+    ],
+    "image_mlp_clean_majority_correct": [
+      0.0,
+      0.0,
+      0.3244
+    ]
+  },
+  "base_both_classes": {
+    "n": 60,
+    "final_sarcasm_equals_label": [
+      0.4833,
+      0.3618,
+      0.6069
+    ],
+    "label_contestable_or_inconsistent": [
+      0.5167,
+      0.3931,
+      0.6382
+    ],
+    "key_text_part_or_none_in_crop": [
+      0.6167,
+      0.4902,
+      0.7291
+    ],
+    "ocr_major_or_empty": [
+      0.0,
+      0.0,
+      0.0602
+    ],
+    "cs20_meaning_preserved_yes": [
+      0.9167,
+      0.8193,
+      0.9639
+    ],
+    "wd30_meaning_preserved_yes": [
+      0.3,
+      0.199,
+      0.4251
+    ]
+  },
+  "Q1_reading_vs_label_base_sample": {
+    "strict_sarcasm_final": {
+      "class1_reading_yes": [
+        0.1333,
+        0.0531,
+        0.2968
+      ],
+      "class0_reading_no": [
+        0.8333,
+        0.6644,
+        0.9266
+      ],
+      "balanced_agreement": 0.4833,
+      "prevalence_weighted_agreement": 0.2946
+    },
+    "strict_sarcasm_or_ambiguous_final": {
+      "class1_reading_yes": [
+        0.2667,
+        0.1418,
+        0.4445
+      ],
+      "class0_reading_no": [
+        0.8333,
+        0.6644,
+        0.9266
+      ],
+      "balanced_agreement": 0.55,
+      "prevalence_weighted_agreement": 0.3972
+    },
+    "mocking_or_ridicule_yes": {
+      "class1_reading_yes": [
+        0.5667,
+        0.392,
+        0.7262
+      ],
+      "class0_reading_no": [
+        0.5667,
+        0.392,
+        0.7262
+      ],
+      "balanced_agreement": 0.5667,
+      "prevalence_weighted_agreement": 0.5667
+    },
+    "humor_present_yes": {
+      "class1_reading_yes": [
+        0.9667,
+        0.8333,
+        0.9941
+      ],
+      "class0_reading_no": [
+        0.1,
+        0.0346,
+        0.2562
+      ],
+      "balanced_agreement": 0.5333,
+      "prevalence_weighted_agreement": 0.767
+    },
+    "POSTHOC_broad_irony_or_mocking": {
+      "class1_reading_yes": [
+        0.5667,
+        0.392,
+        0.7262
+      ],
+      "class0_reading_no": [
+        0.5667,
+        0.392,
+        0.7262
+      ],
+      "balanced_agreement": 0.5667,
+      "prevalence_weighted_agreement": 0.5667
+    }
+  }
+}

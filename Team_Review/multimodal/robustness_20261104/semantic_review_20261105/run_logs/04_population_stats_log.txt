@@ -1,0 +1,124 @@
+{
+  "n": 699,
+  "class_counts": {
+    "0": 161,
+    "1": 538
+  },
+  "attached_text_regex": {
+    "domain_or_url": {
+      "all": 229,
+      "class0": 52,
+      "class1": 177
+    },
+    "image_host_or_generator": {
+      "all": 143,
+      "class0": 28,
+      "class1": 115
+    },
+    "social_ui_words": {
+      "all": 9,
+      "class0": 1,
+      "class1": 8
+    },
+    "any": {
+      "all": 243,
+      "class0": 55,
+      "class1": 188
+    },
+    "patterns": {
+      "domain_or_url": "\\b[\\w-]+\\.(?:com|net|org|co|ly|me|tv|in|uk|io)\\b|https?://|www\\.",
+      "image_host_or_generator": "imgur|memegenerator|makeameme|quickmeme|imgflip|9gag|memecenter|meme ?center|memecrunch|ifunny|cheezburger|boredpanda|knowyourmeme|me\\.me|memedroid",
+      "social_ui_words": "\\b(?:Like|Reply|Comment|Share|Follow|Retweets?|Likes)\\b"
+    },
+    "examples_domain_or_url": [
+      "9gag.com",
+      "aboutemegenerator.net",
+      "arhtisticlicense.com",
+      "aussiememes.com",
+      "boredpanda.com",
+      "brightside.me",
+      "catbreedselector.com",
+      "cettechnology.com",
+      "cleanmemes.com",
+      "completegate.com",
+      "despair.com",
+      "despocablemiminions.org",
+      "dilol.com",
+      "diylol.com",
+      "empire40k.com",
+      "essentialoilsstyle.com",
+      "essentialoilstyle.com",
+      "facebook.com",
+      "farcethemusic.com",
+      "fb.com",
+      "firstcovers.com",
+      "frackfeed.com",
+      "funnybeing.com",
+      "gapbagap.com",
+      "gapbagap.net",
+      "generator.net",
+      "gifsec.com",
+      "gip.com",
+      "h.com",
+      "happy-wishes.net",
+      "hee2eurger.com",
+      "hillarymememaker.com",
+      "history.co",
+      "history.com",
+      "http://",
+      "https://",
+      "humorpix.com",
+      "ibirthday.co",
+      "icanhascheepburger.com",
+      "icanhascheezburger.com",
+      "ilip.com",
+      "imgfilip.com",
+      "imgflip.com",
+      "imgilip.com",
+      "imgp.com",
+      "instagram.com",
+      "jgeoff.com",
+      "joyreactor.com",
+      "kitchen.com",
+      "learningtor.net",
+      "lolzombie.com",
+      "makeameme.org",
+      "makememe.org",
+      "maker.com",
+      "mamegenerator.com",
+      "mematic.net",
+      "meme.com",
+      "memebase.com",
+      "memecenter.com",
+      "memecentet.com"
+    ]
+  },
+  "ocr_vs_corrected": {
+    "text_ocr_empty": 9,
+    "text_input_empty": 0,
+    "text_input_equals_text_corrected": 699,
+    "pairs_with_both": 690,
+    "normalized_edit_distance_eq_0": 485,
+    "normalized_edit_distance_gt_0.1": 135,
+    "normalized_edit_distance_gt_0.3": 100,
+    "median_normalized_edit_distance": 0.0
+  },
+  "clip_center_crop": {
+    "images": 699,
+    "portrait": 252,
+    "landscape": 355,
+    "square": 92,
+    "kept_area_fraction_median": 0.8087,
+    "kept_lt_0.90": 474,
+    "kept_lt_0.75": 248,
+    "kept_lt_0.60": 108,
+    "kept_min": 0.2811,
+    "note": "kept fraction = 224 / int(224*long/short): share of the long side (and of the area) inside the crop"
+  }
+}
+fusion_textrun:char_substitute_20 [{"seed": 42, "flips_total": 163, "flip_rate": 0.2332, "flips_1_to_0": 145, "flips_0_to_1": 18, "class1_correct_to_wrong": 108, "class1_wrong_to_correct": 15, "class0_correct_to_wrong": 3, "class0_wrong_to_correct": 37, "predicted_0_clean": 179, "predicted_0_condition": 306, "mean_delta_p1_all": -0.1721, "mean_delta_p1_class0": -0.1967, "mean_delta_p1_class1": -0.1647}, {"seed": 43, "flips_total": 126, "flip_rate": 0.1803, "flips_1_to_0": 108, "flips_0_to_1": 18, "class1_correct_to_wrong": 81, "class1_wrong_to_correct": 14, "class0_correct_to_wrong": 4, "class0_wrong_to_correct": 27, "predicted_0_clean": 114, "predicted_0_condition": 204, "mean_delta_p1_all": -0.1035, "mean_delta_p1_class0": -0.1273, "mean_delta_p1_class1": -0.0964}, {"seed": 44, "flips_total": 154, "flip_rate": 0.2203, "flips_1_to_0": 137, "flips_0_to_1": 17, "class1_correct_to_wrong": 104, "class1_wrong_to_correct": 13, "class0_correct_to_wrong": 4, "class0_wrong_to_correct": 33, "predicted_0_clean": 149, "predicted_0_condition": 269, "mean_delta_p1_all": -0.1422, "mean_delta_p1_class0": -0.1591, "mean_delta_p1_class1": -0.1371}]
+text_mlp:char_substitute_20 [{"seed": 42, "flips_total": 377, "flip_rate": 0.5393, "flips_1_to_0": 366, "flips_0_to_1": 11, "class1_correct_to_wrong": 284, "class1_wrong_to_correct": 9, "class0_correct_to_wrong": 2, "class0_wrong_to_correct": 82, "predicted_0_clean": 196, "predicted_0_condition": 551, "mean_delta_p1_all": -0.0596, "mean_delta_p1_class0": -0.0611, "mean_delta_p1_class1": -0.0591}, {"seed": 43, "flips_total": 402, "flip_rate": 0.5751, "flips_1_to_0": 394, "flips_0_to_1": 8, "class1_correct_to_wrong": 304, "class1_wrong_to_correct": 8, "class0_correct_to_wrong": 0, "class0_wrong_to_correct": 90, "predicted_0_clean": 210, "predicted_0_condition": 596, "mean_delta_p1_all": -0.078, "mean_delta_p1_class0": -0.0827, "mean_delta_p1_class1": -0.0766}, {"seed": 44, "flips_total": 404, "flip_rate": 0.578, "flips_1_to_0": 396, "flips_0_to_1": 8, "class1_correct_to_wrong": 312, "class1_wrong_to_correct": 8, "class0_correct_to_wrong": 0, "class0_wrong_to_correct": 84, "predicted_0_clean": 199, "predicted_0_condition": 587, "mean_delta_p1_all": -0.0871, "mean_delta_p1_class0": -0.0894, "mean_delta_p1_class1": -0.0864}]
+fusion_textrun:word_delete_30 [{"seed": 42, "flips_total": 64, "flip_rate": 0.0916, "flips_1_to_0": 35, "flips_0_to_1": 29, "class1_correct_to_wrong": 27, "class1_wrong_to_correct": 19, "class0_correct_to_wrong": 10, "class0_wrong_to_correct": 8, "predicted_0_clean": 179, "predicted_0_condition": 185, "mean_delta_p1_all": -0.0078, "mean_delta_p1_class0": -0.0103, "mean_delta_p1_class1": -0.0071}, {"seed": 43, "flips_total": 41, "flip_rate": 0.0587, "flips_1_to_0": 28, "flips_0_to_1": 13, "class1_correct_to_wrong": 21, "class1_wrong_to_correct": 10, "class0_correct_to_wrong": 3, "class0_wrong_to_correct": 7, "predicted_0_clean": 114, "predicted_0_condition": 129, "mean_delta_p1_all": -0.0057, "mean_delta_p1_class0": -0.0107, "mean_delta_p1_class1": -0.0043}, {"seed": 44, "flips_total": 57, "flip_rate": 0.0815, "flips_1_to_0": 31, "flips_0_to_1": 26, "class1_correct_to_wrong": 26, "class1_wrong_to_correct": 18, "class0_correct_to_wrong": 8, "class0_wrong_to_correct": 5, "predicted_0_clean": 149, "predicted_0_condition": 154, "mean_delta_p1_all": -0.0006, "mean_delta_p1_class0": -0.0054, "mean_delta_p1_class1": 0.0009}]
+fusion_textrun:no_text [{"seed": 42, "flips_total": 197, "flip_rate": 0.2818, "flips_1_to_0": 181, "flips_0_to_1": 16, "class1_correct_to_wrong": 134, "class1_wrong_to_correct": 12, "class0_correct_to_wrong": 4, "class0_wrong_to_correct": 47, "predicted_0_clean": 179, "predicted_0_condition": 344, "mean_delta_p1_all": -0.201, "mean_delta_p1_class0": -0.2215, "mean_delta_p1_class1": -0.1949}, {"seed": 43, "flips_total": 147, "flip_rate": 0.2103, "flips_1_to_0": 126, "flips_0_to_1": 21, "class1_correct_to_wrong": 92, "class1_wrong_to_correct": 15, "class0_correct_to_wrong": 6, "class0_wrong_to_correct": 34, "predicted_0_clean": 114, "predicted_0_condition": 219, "mean_delta_p1_all": -0.1189, "mean_delta_p1_class0": -0.1283, "mean_delta_p1_class1": -0.1161}, {"seed": 44, "flips_total": 162, "flip_rate": 0.2318, "flips_1_to_0": 139, "flips_0_to_1": 23, "class1_correct_to_wrong": 112, "class1_wrong_to_correct": 17, "class0_correct_to_wrong": 6, "class0_wrong_to_correct": 27, "predicted_0_clean": 149, "predicted_0_condition": 265, "mean_delta_p1_all": -0.1354, "mean_delta_p1_class0": -0.1322, "mean_delta_p1_class1": -0.1363}]
+fusion_visualrun:gray [{"seed": 42, "flips_total": 180, "flip_rate": 0.2575, "flips_1_to_0": 2, "flips_0_to_1": 178, "class1_correct_to_wrong": 2, "class1_wrong_to_correct": 128, "class0_correct_to_wrong": 50, "class0_wrong_to_correct": 0, "predicted_0_clean": 179, "predicted_0_condition": 3, "mean_delta_p1_all": 0.2435, "mean_delta_p1_class0": 0.2953, "mean_delta_p1_class1": 0.228}, {"seed": 43, "flips_total": 114, "flip_rate": 0.1631, "flips_1_to_0": 1, "flips_0_to_1": 113, "class1_correct_to_wrong": 1, "class1_wrong_to_correct": 79, "class0_correct_to_wrong": 34, "class0_wrong_to_correct": 0, "predicted_0_clean": 114, "predicted_0_condition": 2, "mean_delta_p1_all": 0.1952, "mean_delta_p1_class0": 0.2336, "mean_delta_p1_class1": 0.1837}, {"seed": 44, "flips_total": 151, "flip_rate": 0.216, "flips_1_to_0": 6, "flips_0_to_1": 145, "class1_correct_to_wrong": 5, "class1_wrong_to_correct": 100, "class0_correct_to_wrong": 45, "class0_wrong_to_correct": 1, "predicted_0_clean": 149, "predicted_0_condition": 10, "mean_delta_p1_all": 0.1952, "mean_delta_p1_class0": 0.2374, "mean_delta_p1_class1": 0.1826}]
+fusion_visualrun:occlusion_25 [{"seed": 42, "flips_total": 108, "flip_rate": 0.1545, "flips_1_to_0": 57, "flips_0_to_1": 51, "class1_correct_to_wrong": 40, "class1_wrong_to_correct": 39, "class0_correct_to_wrong": 12, "class0_wrong_to_correct": 17, "predicted_0_clean": 179, "predicted_0_condition": 185, "mean_delta_p1_all": -0.0182, "mean_delta_p1_class0": -0.0302, "mean_delta_p1_class1": -0.0146}, {"seed": 43, "flips_total": 105, "flip_rate": 0.1502, "flips_1_to_0": 73, "flips_0_to_1": 32, "class1_correct_to_wrong": 52, "class1_wrong_to_correct": 23, "class0_correct_to_wrong": 9, "class0_wrong_to_correct": 21, "predicted_0_clean": 114, "predicted_0_condition": 155, "mean_delta_p1_all": -0.0479, "mean_delta_p1_class0": -0.0541, "mean_delta_p1_class1": -0.046}, {"seed": 44, "flips_total": 99, "flip_rate": 0.1416, "flips_1_to_0": 59, "flips_0_to_1": 40, "class1_correct_to_wrong": 44, "class1_wrong_to_correct": 27, "class0_correct_to_wrong": 13, "class0_wrong_to_correct": 15, "predicted_0_clean": 149, "predicted_0_condition": 168, "mean_delta_p1_all": -0.0261, "mean_delta_p1_class0": -0.0253, "mean_delta_p1_class1": -0.0263}]

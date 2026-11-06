@@ -1,0 +1,19 @@
+files in manifest: 97
+checked=97 mismatched=0 missing=0 extra=0
+checked=48 mismatched=0 missing=0 extra=0
+files=50 manifest_entries=48 bytes=1288430
+files=160 bytes=1618795 testzip_first_bad=None
+sha256=30e12920306a5d16883066d0240eb9eac90939cac5af39efc7e8386ef1bdae9d
+checked=48 mismatched=0 missing=0 extra=0
+files=50 manifest_entries=48 bytes=1288470
+files in manifest: 97
+checked=97 mismatched=0 missing=0 extra=0
+{
+  "{{SR_ZIP_BYTES}}": "1,618,795",
+  "{{SR_ZIP_SHA256}}": "30e12920306a5d16883066d0240eb9eac90939cac5af39efc7e8386ef1bdae9d",
+  "{{SR_FILES}}": "50",
+  "{{SR_MANIFEST}}": "48",
+  "{{TOTAL_FILES}}": "149",
+  "{{TOTAL_MB}}": "2.16"
+}
+reproduction files=99 semantic files=50

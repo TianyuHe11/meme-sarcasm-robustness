@@ -1,0 +1,134 @@
+### 2026-11-05T17:17:25-08:00
+### CMD: python -I -X utf8 tools/supplementary_checks.py --handoff E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104 --new E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105 --data E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported --checks E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\checks --out E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\checks\supplementary_checks.json
+{
+  "a_replacement_diagnostic": {
+    "new_summary": {
+      "flip_rate_mean": 0.32665713628133136,
+      "flip_rate_std": 0.04898334482021748,
+      "mean_absolute_probability_change_mean": 0.2945277194182078,
+      "mean_absolute_probability_change_std": 0.024955252436803944,
+      "mean_signed_probability_change_mean": -0.007276131926725308,
+      "mean_signed_probability_change_std": 0.010903169617697368
+    },
+    "reference_summary": {
+      "flip_rate_mean": 0.32665713628133136,
+      "flip_rate_std": 0.04898334482021748,
+      "mean_absolute_probability_change_mean": 0.2945277194182078,
+      "mean_absolute_probability_change_std": 0.024955252436803944,
+      "mean_signed_probability_change_mean": -0.007276130374521017,
+      "mean_signed_probability_change_std": 0.01090317105338829
+    },
+    "max_abs_summary_diff": 1.5522042913149181e-09,
+    "per_seed_flip_rate": {
+      "42": 0.37195995450019836,
+      "43": 0.274678111076355,
+      "44": 0.3333333432674408
+    },
+    "per_seed_mean_abs_change": {
+      "42": 0.32284417748451233,
+      "43": 0.27574366331100464,
+      "44": 0.28499531745910645
+    }
+  },
+  "b_doc_numbers": {
+    "visual_mlp_control_md_line55": "融合为 0.1205；图片 linear 仍为 0.2215。说明主 Macro-F1 和少数类表现并不总同步。",
+    "image_linear_blur_sigma4_f1_0_mean_data": 0.22019936204146728,
+    "text_robustness_md_line80": "| 融合，单词删除 30% | 0.0094 | [−0.0097, 0.0294] |",
+    "fusion_word_delete_30_drop_ci_low_data": -0.009649852620240576,
+    "fusion_word_delete_30_drop_ci_low_4dp": -0.0096
+  },
+  "c_validation_train_duplicates": {
+    "identical_image_pairs": [
+      {
+        "validation_id": "validation_000392",
+        "validation_label": 0,
+        "train_id": "train_000241",
+        "train_label": 1,
+        "same_text_input": true
+      },
+      {
+        "validation_id": "validation_000467",
+        "validation_label": 1,
+        "train_id": "train_003688",
+        "train_label": 1,
+        "same_text_input": true
+      }
+    ],
+    "exact_text_matches": {
+      "validation_000191": [
+        "train_002935",
+        "train_004050"
+      ],
+      "validation_000392": [
+        "train_000241"
+      ],
+      "validation_000466": [
+        "train_004320"
+      ],
+      "validation_000467": [
+        "train_003688"
+      ],
+      "validation_000550": [
+        "train_003012",
+        "train_003100"
+      ],
+      "validation_000565": [
+        "train_004200"
+      ],
+      "validation_000640": [
+        "train_001667"
+      ],
+      "validation_000682": [
+        "train_000272"
+      ]
+    },
+    "n_exact_text_matches": 8
+  },
+  "e_single_flip_impact": {
+    "n_near_threshold_predictions": 32,
+    "abs_delta_f1_0_range": [
+      0.00045693723538692277,
+      0.004778902892110415
+    ],
+    "abs_delta_macro_f1_range": [
+      0.0007987110928287522,
+      0.0027408583999346536
+    ]
+  },
+  "f_validation_image_pins": {
+    "checked": 699,
+    "mismatched": []
+  },
+  "d_bootstrap_seed_sensitivity": {
+    "replicates": 4000,
+    "seeds_alternative": "0-19",
+    "occlusion_10_low_range_alt": [
+      -0.00108,
+      0.00108
+    ],
+    "occlusion_10_excludes_0_alt": 15,
+    "occlusion_25_excludes_0_alt": 2
+  }
+}
+bootstrap seed 20261104 occlusion_10 [0.000761, 0.051758] occlusion_25 [-0.001189, 0.056011]
+bootstrap seed 0 occlusion_10 [0.000503, 0.051908] occlusion_25 [-0.000496, 0.055922]
+bootstrap seed 1 occlusion_10 [0.000612, 0.051548] occlusion_25 [-0.000643, 0.054892]
+bootstrap seed 2 occlusion_10 [0.000105, 0.05197] occlusion_25 [-0.00135, 0.055187]
+bootstrap seed 3 occlusion_10 [0.000313, 0.052199] occlusion_25 [-0.000789, 0.056281]
+bootstrap seed 4 occlusion_10 [-0.00108, 0.052392] occlusion_25 [-0.000876, 0.056471]
+bootstrap seed 5 occlusion_10 [0.000715, 0.051905] occlusion_25 [-0.001805, 0.055662]
+bootstrap seed 6 occlusion_10 [-0.000227, 0.051673] occlusion_25 [0.000228, 0.056081]
+bootstrap seed 7 occlusion_10 [0.000842, 0.051916] occlusion_25 [-0.001247, 0.055647]
+bootstrap seed 8 occlusion_10 [-0.000322, 0.051864] occlusion_25 [-0.001942, 0.05621]
+bootstrap seed 9 occlusion_10 [0.000194, 0.052416] occlusion_25 [0.000196, 0.056295]
+bootstrap seed 10 occlusion_10 [-0.000297, 0.051959] occlusion_25 [-0.000894, 0.055792]
+bootstrap seed 11 occlusion_10 [0.000813, 0.050715] occlusion_25 [-0.000413, 0.05554]
+bootstrap seed 12 occlusion_10 [0.00015, 0.052463] occlusion_25 [-0.000403, 0.055789]
+bootstrap seed 13 occlusion_10 [0.00106, 0.052272] occlusion_25 [-0.000686, 0.056515]
+bootstrap seed 14 occlusion_10 [0.000152, 0.051429] occlusion_25 [-0.000142, 0.056194]
+bootstrap seed 15 occlusion_10 [0.00108, 0.052361] occlusion_25 [-0.000399, 0.054917]
+bootstrap seed 16 occlusion_10 [0.000672, 0.051973] occlusion_25 [-0.001066, 0.056145]
+bootstrap seed 17 occlusion_10 [0.000869, 0.052739] occlusion_25 [-0.0004, 0.05543]
+bootstrap seed 18 occlusion_10 [0.000116, 0.052637] occlusion_25 [-0.00094, 0.057069]
+bootstrap seed 19 occlusion_10 [-0.001015, 0.051673] occlusion_25 [-0.00097, 0.055854]
+### exit=0

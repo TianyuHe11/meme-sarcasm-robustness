@@ -1,0 +1,12 @@
+condition,jsonl_bytes_identical,records_ref,records_new,ids_order_match_dataset,perturbed_text_identical,all_detail_fields_identical,feature_ids_labels_match,feature_pt_bytes_identical,feature_tensor_equal,feature_max_abs_diff,feature_mean_abs_diff,condition_meta_equal,protocol_fingerprint_equal
+clean,True,699,699,True,True,True,True,False,False,4.291534423828125e-06,8.572998666522835e-08,True,True
+char_delete_05,True,699,699,True,True,True,True,False,False,3.814697265625e-06,8.467378620480304e-08,True,True
+char_delete_10,True,699,699,True,True,True,True,False,False,5.245208740234375e-06,8.5756624912392e-08,True,True
+char_delete_20,True,699,699,True,True,True,True,False,False,4.291534423828125e-06,8.785718819126487e-08,True,True
+char_substitute_05,True,699,699,True,True,True,True,False,False,3.337860107421875e-06,8.406230023183525e-08,True,True
+char_substitute_10,True,699,699,True,True,True,True,False,False,4.291534423828125e-06,8.562479791862643e-08,True,True
+char_substitute_20,True,699,699,True,True,True,True,False,False,5.0067901611328125e-06,8.746953028548887e-08,True,True
+word_delete_10,True,699,699,True,True,True,True,False,False,4.76837158203125e-06,8.498464154627072e-08,True,True
+word_delete_20,True,699,699,True,True,True,True,False,False,4.291534423828125e-06,8.357555714155751e-08,True,True
+word_delete_30,True,699,699,True,True,True,True,False,False,3.814697265625e-06,7.458423567641148e-08,True,True
+no_text,True,699,699,True,True,True,True,False,False,9.5367431640625e-07,6.57607088783152e-08,True,True

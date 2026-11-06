@@ -1,0 +1,321 @@
+### 2026-11-05T16:16:59-08:00 cwd=E:/Project/USC_master/Courses/cs566/big_proj/lastest/repro_20261105/handoff/multimodal-robustness-handoff-20261104
+### CMD: E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\venv312\Scripts\python.exe repo/scripts/reproduce_multimodal_handoff.py --mode full --data E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported --out E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105
+VERIFIED: 721 files; code revision 036e0ad41ea5730dda1be05f5c39b06e09ec0f8d
+RUN E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\venv312\Scripts\python.exe -X utf8 E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\repo\scripts\evaluate_visual_handoff.py --bundle E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\image_visual_handoff --data E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported --out E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105\visual\smoke --limit 8
+ASSETS VERIFIED: 3 pinned checkpoints and the original 699-row text cache.
+clean            seed 42: Macro-F1=0.563636 class-0 recall=0.250000
+clean            seed 43: Macro-F1=0.466667 class-0 recall=0.250000
+clean            seed 44: Macro-F1=0.733333 class-0 recall=0.500000
+blur_sigma1      seed 42: Macro-F1=0.563636 class-0 recall=0.250000
+blur_sigma1      seed 43: Macro-F1=0.563636 class-0 recall=0.250000
+blur_sigma1      seed 44: Macro-F1=0.563636 class-0 recall=0.250000
+blur_sigma2      seed 42: Macro-F1=0.619048 class-0 recall=0.500000
+blur_sigma2      seed 43: Macro-F1=0.733333 class-0 recall=0.500000
+blur_sigma2      seed 44: Macro-F1=0.733333 class-0 recall=0.500000
+blur_sigma4      seed 42: Macro-F1=0.333333 class-0 recall=0.000000
+blur_sigma4      seed 43: Macro-F1=0.563636 class-0 recall=0.250000
+blur_sigma4      seed 44: Macro-F1=0.333333 class-0 recall=0.000000
+occlusion_10     seed 42: Macro-F1=0.466667 class-0 recall=0.250000
+occlusion_10     seed 43: Macro-F1=0.563636 class-0 recall=0.250000
+occlusion_10     seed 44: Macro-F1=0.619048 class-0 recall=0.500000
+occlusion_25     seed 42: Macro-F1=0.563636 class-0 recall=0.250000
+occlusion_25     seed 43: Macro-F1=0.563636 class-0 recall=0.250000
+occlusion_25     seed 44: Macro-F1=0.733333 class-0 recall=0.500000
+occlusion_40     seed 42: Macro-F1=0.563636 class-0 recall=0.250000
+occlusion_40     seed 43: Macro-F1=0.563636 class-0 recall=0.250000
+occlusion_40     seed 44: Macro-F1=0.733333 class-0 recall=0.500000
+gray             seed 42: Macro-F1=0.333333 class-0 recall=0.000000
+gray             seed 43: Macro-F1=0.333333 class-0 recall=0.000000
+gray             seed 44: Macro-F1=0.333333 class-0 recall=0.000000
+Completed: E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105\visual\smoke
+SMOKE ONLY: not a formal 699-row result.
+RUN E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\venv312\Scripts\python.exe -X utf8 E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\repo\scripts\evaluate_visual_handoff.py --bundle E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\image_visual_handoff --data E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported --out E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105\visual\validation
+ASSETS VERIFIED: 3 pinned checkpoints and the original 699-row text cache.
+clean            seed 42: Macro-F1=0.533637 class-0 recall=0.310559
+clean            seed 43: Macro-F1=0.531473 class-0 recall=0.211180
+clean            seed 44: Macro-F1=0.544058 class-0 recall=0.279503
+blur_sigma1      seed 42: Macro-F1=0.521016 class-0 recall=0.273292
+blur_sigma1      seed 43: Macro-F1=0.509754 class-0 recall=0.180124
+blur_sigma1      seed 44: Macro-F1=0.510055 class-0 recall=0.217391
+blur_sigma2      seed 42: Macro-F1=0.519017 class-0 recall=0.291925
+blur_sigma2      seed 43: Macro-F1=0.524663 class-0 recall=0.236025
+blur_sigma2      seed 44: Macro-F1=0.511931 class-0 recall=0.217391
+blur_sigma4      seed 42: Macro-F1=0.462504 class-0 recall=0.080745
+blur_sigma4      seed 43: Macro-F1=0.475586 class-0 recall=0.111801
+blur_sigma4      seed 44: Macro-F1=0.466208 class-0 recall=0.080745
+occlusion_10     seed 42: Macro-F1=0.517111 class-0 recall=0.285714
+occlusion_10     seed 43: Macro-F1=0.525634 class-0 recall=0.236025
+occlusion_10     seed 44: Macro-F1=0.544095 class-0 recall=0.291925
+occlusion_25     seed 42: Macro-F1=0.546792 class-0 recall=0.341615
+occlusion_25     seed 43: Macro-F1=0.542058 class-0 recall=0.285714
+occlusion_25     seed 44: Macro-F1=0.532941 class-0 recall=0.291925
+occlusion_40     seed 42: Macro-F1=0.548807 class-0 recall=0.360248
+occlusion_40     seed 43: Macro-F1=0.519840 class-0 recall=0.260870
+occlusion_40     seed 44: Macro-F1=0.518092 class-0 recall=0.285714
+gray             seed 42: Macro-F1=0.433549 class-0 recall=0.000000
+gray             seed 43: Macro-F1=0.434008 class-0 recall=0.000000
+gray             seed 44: Macro-F1=0.436981 class-0 recall=0.006211
+Completed: E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105\visual\validation
+Full validation completed. Confirm the shared protocol with both groups before formal interpretation.
+RUN E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\venv312\Scripts\python.exe -X utf8 E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\repo\scripts\evaluate_image_mlp_control.py --bundle E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\image_visual_handoff --data E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported --fusion-run E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105\visual\validation --out E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105\image_mlp\smoke --limit 8
+clean            seed 42: Macro-F1=1.000000 F1_0=1.000000
+clean            seed 43: Macro-F1=0.733333 F1_0=0.666667
+clean            seed 44: Macro-F1=0.733333 F1_0=0.666667
+blur_sigma1      seed 42: Macro-F1=0.733333 F1_0=0.666667
+blur_sigma1      seed 43: Macro-F1=0.333333 F1_0=0.000000
+blur_sigma1      seed 44: Macro-F1=0.733333 F1_0=0.666667
+blur_sigma2      seed 42: Macro-F1=0.733333 F1_0=0.666667
+blur_sigma2      seed 43: Macro-F1=0.563636 F1_0=0.400000
+blur_sigma2      seed 44: Macro-F1=0.733333 F1_0=0.666667
+blur_sigma4      seed 42: Macro-F1=0.563636 F1_0=0.400000
+blur_sigma4      seed 43: Macro-F1=0.333333 F1_0=0.000000
+blur_sigma4      seed 44: Macro-F1=0.333333 F1_0=0.000000
+occlusion_10     seed 42: Macro-F1=0.619048 F1_0=0.666667
+occlusion_10     seed 43: Macro-F1=0.365079 F1_0=0.285714
+occlusion_10     seed 44: Macro-F1=0.466667 F1_0=0.333333
+occlusion_25     seed 42: Macro-F1=0.873016 F1_0=0.857143
+occlusion_25     seed 43: Macro-F1=0.563636 F1_0=0.400000
+occlusion_25     seed 44: Macro-F1=0.733333 F1_0=0.666667
+occlusion_40     seed 42: Macro-F1=0.750000 F1_0=0.750000
+occlusion_40     seed 43: Macro-F1=0.619048 F1_0=0.571429
+occlusion_40     seed 44: Macro-F1=0.619048 F1_0=0.571429
+gray             seed 42: Macro-F1=0.333333 F1_0=0.000000
+gray             seed 43: Macro-F1=0.333333 F1_0=0.000000
+gray             seed 44: Macro-F1=0.333333 F1_0=0.000000
+RUN E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\venv312\Scripts\python.exe -X utf8 E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\repo\scripts\evaluate_text_robustness.py --bundle E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\image_visual_handoff --data E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported --fusion-run E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105\visual\validation --model-dir E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\distilbert --out E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105\text\smoke --limit 8
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights:  82%|████████▏ | 82/100 [00:00<00:00, 802.04it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 871.15it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\distilbert
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+clean               : text=0.357576 fusion=0.587879; token-changed=0/8; 0.3s
+char_delete_05      : text=0.343915 fusion=0.620202; token-changed=8/8; 0.2s
+char_delete_10      : text=0.483598 fusion=0.827778; token-changed=8/8; 0.3s
+char_delete_20      : text=0.723329 fusion=0.832011; token-changed=8/8; 0.3s
+char_substitute_05  : text=0.224242 fusion=0.723329; token-changed=8/8; 0.2s
+char_substitute_10  : text=0.617460 fusion=0.694444; token-changed=8/8; 0.2s
+char_substitute_20  : text=0.333333 fusion=0.682323; token-changed=8/8; 0.3s
+word_delete_10      : text=0.310053 fusion=0.587879; token-changed=7/8; 0.2s
+word_delete_20      : text=0.365079 fusion=0.587879; token-changed=8/8; 0.2s
+word_delete_30      : text=0.466667 fusion=0.587879; token-changed=8/8; 0.2s
+no_text             : text=0.333333 fusion=0.832011; token-changed=8/8; 0.1s
+RUN E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\venv312\Scripts\python.exe -X utf8 E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\repo\scripts\evaluate_image_mlp_control.py --bundle E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\image_visual_handoff --data E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported --fusion-run E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105\visual\validation --out E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105\image_mlp\validation
+clean            seed 42: Macro-F1=0.556835 F1_0=0.283582
+clean            seed 43: Macro-F1=0.535171 F1_0=0.241245
+clean            seed 44: Macro-F1=0.545703 F1_0=0.283784
+blur_sigma1      seed 42: Macro-F1=0.503753 F1_0=0.176471
+blur_sigma1      seed 43: Macro-F1=0.506478 F1_0=0.170404
+blur_sigma1      seed 44: Macro-F1=0.525021 F1_0=0.238267
+blur_sigma2      seed 42: Macro-F1=0.513519 F1_0=0.185022
+blur_sigma2      seed 43: Macro-F1=0.511259 F1_0=0.165854
+blur_sigma2      seed 44: Macro-F1=0.528560 F1_0=0.256757
+blur_sigma4      seed 42: Macro-F1=0.455510 F1_0=0.054348
+blur_sigma4      seed 43: Macro-F1=0.443112 F1_0=0.023256
+blur_sigma4      seed 44: Macro-F1=0.445135 F1_0=0.041885
+occlusion_10     seed 42: Macro-F1=0.523562 F1_0=0.261146
+occlusion_10     seed 43: Macro-F1=0.495371 F1_0=0.196491
+occlusion_10     seed 44: Macro-F1=0.517931 F1_0=0.275862
+occlusion_25     seed 42: Macro-F1=0.527589 F1_0=0.289017
+occlusion_25     seed 43: Macro-F1=0.509284 F1_0=0.221453
+occlusion_25     seed 44: Macro-F1=0.530193 F1_0=0.315789
+occlusion_40     seed 42: Macro-F1=0.524991 F1_0=0.273556
+occlusion_40     seed 43: Macro-F1=0.524327 F1_0=0.234432
+occlusion_40     seed 44: Macro-F1=0.541628 F1_0=0.340967
+gray             seed 42: Macro-F1=0.434923 F1_0=0.000000
+gray             seed 43: Macro-F1=0.434923 F1_0=0.000000
+gray             seed 44: Macro-F1=0.434923 F1_0=0.000000
+RUN E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\venv312\Scripts\python.exe -X utf8 E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\repo\scripts\evaluate_text_robustness.py --bundle E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\image_visual_handoff --data E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported --fusion-run E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105\visual\validation --model-dir E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\distilbert --out E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105\text\validation
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights:  72%|███████▏  | 72/100 [00:00<00:00, 669.09it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 735.68it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\distilbert
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+clean               : text=0.486212 fusion=0.536389; token-changed=0/699; 17.3s
+char_delete_05      : text=0.480588 fusion=0.524212; token-changed=667/699; 18.1s
+char_delete_10      : text=0.459052 fusion=0.533347; token-changed=693/699; 19.6s
+char_delete_20      : text=0.412641 fusion=0.515653; token-changed=698/699; 20.2s
+char_substitute_05  : text=0.476287 fusion=0.528673; token-changed=667/699; 19.7s
+char_substitute_10  : text=0.430192 fusion=0.536429; token-changed=693/699; 21.8s
+char_substitute_20  : text=0.306154 fusion=0.526799; token-changed=698/699; 26.0s
+word_delete_10      : text=0.478333 fusion=0.531383; token-changed=489/699; 15.4s
+word_delete_20      : text=0.475434 fusion=0.533193; token-changed=669/699; 14.3s
+word_delete_30      : text=0.482103 fusion=0.527019; token-changed=680/699; 13.2s
+no_text             : text=0.187209 fusion=0.515554; token-changed=699/699; 2.3s
+RUN E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\venv312\Scripts\python.exe -X utf8 E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\repo\scripts\summarize_visual_validation.py --run-dir E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105\visual\validation --bundle E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\image_visual_handoff --data E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported
+{
+  "passed": true,
+  "prediction_files": 24,
+  "shared_prediction_files": 24,
+  "rows_per_file": 699,
+  "prediction_rows": 16776,
+  "metric_records": 24,
+  "aggregate_records": 8,
+  "original_outputs_hash_checked": 74,
+  "source_validation_metadata_unchanged": true,
+  "gray_true_negative_counts": {
+    "42": 0,
+    "43": 0,
+    "44": 1
+  },
+  "gray_predicted_zero_counts": {
+    "42": 3,
+    "43": 2,
+    "44": 10
+  },
+  "historical_clean_drift": [
+    {
+      "seed": 42,
+      "label_disagreements": 0,
+      "max_absolute_probability_drift": 0.016284547746181488,
+      "mean_absolute_probability_drift": 0.0005919124468891563
+    },
+    {
+      "seed": 43,
+      "label_disagreements": 0,
+      "max_absolute_probability_drift": 0.027423858642578125,
+      "mean_absolute_probability_drift": 0.0005297926254050029
+    },
+    {
+      "seed": 44,
+      "label_disagreements": 0,
+      "max_absolute_probability_drift": 0.009427249431610107,
+      "mean_absolute_probability_drift": 0.0005037883356232223
+    }
+  ],
+  "method": "Independent confusion-count formulas; sample SD ddof=1; no model fitting",
+  "training_performed": false,
+  "test_scored": false
+}
+clean           image=0.529866 fusion=0.536389 image_drop=+0.000000 fusion_drop=+0.000000
+blur_sigma1     image=0.503398 fusion=0.513608 image_drop=+0.026467 fusion_drop=+0.022781
+blur_sigma2     image=0.459904 fusion=0.518537 image_drop=+0.069962 fusion_drop=+0.017853
+blur_sigma4     image=0.463543 fusion=0.468100 image_drop=+0.066323 fusion_drop=+0.068290
+occlusion_10    image=0.510958 fusion=0.528947 image_drop=+0.018908 fusion_drop=+0.007442
+occlusion_25    image=0.495759 fusion=0.540597 image_drop=+0.034107 fusion_drop=-0.004208
+occlusion_40    image=0.510918 fusion=0.528913 image_drop=+0.018948 fusion_drop=+0.007476
+gray            image=0.434923 fusion=0.434846 image_drop=+0.094942 fusion_drop=+0.101543
+RUN E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\venv312\Scripts\python.exe -X utf8 E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\repo\scripts\analyze_image_mlp_control.py --control E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105\image_mlp\validation --fusion E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105\visual\validation --bundle E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\image_visual_handoff --data E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported
+{
+  "passed": true,
+  "audited_prediction_sets": 48,
+  "rows_per_set": 699,
+  "threshold": 0.5,
+  "training_performed": false,
+  "test_scored": false,
+  "source_validation_sha256": "bd4f211eefaf5af8ea49c7b815bad5eae469f4e27d6d9d967121d7b9c875414c",
+  "control_manifest_sha256": "f48ec66f938cc89f57cba04bb7b908c53e308e38730cb0f93ffae8feb4ab98b9",
+  "fusion_manifest_sha256": "5412e61d0de3592cbc2d8fbee8e22c6002423f6565d0332014edc92b6c0fc8a0",
+  "analysis_script_sha256": "ad1e176eac9c201911c179e60c8fe4a752314f9ae52a49160e1905839b0d3e39",
+  "bootstrap": {
+    "replicates": 4000,
+    "seed": 20261104,
+    "sampling": "paired sample IDs with replacement; average F1 across saved seeds",
+    "scope": "conditional on these fixed checkpoints, this validation set, and one perturbation realization",
+    "multiple_comparisons_adjusted": false,
+    "causal_or_confirmatory_claim": false
+  },
+  "case_population_counts": {
+    "clean_fusion_helps_all_3_seeds": 4,
+    "clean_fusion_hurts_all_3_seeds": 12,
+    "occlusion25_rescue_all_3_seeds": 8,
+    "gray_loses_class0_clean_majority_correct": 40
+  },
+  "cases_selected": 8,
+  "human_semantic_review_completed": false
+}
+clean            image MLP 0.545903; fusion 0.536389; delta -0.009514; CI [-0.035511, +0.017998]
+blur_sigma1      image MLP 0.511751; fusion 0.513608; delta +0.001858; CI [-0.028038, +0.032270]
+blur_sigma2      image MLP 0.517779; fusion 0.518537; delta +0.000758; CI [-0.028964, +0.032028]
+blur_sigma4      image MLP 0.447919; fusion 0.468100; delta +0.020181; CI [-0.008154, +0.050336]
+occlusion_10     image MLP 0.512288; fusion 0.528947; delta +0.016659; CI [-0.008602, +0.043162]
+occlusion_25     image MLP 0.522355; fusion 0.540597; delta +0.018242; CI [-0.007245, +0.044363]
+occlusion_40     image MLP 0.530315; fusion 0.528913; delta -0.001403; CI [-0.029204, +0.026462]
+gray             image MLP 0.434923; fusion 0.434846; delta -0.000077; CI [-0.003390, +0.005010]
+RUN E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\venv312\Scripts\python.exe -X utf8 E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\repo\scripts\analyze_text_robustness.py --run E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105\text\validation --bundle E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\image_visual_handoff --data E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported --image-control E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105\image_mlp\validation --fusion-reference E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105\visual\validation
+{
+  "passed": true,
+  "prediction_sets": 66,
+  "rows_per_set": 699,
+  "derived_strings_checked": 7689,
+  "metrics_independently_recounted": true,
+  "probability_diagnostics_recounted": true,
+  "aggregates_checked": 22,
+  "protocol_fingerprint": "ff6e690078fa5391d64764b92da0cc2351a34cef58b779b3bdc456ffb124b834",
+  "clean_feature_parity": {
+    "max_abs_error": 7.62939453125e-06,
+    "mean_abs_error": 2.1282535556110815e-07,
+    "max_abs_tolerance": 0.0001,
+    "passed": true
+  },
+  "clean_prediction_drift": [
+    {
+      "seed": 42,
+      "label_disagreements": 0,
+      "max_abs_probability_difference": 2.5033950805664062e-06
+    },
+    {
+      "seed": 43,
+      "label_disagreements": 0,
+      "max_abs_probability_difference": 2.473592758178711e-06
+    },
+    {
+      "seed": 44,
+      "label_disagreements": 0,
+      "max_abs_probability_difference": 1.7881393432617188e-06
+    }
+  ],
+  "training_performed": false,
+  "test_scored": false,
+  "source_manifest_sha256": "0a57da7be06fcbc6174204a1fbd1d8672b673730d3389419be8bf5af448323a2",
+  "image_control_manifest_sha256": "f48ec66f938cc89f57cba04bb7b908c53e308e38730cb0f93ffae8feb4ab98b9",
+  "analysis_script_sha256": "e5da3a107dd6de085f09a8c6b6224a19ba4db84e4d6587404222520691648f5a",
+  "bootstrap": {
+    "replicates": 4000,
+    "seed": 20261104,
+    "pairing": "same sampled IDs for every condition/model/seed",
+    "scope": "conditional on fixed checkpoints and one synthetic perturbation realization",
+    "multiple_comparisons_adjusted": false
+  },
+  "case_count": 6,
+  "team_semantic_review_completed": false
+}
+text_mlp clean                F1=0.486212; drop=+0.000000; flip=0.0000; drop CI=[+0.000000, +0.000000]
+text_mlp char_delete_05       F1=0.480588; drop=+0.005624; flip=0.1106; drop CI=[-0.017823, +0.029873]
+text_mlp char_delete_10       F1=0.459052; drop=+0.027160; flip=0.2251; drop CI=[-0.005726, +0.060085]
+text_mlp char_delete_20       F1=0.412641; drop=+0.073571; flip=0.4173; drop CI=[+0.035399, +0.112531]
+text_mlp char_substitute_05   F1=0.476287; drop=+0.009924; flip=0.1574; drop CI=[-0.016880, +0.037149]
+text_mlp char_substitute_10   F1=0.430192; drop=+0.056019; flip=0.3228; drop CI=[+0.022925, +0.090360]
+text_mlp char_substitute_20   F1=0.306154; drop=+0.180058; flip=0.5641; drop CI=[+0.138319, +0.220936]
+text_mlp word_delete_10       F1=0.478333; drop=+0.007879; flip=0.0348; drop CI=[-0.004666, +0.020736]
+text_mlp word_delete_20       F1=0.475434; drop=+0.010778; flip=0.1102; drop CI=[-0.011915, +0.034100]
+text_mlp word_delete_30       F1=0.482103; drop=+0.004109; flip=0.1483; drop CI=[-0.022628, +0.030257]
+text_mlp no_text              F1=0.187209; drop=+0.299002; flip=0.7115; drop CI=[+0.260013, +0.338443]
+fusion   clean                F1=0.536389; drop=+0.000000; flip=0.0000; drop CI=[+0.000000, +0.000000]
+fusion   char_delete_05       F1=0.524212; drop=+0.012177; flip=0.0582; drop CI=[-0.002776, +0.027995]
+fusion   char_delete_10       F1=0.533347; drop=+0.003042; flip=0.1073; drop CI=[-0.020231, +0.024641]
+fusion   char_delete_20       F1=0.515653; drop=+0.020737; flip=0.1826; drop CI=[-0.008945, +0.048572]
+fusion   char_substitute_05   F1=0.528673; drop=+0.007717; flip=0.0782; drop CI=[-0.011464, +0.025862]
+fusion   char_substitute_10   F1=0.536429; drop=-0.000039; flip=0.1512; drop CI=[-0.026481, +0.025252]
+fusion   char_substitute_20   F1=0.526799; drop=+0.009590; flip=0.2113; drop CI=[-0.019428, +0.038475]
+fusion   word_delete_10       F1=0.531383; drop=+0.005006; flip=0.0296; drop CI=[-0.004884, +0.015594]
+fusion   word_delete_20       F1=0.533193; drop=+0.003196; flip=0.0644; drop CI=[-0.013648, +0.019131]
+fusion   word_delete_30       F1=0.527019; drop=+0.009371; flip=0.0773; drop CI=[-0.009650, +0.029363]
+fusion   no_text              F1=0.515554; drop=+0.020835; flip=0.2413; drop CI=[-0.010655, +0.051262]
+VERIFIED: 721 files; code revision 036e0ad41ea5730dda1be05f5c39b06e09ec0f8d
+FULL COMPLETE: E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\full_20261105; no training or Test scoring
+### exit=0
+### 2026-11-05T16:22:46-08:00

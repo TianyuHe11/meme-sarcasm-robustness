@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "description": "SHA256 of every file in this folder except the excluded human-edited record; copies are byte-identical to the local semantic-review work files named in source (paths relative to the local work root repro_20261105/)",
+  "excluded": [
+    "README.md"
+  ],
+  "files": {
+    ".gitattributes": {
+      "sha256": "83b576b1852224ae8821b9df52ad7a5db0bdd95ec3e885855e8a0795508adc60",
+      "bytes": 106,
+      "source": "written for this record",
+      "transformation": "new file"
+    },
+    "analysis/blind_agreement_summary.json": {
+      "sha256": "f9a7e4922b4ddb1807d8425aa2fc60d38dd70ec762a9cd1e38bf997013ebb1d3",
+      "bytes": 1977,
+      "source": "semantic_review/reviews/blind_summary.json",
+      "source_sha256": "f9a7e4922b4ddb1807d8425aa2fc60d38dd70ec762a9cd1e38bf997013ebb1d3",
+      "transformation": "byte-identical copy"
+    },
+    "analysis/near_duplicate_captions.json": {
+      "sha256": "ecf8a9cd9010caddcaf11e6dae64c9b0dfd3fcc903b774e89d3cbcf00abf662c",
+      "bytes": 5606,
+      "source": "semantic_review/analysis/near_duplicate_captions.json",
+      "source_sha256": "ecf8a9cd9010caddcaf11e6dae64c9b0dfd3fcc903b774e89d3cbcf00abf662c",
+      "transformation": "byte-identical copy"
+    },
+    "analysis/population_stats.json": {
+      "sha256": "f2dd49bcd4c63dcb96aa0c1d5fd1331e117ae811cf1cec525696809c3a644e42",
+      "bytes": 30453,
+      "source": "semantic_review/analysis/population_stats.json",
+      "source_sha256": "f2dd49bcd4c63dcb96aa0c1d5fd1331e117ae811cf1cec525696809c3a644e42",
+      "transformation": "byte-identical copy"
+    },
+    "analysis/selection_summary.json": {
+      "sha256": "bede3c7ba7a07d039f11131e737336458ee0a29ae590f4a324e5bc18811c9ef9",
+      "bytes": 946,
+      "source": "semantic_review/manifest/selection_summary.json",
+      "source_sha256": "bede3c7ba7a07d039f11131e737336458ee0a29ae590f4a324e5bc18811c9ef9",
+      "transformation": "byte-identical copy"
+    },
+    "analysis/stratum_summary.json": {
+      "sha256": "9e858140ac6b9f152ae0af14d53b32160db0a8c53d0812b28c3d3d01e9da8484",
+      "bytes": 37819,
+      "source": "semantic_review/analysis/final/stratum_summary.json",
+      "source_sha256": "9e858140ac6b9f152ae0af14d53b32160db0a8c53d0812b28c3d3d01e9da8484",
+      "transformation": "byte-identical copy"
+    },
+    "core_cases_13.csv": {
+      "sha256": "a4d35d40ec4abffe3d743bed559551df9455eb25b0fdbc154882ad684ac62a74",
+      "bytes": 19949,
+      "source": "semantic_review/analysis/final/core_cases_13.csv",
+      "source_sha256": "a4d35d40ec4abffe3d743bed559551df9455eb25b0fdbc154882ad684ac62a74",
+      "transformation": "byte-identical copy"
+    },
+    "figures/core_cases_text_5.jpg": {
+      "sha256": "074f1b4316883a625898505c8003ea6ba6f1da44cb21d7fbec45c4009bacf59d",
+      "bytes": 255975,
+      "source": "semantic_review/figures/core_cases_text_5.jpg",
+      "source_sha256": "074f1b4316883a625898505c8003ea6ba6f1da44cb21d7fbec45c4009bacf59d",
+      "transformation": "byte-identical copy"
+    },
+    "figures/core_cases_visual_8.jpg": {
+      "sha256": "0ec20da5011d1f15b5d39b9af528f271567312649a8f6a41de37853767af3a54",
+      "bytes": 347611,
+      "source": "semantic_review/figures/core_cases_visual_8.jpg",
+      "source_sha256": "0ec20da5011d1f15b5d39b9af528f271567312649a8f6a41de37853767af3a54",
+      "transformation": "byte-identical copy"
+    },
+    "protocol/adjudication_workflow.js": {
+      "sha256": "d48683ed0034f5ed2ed2c98ba54046dad8896e97afcf60039def15eaf268abdd",
+      "bytes": 6538,
+      "source": "semantic_review/protocol/adjudication_workflow.js",
+      "source_sha256": "d48683ed0034f5ed2ed2c98ba54046dad8896e97afcf60039def15eaf268abdd",
+      "transformation": "byte-identical copy"
+    },
+    "protocol/analysis_plan.md": {
+      "sha256": "6eccba0336e411dd27c137f789f68bb19ac75dc92f5b77562c41a45fdfa986e3",
+      "bytes": 5137,
+      "source": "semantic_review/protocol/analysis_plan.md",
+      "source_sha256": "6eccba0336e411dd27c137f789f68bb19ac75dc92f5b77562c41a45fdfa986e3",
+      "transformation": "byte-identical copy"
+    },
+    "protocol/blind_review_workflow_rubric_v1_pilot.js": {
+      "sha256": "291c97d930eb4109344a1e26d198bd2096b0a471a47f1a872ec0af7c6284a7e2",
+      "bytes": 8676,
+      "source": "semantic_review/protocol/blind_review_workflow_rubric_v1_pilot.js",
+      "source_sha256": "291c97d930eb4109344a1e26d198bd2096b0a471a47f1a872ec0af7c6284a7e2",
+      "transformation": "byte-identical copy"
+    },
+    "protocol/blind_review_workflow_rubric_v2.js": {
+      "sha256": "e3e97595681e94cb17710cb35be1c8cba9c2d72875c402854a1f133fe2f5987b",
+      "bytes": 9452,
+      "source": "semantic_review/protocol/blind_review_workflow_rubric_v2.js",
+      "source_sha256": "e3e97595681e94cb17710cb35be1c8cba9c2d72875c402854a1f133fe2f5987b",
+      "transformation": "byte-identical copy"
+    },
+    "run_logs/01_select_review_samples_log.txt": {
+      "sha256": "6b081028064733a4697144e43c6bef03a8840aa6406ce2eb628d9ca13459b509",
+      "bytes": 986,
+      "source": "semantic_review/logs/01_select_review_samples.log",
+      "source_sha256": "6b081028064733a4697144e43c6bef03a8840aa6406ce2eb628d9ca13459b509",
+      "transformation": "byte-identical copy"
+    },
+    "run_logs/01a_select_review_samples_gray_sample20_superseded_log.txt": {
+      "sha256": "c805ccc4b6f1201e0dad875cfa09031aa44dfc1f246174c7c04837bbd010cfbd",
+      "bytes": 992,
+      "source": "semantic_review/logs/01a_select_review_samples_gray_sample20_superseded.log",
+      "source_sha256": "c805ccc4b6f1201e0dad875cfa09031aa44dfc1f246174c7c04837bbd010cfbd",
+      "transformation": "byte-identical copy"
+    },
+    "run_logs/02_render_review_views_log.txt": {
+      "sha256": "bf76e65db2a099e13c8c4f1f646f04bd4f1344c2ea1d43194d40239484207fad",
+      "bytes": 115,
+      "source": "semantic_review/logs/02_render_review_views.log",
+      "source_sha256": "bf76e65db2a099e13c8c4f1f646f04bd4f1344c2ea1d43194d40239484207fad",
+      "transformation": "byte-identical copy"
+    },
+    "run_logs/03_make_blind_packets_log.txt": {
+      "sha256": "9400f0e9fdf2bd7496351f7349a53e9aa3432464a0ff0e6945270b5936b14dfa",
+      "bytes": 48,
+      "source": "semantic_review/logs/03_make_blind_packets.log",
+      "source_sha256": "9400f0e9fdf2bd7496351f7349a53e9aa3432464a0ff0e6945270b5936b14dfa",
+      "transformation": "byte-identical copy"
+    },
+    "run_logs/04_population_stats_log.txt": {
+      "sha256": "50b219008008fd842d06d24f3e435085a6314889298a1e3e6846c2f0657cd06e",
+      "bytes": 9901,
+      "source": "semantic_review/logs/04_population_stats.log",
+      "source_sha256": "50b219008008fd842d06d24f3e435085a6314889298a1e3e6846c2f0657cd06e",
+      "transformation": "byte-identical copy"
+    },
+    "run_logs/05_analysis_plan_fixed_before_results_log.txt": {
+      "sha256": "e62d92391fefc840ddb573eb32b1472f35e01d46342cdb69748d3a0bb9bdc463",
+      "bytes": 1151,
+      "source": "semantic_review/logs/05_analysis_plan_fixed_before_results.log",
+      "source_sha256": "e62d92391fefc840ddb573eb32b1472f35e01d46342cdb69748d3a0bb9bdc463",
+      "transformation": "byte-identical copy"
+    },
+    "run_logs/06_core_contact_sheets_log.txt": {
+      "sha256": "c81235b418b13ea5f057c75f8562d07de1742a0a2e94f84a0f38f59c822c7107",
+      "bytes": 236,
+      "source": "semantic_review/logs/06_core_contact_sheets.log",
+      "source_sha256": "c81235b418b13ea5f057c75f8562d07de1742a0a2e94f84a0f38f59c822c7107",
+      "transformation": "byte-identical copy"
+    },
+    "run_logs/07_main_session_core_checks_fixed_log.txt": {
+      "sha256": "c2f5c52d6388b4a702174988ef1e4c279d9e589e9644f091258fd9b2d53f8bcb",
+      "bytes": 259,
+      "source": "semantic_review/logs/07_main_session_core_checks_fixed.log",
+      "source_sha256": "c2f5c52d6388b4a702174988ef1e4c279d9e589e9644f091258fd9b2d53f8bcb",
+      "transformation": "byte-identical copy"
+    },
+    "run_logs/08_posthoc_broad_reading_added_log.txt": {
+      "sha256": "810edf20c38b596ff957f8e659bc44e9236c8617745098c90ea096f4fe70ff7b",
+      "bytes": 326,
+      "source": "semantic_review/logs/08_posthoc_broad_reading_added.log",
+      "source_sha256": "810edf20c38b596ff957f8e659bc44e9236c8617745098c90ea096f4fe70ff7b",
+      "transformation": "byte-identical copy"
+    },
+    "run_logs/09_extract_blind_journal_log.txt": {
+      "sha256": "7abfa6bd291b55354a789433405a47a217b85158e5f7cb959fa89e739266e164",
+      "bytes": 40,
+      "source": "semantic_review/logs/09_extract_blind_journal.log",
+      "source_sha256": "7abfa6bd291b55354a789433405a47a217b85158e5f7cb959fa89e739266e164",
+      "transformation": "byte-identical copy"
+    },
+    "run_logs/10_collect_blind_reviews_log.txt": {
+      "sha256": "19f6695fcd1a64acb8d0c8ba7ed3a9d91b31ff7d8744cd734a8730c5f9e1cb9e",
+      "bytes": 2072,
+      "source": "semantic_review/logs/10_collect_blind_reviews.log",
+      "source_sha256": "19f6695fcd1a64acb8d0c8ba7ed3a9d91b31ff7d8744cd734a8730c5f9e1cb9e",
+      "transformation": "byte-identical copy"
+    },
+    "run_logs/11_make_adjudication_packets_log.txt": {
+      "sha256": "9c6140837dc951c3e1e32e23440b8b54a38261f1bb85fff185bbf63333fbde82",
+      "bytes": 216,
+      "source": "semantic_review/logs/11_make_adjudication_packets.log",
+      "source_sha256": "9c6140837dc951c3e1e32e23440b8b54a38261f1bb85fff185bbf63333fbde82",
+      "transformation": "byte-identical copy"
+    },
+    "run_logs/12_near_duplicate_captions_log.txt": {
+      "sha256": "67df002b8289d358703e09180bb158de2f3fa96c274e003cd4578ce074fcaa79",
+      "bytes": 502,
+      "source": "semantic_review/logs/12_near_duplicate_captions.log",
+      "source_sha256": "67df002b8289d358703e09180bb158de2f3fa96c274e003cd4578ce074fcaa79",
+      "transformation": "byte-identical copy"
+    },
+    "run_logs/13_extract_adjudication_journal_log.txt": {
+      "sha256": "ac15ec678a12bc01e03d7d112ca7ba339585078cf1d5437f6b5c2d0bde7f1461",
+      "bytes": 518,
+      "source": "semantic_review/logs/13_extract_adjudication_journal.log",
+      "source_sha256": "ac15ec678a12bc01e03d7d112ca7ba339585078cf1d5437f6b5c2d0bde7f1461",
+      "transformation": "byte-identical copy"
+    },
+    "run_logs/14_analyze_semantic_review_log.txt": {
+      "sha256": "b0acf315e1224a821ef9c73f7e6265748a289415db1af626a67987956bd8c613",
+      "bytes": 4934,
+      "source": "semantic_review/logs/14_analyze_semantic_review.log",
+      "source_sha256": "b0acf315e1224a821ef9c73f7e6265748a289415db1af626a67987956bd8c613",
+      "transformation": "byte-identical copy"
+    },
+    "run_logs/15_make_tables_log.txt": {
+      "sha256": "fa9b5d36741e703685e6256032d775e10b52507e850fe44b3ca4c9e15ba1bf6f",
+      "bytes": 32,
+      "source": "semantic_review/logs/15_make_tables.log",
+      "source_sha256": "fa9b5d36741e703685e6256032d775e10b52507e850fe44b3ca4c9e15ba1bf6f",
+      "transformation": "byte-identical copy"
+    },
+    "run_logs/16_readme_numbers_log.txt": {
+      "sha256": "55a834deded4cc9f5ea799416a3c30cbeddeb273eb13d9904099385cbd42046a",
+      "bytes": 4139,
+      "source": "semantic_review/logs/16_readme_numbers.log",
+      "source_sha256": "55a834deded4cc9f5ea799416a3c30cbeddeb273eb13d9904099385cbd42046a",
+      "transformation": "byte-identical copy"
+    },
+    "run_logs/17_finalize_semantic_post_build_log.txt": {
+      "sha256": "d4658e1a971bf7ed46bcc32c04576f97ce725bdb32dec7cf595ac1fe65b8d51d",
+      "bytes": 710,
+      "source": "semantic_review/logs/17_finalize_semantic_post_build.log",
+      "source_sha256": "d4658e1a971bf7ed46bcc32c04576f97ce725bdb32dec7cf595ac1fe65b8d51d",
+      "transformation": "byte-identical copy"
+    },
+    "run_logs/18_integrity_after_semantic_review_log.txt": {
+      "sha256": "b6edf9a7fe064b6e99b3ed1bb80eb5d7f1fb608a0c1a3bcab2b336320c4bd332",
+      "bytes": 364,
+      "source": "semantic_review/logs/18_integrity_after_semantic_review.log",
+      "source_sha256": "b6edf9a7fe064b6e99b3ed1bb80eb5d7f1fb608a0c1a3bcab2b336320c4bd332",
+      "transformation": "byte-identical copy"
+    },
+    "semantic_review_samples.csv": {
+      "sha256": "fd447e7f434edd4e7679dfcc3a9eb780e8041d9d10fa5cd7bca4311b7c3e6225",
+      "bytes": 218321,
+      "source": "semantic_review/analysis/final/semantic_review_samples.csv",
+      "source_sha256": "fd447e7f434edd4e7679dfcc3a9eb780e8041d9d10fa5cd7bca4311b7c3e6225",
+      "transformation": "byte-identical copy"
+    },
+    "tools/analyze_semantic_review.py": {
+      "sha256": "4e67a30da60cb1ef50fa1a0dcf473c9cbd816cfec57900518858def8fdcb3877",
+      "bytes": 13569,
+      "source": "semantic_review/tools/analyze_semantic_review.py",
+      "source_sha256": "4e67a30da60cb1ef50fa1a0dcf473c9cbd816cfec57900518858def8fdcb3877",
+      "transformation": "byte-identical copy"
+    },
+    "tools/build_semantic_review_folder.py": {
+      "sha256": "7bef2d3690681177b7df5545c4190303cf46c9c47455ec05a53a065bd11529b2",
+      "bytes": 5110,
+      "source": "semantic_review/tools/build_semantic_review_folder.py",
+      "source_sha256": "7bef2d3690681177b7df5545c4190303cf46c9c47455ec05a53a065bd11529b2",
+      "transformation": "byte-identical copy"
+    },
+    "tools/collect_blind_reviews.py": {
+      "sha256": "cf83254bfa60e184ea46d3612eb174a7af038ee181880ae90530869cdf6250ca",
+      "bytes": 6883,
+      "source": "semantic_review/tools/collect_blind_reviews.py",
+      "source_sha256": "cf83254bfa60e184ea46d3612eb174a7af038ee181880ae90530869cdf6250ca",
+      "transformation": "byte-identical copy"
+    },
+    "tools/extract_journal_results.py": {
+      "sha256": "067948e3feac6f96abdf5972dc1bf4be8fed49ab1b37c0aa334dee5eb4b53fc5",
+      "bytes": 2048,
+      "source": "semantic_review/tools/extract_journal_results.py",
+      "source_sha256": "067948e3feac6f96abdf5972dc1bf4be8fed49ab1b37c0aa334dee5eb4b53fc5",
+      "transformation": "byte-identical copy"
+    },
+    "tools/finalize_semantic.py": {
+      "sha256": "8acdc0a34403dc56c9e8852235c298f778bc1b8d30c6f0c9aecf5a9194ca853c",
+      "bytes": 4008,
+      "source": "semantic_review/tools/finalize_semantic.py",
+      "source_sha256": "8acdc0a34403dc56c9e8852235c298f778bc1b8d30c6f0c9aecf5a9194ca853c",
+      "transformation": "byte-identical copy"
+    },
+    "tools/make_adjudication_packets.py": {
+      "sha256": "bf5db5b2b427b7837b693dd3c954734c33b0678514def54a8f0440ac3cc6c740",
+      "bytes": 5458,
+      "source": "semantic_review/tools/make_adjudication_packets.py",
+      "source_sha256": "bf5db5b2b427b7837b693dd3c954734c33b0678514def54a8f0440ac3cc6c740",
+      "transformation": "byte-identical copy"
+    },
+    "tools/make_blind_packets.py": {
+      "sha256": "f793bd564f17391057105763073d9c9d4cc8b476efa162b0fdc1a8c4beb710a0",
+      "bytes": 3276,
+      "source": "semantic_review/tools/make_blind_packets.py",
+      "source_sha256": "f793bd564f17391057105763073d9c9d4cc8b476efa162b0fdc1a8c4beb710a0",
+      "transformation": "byte-identical copy"
+    },
+    "tools/make_core_contact_sheet.py": {
+      "sha256": "6c53f4dd6a102370f6e22d05922fcb9e4b322f3d053505dbe77a3c83b5bdb8a3",
+      "bytes": 3764,
+      "source": "semantic_review/tools/make_core_contact_sheet.py",
+      "source_sha256": "6c53f4dd6a102370f6e22d05922fcb9e4b322f3d053505dbe77a3c83b5bdb8a3",
+      "transformation": "byte-identical copy"
+    },
+    "tools/make_semantic_evidence_zip.py": {
+      "sha256": "e018fcb63aa974e7a235048d4f378e9197ae1c2445b1b156346a28260d014a1b",
+      "bytes": 4112,
+      "source": "semantic_review/tools/make_semantic_evidence_zip.py",
+      "source_sha256": "e018fcb63aa974e7a235048d4f378e9197ae1c2445b1b156346a28260d014a1b",
+      "transformation": "byte-identical copy"
+    },
+    "tools/make_tables.py": {
+      "sha256": "6263693e35b12cbab600ad834ac9707a0aec01f3db88f6bdb4c1283baff0fa75",
+      "bytes": 10473,
+      "source": "semantic_review/tools/make_tables.py",
+      "source_sha256": "6263693e35b12cbab600ad834ac9707a0aec01f3db88f6bdb4c1283baff0fa75",
+      "transformation": "byte-identical copy"
+    },
+    "tools/near_duplicate_captions.py": {
+      "sha256": "a33d30a2e64f7c476050433e7d2594559f9081bff79e2a2fa48b5ceb1a8a834a",
+      "bytes": 3059,
+      "source": "semantic_review/tools/near_duplicate_captions.py",
+      "source_sha256": "a33d30a2e64f7c476050433e7d2594559f9081bff79e2a2fa48b5ceb1a8a834a",
+      "transformation": "byte-identical copy"
+    },
+    "tools/population_stats.py": {
+      "sha256": "0fe9c3e97a19bddf768adebe2fe3a998e37402a54d52549ff82ba0274dad1167",
+      "bytes": 9128,
+      "source": "semantic_review/tools/population_stats.py",
+      "source_sha256": "0fe9c3e97a19bddf768adebe2fe3a998e37402a54d52549ff82ba0274dad1167",
+      "transformation": "byte-identical copy"
+    },
+    "tools/readme_numbers.py": {
+      "sha256": "f17ac77ddb5cc24992b05e1c63cd72eea0b3597ebcc0cd18fa8be362b1bd8070",
+      "bytes": 7376,
+      "source": "semantic_review/tools/readme_numbers.py",
+      "source_sha256": "f17ac77ddb5cc24992b05e1c63cd72eea0b3597ebcc0cd18fa8be362b1bd8070",
+      "transformation": "byte-identical copy"
+    },
+    "tools/render_review_views.py": {
+      "sha256": "20d9f6f7bdbfa8dd17580eeeff85cfcee201b17b2e4bbd2474cf46733dc6f746",
+      "bytes": 4826,
+      "source": "semantic_review/tools/render_review_views.py",
+      "source_sha256": "20d9f6f7bdbfa8dd17580eeeff85cfcee201b17b2e4bbd2474cf46733dc6f746",
+      "transformation": "byte-identical copy"
+    },
+    "tools/select_review_samples.py": {
+      "sha256": "0b614fc9b10543c0e978597177e62cd9267a72cb0b542cb75abf79f4ad38ca38",
+      "bytes": 11430,
+      "source": "semantic_review/tools/select_review_samples.py",
+      "source_sha256": "0b614fc9b10543c0e978597177e62cd9267a72cb0b542cb75abf79f4ad38ca38",
+      "transformation": "byte-identical copy"
+    },
+    "tools/verify_results_manifest.py": {
+      "sha256": "926bc6770bff2510e910b80be90e341aae16d96040364a7819f58045bb6a5979",
+      "bytes": 1538,
+      "source": "tools/verify_results_manifest.py",
+      "source_sha256": "926bc6770bff2510e910b80be90e341aae16d96040364a7819f58045bb6a5979",
+      "transformation": "byte-identical copy"
+    },
+    "语义复核样本表.csv": {
+      "sha256": "812ef3840d30c93d1c03d24e0944176eaecffea6ec83ce9890b34d6db7907e33",
+      "bytes": 161397,
+      "source": "semantic_review/analysis/final/语义复核样本表.csv",
+      "source_sha256": "812ef3840d30c93d1c03d24e0944176eaecffea6ec83ce9890b34d6db7907e33",
+      "transformation": "byte-identical copy"
+    }
+  }
+}

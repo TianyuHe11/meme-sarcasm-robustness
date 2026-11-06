@@ -1,0 +1,374 @@
+{
+  "dataset": {
+    "rows": 699,
+    "unique_ids": 699,
+    "first_id": "validation_000000",
+    "last_id": "validation_000698",
+    "ids_are_validation_000000_to_000698_in_order": true,
+    "class_0_not_sarcastic": 161,
+    "class_1_sarcastic": 538,
+    "split_column_values": [
+      "validation"
+    ],
+    "sarcasm_binary_consistent_with_sarcasm_text": true,
+    "train_rows": 5593,
+    "train_overlaps_validation_ids": 0,
+    "test_rows": 700,
+    "test_overlaps_validation_ids": 0
+  },
+  "sample_manifest": {
+    "rows": 699,
+    "ids_order_match_dataset": true,
+    "labels_match_dataset": true
+  },
+  "donor_map": {
+    "rows": 699,
+    "is_permutation_of_ids": true,
+    "no_self_donor": true
+  },
+  "original_text_cache": {
+    "ids_order_match_dataset": true,
+    "labels_match_dataset": true,
+    "feature_shape": [
+      699,
+      768
+    ],
+    "dtype": "torch.float32"
+  },
+  "image_feature_caches": {
+    "blur_sigma1": {
+      "ids_order_match_dataset": true,
+      "labels_match_dataset": true,
+      "shape": [
+        699,
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true,
+      "condition": {
+        "name": "blur_sigma1",
+        "perturbation": "gaussian_blur",
+        "severity": 1
+      },
+      "perturbation_seed": 2026,
+      "smoke": false
+    },
+    "blur_sigma2": {
+      "ids_order_match_dataset": true,
+      "labels_match_dataset": true,
+      "shape": [
+        699,
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true,
+      "condition": {
+        "name": "blur_sigma2",
+        "perturbation": "gaussian_blur",
+        "severity": 2
+      },
+      "perturbation_seed": 2026,
+      "smoke": false
+    },
+    "blur_sigma4": {
+      "ids_order_match_dataset": true,
+      "labels_match_dataset": true,
+      "shape": [
+        699,
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true,
+      "condition": {
+        "name": "blur_sigma4",
+        "perturbation": "gaussian_blur",
+        "severity": 4
+      },
+      "perturbation_seed": 2026,
+      "smoke": false
+    },
+    "clean": {
+      "ids_order_match_dataset": true,
+      "labels_match_dataset": true,
+      "shape": [
+        699,
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true,
+      "condition": {
+        "name": "clean",
+        "perturbation": "clean",
+        "severity": 0
+      },
+      "perturbation_seed": 2026,
+      "smoke": false
+    },
+    "gray": {
+      "ids_order_match_dataset": true,
+      "labels_match_dataset": true,
+      "shape": [
+        699,
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true,
+      "condition": {
+        "name": "gray",
+        "perturbation": "gray",
+        "severity": 1
+      },
+      "perturbation_seed": 2026,
+      "smoke": false
+    },
+    "occlusion_10": {
+      "ids_order_match_dataset": true,
+      "labels_match_dataset": true,
+      "shape": [
+        699,
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true,
+      "condition": {
+        "name": "occlusion_10",
+        "perturbation": "occlusion",
+        "severity": 0.1
+      },
+      "perturbation_seed": 2026,
+      "smoke": false
+    },
+    "occlusion_25": {
+      "ids_order_match_dataset": true,
+      "labels_match_dataset": true,
+      "shape": [
+        699,
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true,
+      "condition": {
+        "name": "occlusion_25",
+        "perturbation": "occlusion",
+        "severity": 0.25
+      },
+      "perturbation_seed": 2026,
+      "smoke": false
+    },
+    "occlusion_40": {
+      "ids_order_match_dataset": true,
+      "labels_match_dataset": true,
+      "shape": [
+        699,
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true,
+      "condition": {
+        "name": "occlusion_40",
+        "perturbation": "occlusion",
+        "severity": 0.4
+      },
+      "perturbation_seed": 2026,
+      "smoke": false
+    }
+  },
+  "checkpoints": {
+    "20261016_clip_frozen_mlp_image_only_seed42": {
+      "threshold": 0.5,
+      "seed": 42,
+      "model_name": "clip_frozen_mlp_image_only",
+      "modalities": [
+        "image"
+      ],
+      "epoch": 29,
+      "val_macro_f1": 0.55683529256373
+    },
+    "20261016_clip_frozen_mlp_image_only_seed43": {
+      "threshold": 0.5,
+      "seed": 43,
+      "model_name": "clip_frozen_mlp_image_only",
+      "modalities": [
+        "image"
+      ],
+      "epoch": 23,
+      "val_macro_f1": 0.5351712096358918
+    },
+    "20261016_clip_frozen_mlp_image_only_seed44": {
+      "threshold": 0.5,
+      "seed": 44,
+      "model_name": "clip_frozen_mlp_image_only",
+      "modalities": [
+        "image"
+      ],
+      "epoch": 19,
+      "val_macro_f1": 0.5457031441604945
+    },
+    "20261016_distilbert_clip_frozen_seed43": {
+      "threshold": 0.5,
+      "seed": 43,
+      "model_name": "distilbert_clip_frozen",
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "epoch": 27,
+      "val_macro_f1": 0.531472516797539
+    },
+    "20261016_distilbert_clip_frozen_seed44": {
+      "threshold": 0.5,
+      "seed": 44,
+      "model_name": "distilbert_clip_frozen",
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "epoch": 21,
+      "val_macro_f1": 0.5440583491461101
+    },
+    "20261016_distilbert_clip_seed42": {
+      "threshold": 0.5,
+      "seed": 42,
+      "model_name": "distilbert_clip_frozen",
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "epoch": 25,
+      "val_macro_f1": 0.5336372734348939
+    },
+    "20261016_distilbert_frozen_mlp_text_only_seed42": {
+      "threshold": 0.5,
+      "seed": 42,
+      "model_name": "distilbert_frozen_mlp_text_only",
+      "modalities": [
+        "text"
+      ],
+      "epoch": 9,
+      "val_macro_f1": 0.49028487475681914
+    },
+    "20261016_distilbert_frozen_mlp_text_only_seed43": {
+      "threshold": 0.5,
+      "seed": 43,
+      "model_name": "distilbert_frozen_mlp_text_only",
+      "modalities": [
+        "text"
+      ],
+      "epoch": 12,
+      "val_macro_f1": 0.4771493135476894
+    },
+    "20261016_distilbert_frozen_mlp_text_only_seed44": {
+      "threshold": 0.5,
+      "seed": 44,
+      "model_name": "distilbert_frozen_mlp_text_only",
+      "modalities": [
+        "text"
+      ],
+      "epoch": 11,
+      "val_macro_f1": 0.49120102761721257
+    }
+  },
+  "all_checkpoint_thresholds_0p5": true,
+  "new_text_feature_caches": {
+    "char_delete_05": {
+      "ids_order_match_dataset": true,
+      "labels_match_dataset": true,
+      "shape": [
+        699,
+        768
+      ],
+      "smoke": false
+    },
+    "char_delete_10": {
+      "ids_order_match_dataset": true,
+      "labels_match_dataset": true,
+      "shape": [
+        699,
+        768
+      ],
+      "smoke": false
+    },
+    "char_delete_20": {
+      "ids_order_match_dataset": true,
+      "labels_match_dataset": true,
+      "shape": [
+        699,
+        768
+      ],
+      "smoke": false
+    },
+    "char_substitute_05": {
+      "ids_order_match_dataset": true,
+      "labels_match_dataset": true,
+      "shape": [
+        699,
+        768
+      ],
+      "smoke": false
+    },
+    "char_substitute_10": {
+      "ids_order_match_dataset": true,
+      "labels_match_dataset": true,
+      "shape": [
+        699,
+        768
+      ],
+      "smoke": false
+    },
+    "char_substitute_20": {
+      "ids_order_match_dataset": true,
+      "labels_match_dataset": true,
+      "shape": [
+        699,
+        768
+      ],
+      "smoke": false
+    },
+    "clean": {
+      "ids_order_match_dataset": true,
+      "labels_match_dataset": true,
+      "shape": [
+        699,
+        768
+      ],
+      "smoke": false
+    },
+    "no_text": {
+      "ids_order_match_dataset": true,
+      "labels_match_dataset": true,
+      "shape": [
+        699,
+        768
+      ],
+      "smoke": false
+    },
+    "word_delete_10": {
+      "ids_order_match_dataset": true,
+      "labels_match_dataset": true,
+      "shape": [
+        699,
+        768
+      ],
+      "smoke": false
+    },
+    "word_delete_20": {
+      "ids_order_match_dataset": true,
+      "labels_match_dataset": true,
+      "shape": [
+        699,
+        768
+      ],
+      "smoke": false
+    },
+    "word_delete_30": {
+      "ids_order_match_dataset": true,
+      "labels_match_dataset": true,
+      "shape": [
+        699,
+        768
+      ],
+      "smoke": false
+    }
+  },
+  "all_checks_passed": true
+}
