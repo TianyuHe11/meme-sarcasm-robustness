@@ -1,0 +1,4 @@
+seed,bytes_identical,n_ref,n_new,ids_order_match,donors_match,replacement_label_disagreements,flip_flag_disagreements,replacement_prob_max_abs_diff
+42,False,699,699,True,True,0,0,1.4901161193847656e-07
+43,False,699,699,True,True,0,0,1.1920928955078125e-07
+44,False,699,699,True,True,0,0,1.1920928955078125e-07

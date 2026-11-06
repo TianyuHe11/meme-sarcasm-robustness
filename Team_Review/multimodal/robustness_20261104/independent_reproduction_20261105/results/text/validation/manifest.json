@@ -1,0 +1,554 @@
+{
+  "completed": true,
+  "smoke": false,
+  "n_samples": 699,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "models": [
+    "text_mlp",
+    "fusion"
+  ],
+  "conditions": [
+    {
+      "name": "clean",
+      "operation": "clean",
+      "rate": 0.0
+    },
+    {
+      "name": "char_delete_05",
+      "operation": "char_delete",
+      "rate": 0.05
+    },
+    {
+      "name": "char_delete_10",
+      "operation": "char_delete",
+      "rate": 0.1
+    },
+    {
+      "name": "char_delete_20",
+      "operation": "char_delete",
+      "rate": 0.2
+    },
+    {
+      "name": "char_substitute_05",
+      "operation": "char_substitute",
+      "rate": 0.05
+    },
+    {
+      "name": "char_substitute_10",
+      "operation": "char_substitute",
+      "rate": 0.1
+    },
+    {
+      "name": "char_substitute_20",
+      "operation": "char_substitute",
+      "rate": 0.2
+    },
+    {
+      "name": "word_delete_10",
+      "operation": "word_delete",
+      "rate": 0.1
+    },
+    {
+      "name": "word_delete_20",
+      "operation": "word_delete",
+      "rate": 0.2
+    },
+    {
+      "name": "word_delete_30",
+      "operation": "word_delete",
+      "rate": 0.3
+    },
+    {
+      "name": "no_text",
+      "operation": "no_text",
+      "rate": 1.0
+    }
+  ],
+  "threshold": 0.5,
+  "protocol": {
+    "schema_version": 1,
+    "protocol_version": "text_v1_proposed",
+    "protocol_status": "proposed_unconfirmed",
+    "split": "validation",
+    "n_samples": 699,
+    "training_seeds": [
+      42,
+      43,
+      44
+    ],
+    "perturbation_seed": 2026,
+    "threshold": 0.5,
+    "image_condition": "clean",
+    "text_model_id": "distilbert/distilbert-base-uncased",
+    "text_revision": "1c4513b2eedbda136f57676a34eea67aba266e5c",
+    "text_feature": "first_token",
+    "max_length": 128,
+    "encoder_weights_file": "model.safetensors",
+    "encoder_weights_sha256": "5e3f1108e3cb34ee048634875d8482665b65ac713291a7e32396fb18f6ff0063",
+    "tokenizer_class": "BertTokenizer",
+    "do_lower_case": true,
+    "padding": "longest_in_batch",
+    "encoder_batch_size": 32,
+    "encoder_device": "cpu",
+    "encoder_precision": "float32; no autocast",
+    "character_population": "ASCII letters and digits; whitespace and punctuation unchanged",
+    "word_population": "non-whitespace spans matched by Python regex \\S+; not WordPiece tokens",
+    "count_rule": "floor(rate * eligible_count); no minimum; no resampling for unchanged text",
+    "position_ranking": "SHA256(seed + NUL + operation + NUL + sample_id + NUL + original_position), ascending digest then position",
+    "nested_severities": true,
+    "replacement_rule": "fixed single-character OCR-like confusion table; preserve letter case; not calibrated to a real OCR engine",
+    "replacement_map": {
+      "a": "o",
+      "b": "8",
+      "c": "e",
+      "d": "b",
+      "e": "c",
+      "f": "t",
+      "g": "9",
+      "h": "n",
+      "i": "1",
+      "j": "i",
+      "k": "h",
+      "l": "1",
+      "m": "n",
+      "n": "m",
+      "o": "0",
+      "p": "q",
+      "q": "p",
+      "r": "n",
+      "s": "5",
+      "t": "f",
+      "u": "v",
+      "v": "u",
+      "w": "v",
+      "x": "k",
+      "y": "v",
+      "z": "2",
+      "0": "o",
+      "1": "l",
+      "2": "z",
+      "3": "8",
+      "4": "9",
+      "5": "s",
+      "6": "b",
+      "7": "1",
+      "8": "b",
+      "9": "g"
+    },
+    "no_text_sentinel": "[NO_TEXT]",
+    "empty_policy": "whitespace-only result becomes [NO_TEXT]; existing [NO_TEXT] is unchanged under noise",
+    "semantic_limit": "synthetic stress test; negation or key words may be damaged; original labels retained without semantic-invariance guarantees",
+    "conditions": [
+      {
+        "name": "clean",
+        "operation": "clean",
+        "rate": 0.0
+      },
+      {
+        "name": "char_delete_05",
+        "operation": "char_delete",
+        "rate": 0.05
+      },
+      {
+        "name": "char_delete_10",
+        "operation": "char_delete",
+        "rate": 0.1
+      },
+      {
+        "name": "char_delete_20",
+        "operation": "char_delete",
+        "rate": 0.2
+      },
+      {
+        "name": "char_substitute_05",
+        "operation": "char_substitute",
+        "rate": 0.05
+      },
+      {
+        "name": "char_substitute_10",
+        "operation": "char_substitute",
+        "rate": 0.1
+      },
+      {
+        "name": "char_substitute_20",
+        "operation": "char_substitute",
+        "rate": 0.2
+      },
+      {
+        "name": "word_delete_10",
+        "operation": "word_delete",
+        "rate": 0.1
+      },
+      {
+        "name": "word_delete_20",
+        "operation": "word_delete",
+        "rate": 0.2
+      },
+      {
+        "name": "word_delete_30",
+        "operation": "word_delete",
+        "rate": 0.3
+      },
+      {
+        "name": "no_text",
+        "operation": "no_text",
+        "rate": 1.0
+      }
+    ]
+  },
+  "protocol_sha256": "145a07a43134bec0225438b773e0edc2048f08c0df3eb21a634b858ffc52e12d",
+  "protocol_fingerprint": "ff6e690078fa5391d64764b92da0cc2351a34cef58b779b3bdc456ffb124b834",
+  "training_performed": false,
+  "test_scored": false,
+  "clean_reference_passed": true,
+  "started_utc": "2026-11-06T00:19:13.685633+00:00",
+  "device": "cpu",
+  "precision": "float32; no autocast",
+  "versions": {
+    "python": "3.12.11",
+    "torch": "2.11.0+cpu",
+    "transformers": "5.18.0",
+    "numpy": "2.5.2",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1"
+  },
+  "checkpoints": {
+    "text_mlp_seed42": {
+      "run_id": "20261016_distilbert_frozen_mlp_text_only_seed42",
+      "sha256": "8589759247e39864cd0c6a80c7c0aa68fb020c3d0e448e8d1a2f7997f8c13b12",
+      "epoch": 9,
+      "historical_clean_macro_f1": 0.49028487475681914,
+      "config": {
+        "model_name": "distilbert_frozen_mlp_text_only",
+        "modalities": [
+          "text"
+        ],
+        "text_model_id": "distilbert/distilbert-base-uncased",
+        "text_revision": "1c4513b2eedbda136f57676a34eea67aba266e5c",
+        "text_feature": "first_token",
+        "text_max_length": 128,
+        "clip_model_id": "openai/clip-vit-base-patch32",
+        "clip_revision": "3d74acf",
+        "image_feature": "pooler_output",
+        "normalize_embeddings": true,
+        "fusion": {
+          "input_dim": 768,
+          "hidden_dim": 512,
+          "dropout": 0.2,
+          "num_classes": 2
+        },
+        "seed": 42,
+        "threshold": 0.5,
+        "loss": "weighted_cross_entropy",
+        "optimizer": "adamw",
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 16,
+        "epochs": 30
+      }
+    },
+    "text_mlp_seed43": {
+      "run_id": "20261016_distilbert_frozen_mlp_text_only_seed43",
+      "sha256": "0768ad1c855f35f309b1fae75705e12560e7b70f13a3171f4a1ef8c36b4d505f",
+      "epoch": 12,
+      "historical_clean_macro_f1": 0.4771493135476894,
+      "config": {
+        "model_name": "distilbert_frozen_mlp_text_only",
+        "modalities": [
+          "text"
+        ],
+        "text_model_id": "distilbert/distilbert-base-uncased",
+        "text_revision": "1c4513b2eedbda136f57676a34eea67aba266e5c",
+        "text_feature": "first_token",
+        "text_max_length": 128,
+        "clip_model_id": "openai/clip-vit-base-patch32",
+        "clip_revision": "3d74acf",
+        "image_feature": "pooler_output",
+        "normalize_embeddings": true,
+        "fusion": {
+          "input_dim": 768,
+          "hidden_dim": 512,
+          "dropout": 0.2,
+          "num_classes": 2
+        },
+        "seed": 43,
+        "threshold": 0.5,
+        "loss": "weighted_cross_entropy",
+        "optimizer": "adamw",
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 16,
+        "epochs": 30
+      }
+    },
+    "text_mlp_seed44": {
+      "run_id": "20261016_distilbert_frozen_mlp_text_only_seed44",
+      "sha256": "d3a1c5e646206c65d9678a8a647373685f0c1f40410996f8f90663f40124aeee",
+      "epoch": 11,
+      "historical_clean_macro_f1": 0.49120102761721257,
+      "config": {
+        "model_name": "distilbert_frozen_mlp_text_only",
+        "modalities": [
+          "text"
+        ],
+        "text_model_id": "distilbert/distilbert-base-uncased",
+        "text_revision": "1c4513b2eedbda136f57676a34eea67aba266e5c",
+        "text_feature": "first_token",
+        "text_max_length": 128,
+        "clip_model_id": "openai/clip-vit-base-patch32",
+        "clip_revision": "3d74acf",
+        "image_feature": "pooler_output",
+        "normalize_embeddings": true,
+        "fusion": {
+          "input_dim": 768,
+          "hidden_dim": 512,
+          "dropout": 0.2,
+          "num_classes": 2
+        },
+        "seed": 44,
+        "threshold": 0.5,
+        "loss": "weighted_cross_entropy",
+        "optimizer": "adamw",
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 16,
+        "epochs": 30
+      }
+    },
+    "fusion_seed42": {
+      "run_id": "20261016_distilbert_clip_seed42",
+      "sha256": "b4020a38ca8bdfab07bfd8cedb744f8c5f83a86f5f065337bc6d9aee74246126",
+      "epoch": 25,
+      "historical_clean_macro_f1": 0.5336372734348939,
+      "config": {
+        "model_name": "distilbert_clip_frozen",
+        "modalities": [
+          "text",
+          "image"
+        ],
+        "text_model_id": "distilbert/distilbert-base-uncased",
+        "text_revision": "1c4513b2eedbda136f57676a34eea67aba266e5c",
+        "text_feature": "first_token",
+        "text_max_length": 128,
+        "clip_model_id": "openai/clip-vit-base-patch32",
+        "clip_revision": "3d74acf",
+        "image_feature": "pooler_output",
+        "normalize_embeddings": true,
+        "fusion": {
+          "input_dim": 1536,
+          "hidden_dim": 512,
+          "dropout": 0.2,
+          "num_classes": 2
+        },
+        "seed": 42,
+        "threshold": 0.5,
+        "loss": "weighted_cross_entropy",
+        "optimizer": "adamw",
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 16,
+        "epochs": 30
+      }
+    },
+    "fusion_seed43": {
+      "run_id": "20261016_distilbert_clip_frozen_seed43",
+      "sha256": "783322d1742313555c346a64253474d37a6ed2fd46198f6faf874fcb6ba25e68",
+      "epoch": 27,
+      "historical_clean_macro_f1": 0.531472516797539,
+      "config": {
+        "model_name": "distilbert_clip_frozen",
+        "modalities": [
+          "text",
+          "image"
+        ],
+        "text_model_id": "distilbert/distilbert-base-uncased",
+        "text_revision": "1c4513b2eedbda136f57676a34eea67aba266e5c",
+        "text_feature": "first_token",
+        "text_max_length": 128,
+        "clip_model_id": "openai/clip-vit-base-patch32",
+        "clip_revision": "3d74acf",
+        "image_feature": "pooler_output",
+        "normalize_embeddings": true,
+        "fusion": {
+          "input_dim": 1536,
+          "hidden_dim": 512,
+          "dropout": 0.2,
+          "num_classes": 2
+        },
+        "seed": 43,
+        "threshold": 0.5,
+        "loss": "weighted_cross_entropy",
+        "optimizer": "adamw",
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 16,
+        "epochs": 30
+      }
+    },
+    "fusion_seed44": {
+      "run_id": "20261016_distilbert_clip_frozen_seed44",
+      "sha256": "0c11007c0b8c8e9f36e2eae6495810763d4c2b73317c8037822d2c8b5445d746",
+      "epoch": 21,
+      "historical_clean_macro_f1": 0.5440583491461101,
+      "config": {
+        "model_name": "distilbert_clip_frozen",
+        "modalities": [
+          "text",
+          "image"
+        ],
+        "text_model_id": "distilbert/distilbert-base-uncased",
+        "text_revision": "1c4513b2eedbda136f57676a34eea67aba266e5c",
+        "text_feature": "first_token",
+        "text_max_length": 128,
+        "clip_model_id": "openai/clip-vit-base-patch32",
+        "clip_revision": "3d74acf",
+        "image_feature": "pooler_output",
+        "normalize_embeddings": true,
+        "fusion": {
+          "input_dim": 1536,
+          "hidden_dim": 512,
+          "dropout": 0.2,
+          "num_classes": 2
+        },
+        "seed": 44,
+        "threshold": 0.5,
+        "loss": "weighted_cross_entropy",
+        "optimizer": "adamw",
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch_size": 16,
+        "epochs": 30
+      }
+    }
+  },
+  "encoder_files_sha256": {
+    "config.json": "69c94b0222d5d1f4b0ad027ca7416cdafb98378cbbb8305d0bf47c9365c60c83",
+    "model.safetensors": "5e3f1108e3cb34ee048634875d8482665b65ac713291a7e32396fb18f6ff0063",
+    "tokenizer.json": "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98",
+    "tokenizer_config.json": "53b6f42b8b8daddbdc6d3532c324187a92b46c1602bd6e8d4ad5a413b4fc90e1",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "encoder_source": "E:\\Project\\USC_master\\Courses\\cs566\\big_proj\\lastest\\repro_20261105\\handoff\\multimodal-robustness-handoff-20261104\\assets\\distilbert",
+  "original_text_validation_sha256": "451132950c1eede676a472e1f17a82cc718033fd14e0059b334d5ed817e35cf6",
+  "bundle_manifest_sha256": "3dab1602192fb59ab56607c9ddc8b23c02c3d30ddf76e9198cfd7c55062a4d8b",
+  "image_clean_features_sha256": "aeffcc4907559e735f83152d1a70c7b8b98ad8aa583af142ede71ea37acb07f0",
+  "dataset_validation_metadata_sha256": "bd4f211eefaf5af8ea49c7b815bad5eae469f4e27d6d9d967121d7b9c875414c",
+  "fusion_reference_manifest_sha256": "5412e61d0de3592cbc2d8fbee8e22c6002423f6565d0332014edc92b6c0fc8a0",
+  "source_sha256": {
+    "src/models/trainer.py": "515d98f6bf6d34edf730469ed31c2d02cf77489015a39f8cbc97f483f4e392e1",
+    "src/models/multimodal_classifier.py": "bbfa5c351b6b73c8b2f0025d6c7470dc432999c3f2d144f71a3c65b16315c17e",
+    "src/models/base_model.py": "f2c20bce33bef20c5fb5f68c48e689773a9eb130529aff04d563d37820fb72bf",
+    "src/features/cache.py": "4cf23b189265d2c3c2aa9f6df79e194e8c9c0f5e8423b40b940da815e3510e30",
+    "src/data/dataset.py": "435ca67551d5a0c11863072c5e15d8400c6635c55a1396f09d3cab16bef9a66b",
+    "src/data/preprocess.py": "49ad8b5db886b8a1e6216d53f21f6297b4abbcfa630e307d351539506100a68d",
+    "src/evaluation/metrics.py": "5fe619c98ec26e8285bb7e7151a308dff082c2711bae3e088e3fca015f6633f0",
+    "src/evaluation/text_perturbations.py": "58a93a7c5e8e88cfe2e42cb0a85a62bd6e3578e56576494b6588a0ade03fc45b",
+    "scripts/evaluate_text_robustness.py": "3e0e17f6a3667ebc9cbfbdb232bed41adc29995c90d14abb87acabc09e2297a5"
+  },
+  "standard_deviation": "sample SD across saved training seeds; ddof=1; one perturbation realization",
+  "clean_feature_parity": {
+    "max_abs_error": 7.62939453125e-06,
+    "mean_abs_error": 2.1282535556110815e-07,
+    "max_abs_tolerance": 0.0001,
+    "passed": true
+  },
+  "finished_utc": "2026-11-06T00:22:21.707737+00:00",
+  "output_sha256": {
+    "aggregate.csv": "ad36ead933fa9f6fefe3c415e43ab2500e136800cf3db0bbb13b7845c35dfc5e",
+    "clean_reference_comparison.csv": "51e11534e3d661fc3e6651c796249ea5ccbe27dc678736831ba9fb2f7d7c91e7",
+    "effective_text_changes.csv": "500074f53c6e46ef8aff34e5a9219fb161dce56101021c1f0aa032f6ee5033dd",
+    "features/char_delete_05.pt": "8e9f11de995e3bef0ed870eefb0e888780f5efb921b9e10a37f98079dc23ea1b",
+    "features/char_delete_10.pt": "a3fd8458b18684371697e8ee3e381774a0792afb050717d2ae4ed2cae369a251",
+    "features/char_delete_20.pt": "268f819590ba6d20c015b7589f2006b595fb9c960715e3a07de43da5489212e9",
+    "features/char_substitute_05.pt": "66c8d52d9d723398d14a8e11476db3bf1677af4b1b5df40f82a484275b4ec42e",
+    "features/char_substitute_10.pt": "94a041e86d7689a24d5ccd362fedf6d7045bbc58699a2d85dde4ea442a9943aa",
+    "features/char_substitute_20.pt": "2f8779e1e3af527fb789350366a9e35d5cbc78ca26b63c6e127428e9e15392e2",
+    "features/clean.pt": "9ee4fae044a6ca3b722272ff9ce0b836f2215fffc9fc1767ad207e76fac27ec8",
+    "features/no_text.pt": "ca4f7c24384e3f23cb5a948a5b387f48f02beb70e2f63af311e33748665762b8",
+    "features/word_delete_10.pt": "986ce6e5f5094f7033bc299ab5e601571f141e71aa1764bee3b04ad413089336",
+    "features/word_delete_20.pt": "60244c168a30eb92e9d3c92ca3e1cb2bf8d5e25f59331a49c4b67136e9244f85",
+    "features/word_delete_30.pt": "5ce25b1fa29dd74c56b09c78401ca9a3619f650a36b710374ce1670170b00a5a",
+    "metrics.csv": "43b784e3d8fe3898a315f9be027c88cfc5730a234fa1b06ac68a1310bd794d9b",
+    "predictions/fusion/char_delete_05/seed42.csv": "d2eebfeed95b5ad9e266c8f1a6f8efb76ce03049fd98aa344b197f50fc79334b",
+    "predictions/fusion/char_delete_05/seed43.csv": "b8101533be7bdc76d83e71b59596a21b622d069cf0055d296b38babb8a3be65f",
+    "predictions/fusion/char_delete_05/seed44.csv": "3a49940f0707458266a410f63e83e1cb1a5155236b0203b239bf58a6850f07cd",
+    "predictions/fusion/char_delete_10/seed42.csv": "bc7da4e19fc4eb6acd1405d7f31257fd7a19107f16038ca873d355a25110683e",
+    "predictions/fusion/char_delete_10/seed43.csv": "b066bc6a0804c2db62695ff5a05caf17879a58b1a12967e181a14dd1649afbe5",
+    "predictions/fusion/char_delete_10/seed44.csv": "9566bbaddbb347936452a4760af1fb6a4008c8c04d7b21f4f744a0b3c71640eb",
+    "predictions/fusion/char_delete_20/seed42.csv": "ce63f10dc21288cedae904a1799532bf2eed78103e00b9b455004c74eef180fd",
+    "predictions/fusion/char_delete_20/seed43.csv": "e74ec79076666aca94d81dead8b8c6b05fcfe81d8d504ea09979311240620d09",
+    "predictions/fusion/char_delete_20/seed44.csv": "f7307edaca2c9cfa6d2be2df671d01f0f69602aa4cc3248c8c43353341f82a7e",
+    "predictions/fusion/char_substitute_05/seed42.csv": "9f5dca03c05a52c706f456211a867e8705457b688a390e4fa83efc9e712de42a",
+    "predictions/fusion/char_substitute_05/seed43.csv": "28434992feb32f414ad70e5ed765c872c3d2e40781839afcc7d1731cc5241619",
+    "predictions/fusion/char_substitute_05/seed44.csv": "7e6549cab0febaacffef968fb24dd05a4c87dc723c88f2a3c3ef77350d4e7a95",
+    "predictions/fusion/char_substitute_10/seed42.csv": "25e9323e87009f0813798dfb076eec09fec461edc0a3e4902767392730d55f61",
+    "predictions/fusion/char_substitute_10/seed43.csv": "95dc5a924bd75ab23a6a77e137a9e98b391efb3c5fbf8d731d2d17fd156e96dc",
+    "predictions/fusion/char_substitute_10/seed44.csv": "23b3f7c09841e18d9b7c367d7e302a708c232f75d6dec2f28ae686ac8bf8a9b8",
+    "predictions/fusion/char_substitute_20/seed42.csv": "6b6ee504666d9ff92a5459a7e1b85d2f9dece876fd824c492aaadd87c06be05c",
+    "predictions/fusion/char_substitute_20/seed43.csv": "f5c4d4e9bb1095f4d236785d5e9607c6150fe9c257860b96a7845a98ae73bc31",
+    "predictions/fusion/char_substitute_20/seed44.csv": "e07be91d9d1918839a650330767415e14ef39f565492c89fd7e29e13b3c4a3a8",
+    "predictions/fusion/clean/seed42.csv": "1f86f366884ee68c73f62f7bd0201735b05628a3ba9a8fbd905702fe51430b4d",
+    "predictions/fusion/clean/seed43.csv": "d4f383db894c261bcc340f57f26280ffe47697456e309c0875e5b25e29acaa43",
+    "predictions/fusion/clean/seed44.csv": "8a941bf10c59b17f999f3178b41d183c10d5e60bf200ef52e18f068e3f33daed",
+    "predictions/fusion/no_text/seed42.csv": "eeeb63a670f6aa579fc9d99354faba72d4adad1a238f31a98bb1e259e58090fc",
+    "predictions/fusion/no_text/seed43.csv": "b2099bd23e84e93842aa94ee5ded053bc13f25248562f8bfe045b094825b330a",
+    "predictions/fusion/no_text/seed44.csv": "166e3ca66fbd0129c0c097225f2dceb26b6c7d339047792b6853883e62079769",
+    "predictions/fusion/word_delete_10/seed42.csv": "f2e38ac748e8d33e5570195fdf92c693454a8e471cf5670b7695a7b1abbf3a7f",
+    "predictions/fusion/word_delete_10/seed43.csv": "98387aa6a5bef32f5aabd1fa3482dda538b8a32d28a0ea220648b4f1bb75ba02",
+    "predictions/fusion/word_delete_10/seed44.csv": "76e87a65673caf948334c1f9a8bb8b2eda7557c811a9b38de4b754e8b9c46ffd",
+    "predictions/fusion/word_delete_20/seed42.csv": "2038711ad6c6b3e47b5a66a099eac70aa1959dad758af1b07e6d268d4ce46d06",
+    "predictions/fusion/word_delete_20/seed43.csv": "cdad1c3e3fc55c95fc3282c23bf6342c498c85642646bd1ce1d50329f35c861d",
+    "predictions/fusion/word_delete_20/seed44.csv": "e4025d362ae4f37ef13969a3ae173f66695a4332ad7db5091f53ab9b8fdf7149",
+    "predictions/fusion/word_delete_30/seed42.csv": "a3e666936934ab7376b891fae8e78856fcc43d1806a916e0613bb68fda6b255c",
+    "predictions/fusion/word_delete_30/seed43.csv": "8c4563026b8fe6197bd90f0c575fb33db78b920707ba9dc0812d86c10941cdea",
+    "predictions/fusion/word_delete_30/seed44.csv": "bbde867e8099849173db3910e1ac80539436a4dd3399a1d87d06d2aa6f736764",
+    "predictions/text_mlp/char_delete_05/seed42.csv": "2f37de238266cddd2b9b869e80cd524d10a64432404fd886e96c9dbf5df605ca",
+    "predictions/text_mlp/char_delete_05/seed43.csv": "f42b85e251219ab81c5885e0417b09a4eba92e0750f8de24de6fea78a63e284c",
+    "predictions/text_mlp/char_delete_05/seed44.csv": "99b1209e3fccc610a528266468d7f588a312edb3e2b266d7d260ee799258624f",
+    "predictions/text_mlp/char_delete_10/seed42.csv": "1b070abab0c5a1e9753b2e2e446d773e44f4fb7c7ae287ac2e3583266c8a827f",
+    "predictions/text_mlp/char_delete_10/seed43.csv": "29f1215d6fa03ba52def0fa16849bd2bd2a869b8250d100e1fb0b72a393c245f",
+    "predictions/text_mlp/char_delete_10/seed44.csv": "07e29fcf07833444881304257fb05772503e51bedc747e35d84fc1518c7acc85",
+    "predictions/text_mlp/char_delete_20/seed42.csv": "35160c31e224fc4dfc1b7f0d9edb55af6a577fb8e050cccda3417ac5beabfb04",
+    "predictions/text_mlp/char_delete_20/seed43.csv": "6e77d18b2f2b98357610ca0572789159e522b317ed18671d151431ddc4912eb3",
+    "predictions/text_mlp/char_delete_20/seed44.csv": "c2ea0bb3758d33c928532a007cebdf85f9af59d54f5b112fd2c7b45939f811df",
+    "predictions/text_mlp/char_substitute_05/seed42.csv": "7d0b15fb2ac7b2cafd0ae583bf7f2844f29ac7c23accb86a6c5358f40f504cf2",
+    "predictions/text_mlp/char_substitute_05/seed43.csv": "8b013e65d847eced2e45641ea76424b38f0fdc441163485091424035389ce1ff",
+    "predictions/text_mlp/char_substitute_05/seed44.csv": "11b05ea9e517b833ad1139f25c52c40c09d00aec4e520c765e9feb4e4beb8ca2",
+    "predictions/text_mlp/char_substitute_10/seed42.csv": "ef7c59fe441ee8deed7a768a5291464afe4fb52ba4fbc08b8ec248efd3242093",
+    "predictions/text_mlp/char_substitute_10/seed43.csv": "0460670c0e77b3d9cd3521e2c0aa5151c4a4c3dad1635a28a16a6e9b8d7bc54c",
+    "predictions/text_mlp/char_substitute_10/seed44.csv": "b3ea8596d0a30d11a2340ee407c95ce667addcbdd329743f154b5f96b81cf1ba",
+    "predictions/text_mlp/char_substitute_20/seed42.csv": "cd4abdf54c899e374d49a0cb88653c9ad47e74d92e32e667db793e1df65aaf03",
+    "predictions/text_mlp/char_substitute_20/seed43.csv": "0f7282484f78ee5a65737410d43bc626a218a19e8c2db709c26c81977e3c43a0",
+    "predictions/text_mlp/char_substitute_20/seed44.csv": "1daebdfb555bf8c20cf19583e4d8aec105e6da0a8b4ff4644f711dca720ba71a",
+    "predictions/text_mlp/clean/seed42.csv": "b940d885b93205cb7dfb8dbc8ed3768408f4834a154497d6e2bae19f80e50944",
+    "predictions/text_mlp/clean/seed43.csv": "6535121f811f7afa0504145e19d7bc5785ee7b433b9f0dc5a21dd67deee33dae",
+    "predictions/text_mlp/clean/seed44.csv": "bc65ea230ee5902b5eb0bdcfb58c3d6d78a6ec6039ccfb1e300079957eeb8657",
+    "predictions/text_mlp/no_text/seed42.csv": "48e1745aa47132dbccc07065e22013dd00a0a118e6cf07d696296996ab369738",
+    "predictions/text_mlp/no_text/seed43.csv": "3f37c10055b40700677ff526e67889c6ec8c9d3835cd59057c8fc7eaeb6e4c8b",
+    "predictions/text_mlp/no_text/seed44.csv": "b5267d4a894944edd0c9ded39e139d163293988e26897b1796ff68067d041c3d",
+    "predictions/text_mlp/word_delete_10/seed42.csv": "2072733348e7975d0a66308b3b3c2e765ee50b20da9ea3612c617c07d10cfe6d",
+    "predictions/text_mlp/word_delete_10/seed43.csv": "88153ac720458c4e819764b0e7206e28739540ca9596612e48abf5c26516759a",
+    "predictions/text_mlp/word_delete_10/seed44.csv": "3cda823017155866ed343819cf8045305771f1571d2788c6cb8e0f2b7445ac02",
+    "predictions/text_mlp/word_delete_20/seed42.csv": "b23605741ed9cb32ed9f4d64d7822287cb572e9d4c3cb72bf4548f1d14116614",
+    "predictions/text_mlp/word_delete_20/seed43.csv": "e14425d0f0680eb443ae44e128ca382f5a07f994f9a0d7abd6234be66dfc26fc",
+    "predictions/text_mlp/word_delete_20/seed44.csv": "9f371aa64c30aae0b8d90fb010e774ecaa68a62f16c34acdb5c6df6d98fd4639",
+    "predictions/text_mlp/word_delete_30/seed42.csv": "e45568dac8ab1b4d30fcf6cd51ad67479a98ac47918527c44c6078fb217e1429",
+    "predictions/text_mlp/word_delete_30/seed43.csv": "e3e9c6a3ff029d9f310d2790f4b6ff6717fb24296fa7df56c85295cc64cda518",
+    "predictions/text_mlp/word_delete_30/seed44.csv": "34d31930e5490c6c85232188a43cf9c7b9378f4ecb1ab59a93997caf09f5736c",
+    "texts/char_delete_05.jsonl": "4b876cdb64d02d504436c61bf8eeef7863fd6652a84787e0893392d7814022ef",
+    "texts/char_delete_10.jsonl": "754b5421c066d3dacdc9ba33fb06d52f8f3daaf659890aa3373d669601b78a8c",
+    "texts/char_delete_20.jsonl": "c9b773d4e2a97684dbcd4106558b199eee60861cc41df3b393e47372e5acd616",
+    "texts/char_substitute_05.jsonl": "0c9e88ead9be76c579310b6707aea711252b38ed3f24b3f74d50cfc763f915c8",
+    "texts/char_substitute_10.jsonl": "1e17a23b7165e4fef8f1a7590a8c9c7a48c2ffeecdec872849fb040d7ebedc64",
+    "texts/char_substitute_20.jsonl": "65a14cc49a11be89718524329d6483fd76c1d167acb691fb9bff22d33af36e8c",
+    "texts/clean.jsonl": "42bf7ebb466c524a32a2347c1353d4c0e60dea0228a27d5023061f979b402889",
+    "texts/no_text.jsonl": "91214190036e6eea8e2b3c263a43bb01ce026d6c24d55f0829f02ebacd4d8b76",
+    "texts/word_delete_10.jsonl": "992783402070ba26926345cf3d56a0e877586d1459d8f8c13c1a381a54826e67",
+    "texts/word_delete_20.jsonl": "cad0daded79675be249b12496ecb931d8c5ebb839379a4472d135527724b6880",
+    "texts/word_delete_30.jsonl": "2cdfdb4037fc45e984f71587cde3dc4a6161ae4f68aa5431e49e6bbb33369d8d"
+  }
+}

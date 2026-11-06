@@ -1,0 +1,5 @@
+UTC now: 2026-11-06T05:31:25Z
+v2 blind run journal events (results not yet read by the main session):
+{'launched': 1, 'started': 15, 'result': 1}
+07449bd1bde5dee44d156713226c4ca7cb98d5cd19fb38b0bee6a1e0260fa1e8 *draft/main_session_core_checks.json
+13 cases

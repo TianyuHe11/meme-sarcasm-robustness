@@ -1,0 +1,27 @@
+{
+  "verified": true,
+  "checkpoint_source": "docs/checkpoints_manifest.csv",
+  "checkpoints_manifest_sha256": "acc4d32729c15607d09e6ac8a4dc524c873e486b516854dab0023a5b58f1fd3f",
+  "text_reference_config_sha256": "a178de3e0df464d8d9f8f7a2858a8f8762f3ad2356793b894bf1d4655b8f3f9f",
+  "text_validation_sha256": "451132950c1eede676a472e1f17a82cc718033fd14e0059b334d5ed817e35cf6",
+  "checkpoints": {
+    "42": {
+      "run_id": "20261016_distilbert_clip_seed42",
+      "checkpoint_sha256": "b4020a38ca8bdfab07bfd8cedb744f8c5f83a86f5f065337bc6d9aee74246126",
+      "historical_metrics_sha256": "f1db0139b9c6e76c725de67659741312cf514c0e96a107326edab627e47efba4"
+    },
+    "43": {
+      "run_id": "20261016_distilbert_clip_frozen_seed43",
+      "checkpoint_sha256": "783322d1742313555c346a64253474d37a6ed2fd46198f6faf874fcb6ba25e68",
+      "historical_metrics_sha256": "d26170e3518b4382c07c7738929d23bfec244bb6753468b35a38b7682b2a74ff"
+    },
+    "44": {
+      "run_id": "20261016_distilbert_clip_frozen_seed44",
+      "checkpoint_sha256": "0c11007c0b8c8e9f36e2eae6495810763d4c2b73317c8037822d2c8b5445d746",
+      "historical_metrics_sha256": "9f24654feaf5223c3c87433ab6495240ed0d19e91e19090d717488ec2f0439cf"
+    }
+  },
+  "wrapper_sha256": "65f69a7654501d268f3a596cd2cee13390f25fc91b15c1faf2cd572a08bc214a",
+  "training_performed": false,
+  "test_scored": false
+}

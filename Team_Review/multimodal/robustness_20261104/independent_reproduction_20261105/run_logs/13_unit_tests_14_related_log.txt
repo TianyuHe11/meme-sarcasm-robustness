@@ -1,0 +1,23 @@
+### 2026-11-05T16:25:04-08:00 cwd=E:/Project/USC_master/Courses/cs566/big_proj/lastest/repro_20261105/handoff/multimodal-robustness-handoff-20261104/repo
+### CMD: E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\venv312\Scripts\python.exe -B -X utf8 -m unittest -v tests.test_handoff_entry tests.test_image_mlp_control tests.test_text_perturbations tests.test_visual_handoff_guards
+test_corrupt_or_escaping_member_rejected (tests.test_handoff_entry.HandoffEntryTests.test_corrupt_or_escaping_member_rejected) ... VERIFIED: 5 files; code revision fixture
+ok
+test_existing_and_input_destinations_rejected (tests.test_handoff_entry.HandoffEntryTests.test_existing_and_input_destinations_rejected) ... ok
+test_bootstrap_averages_per_seed_macro_f1 (tests.test_image_mlp_control.ImageMlpControlTests.test_bootstrap_averages_per_seed_macro_f1) ... ok
+test_compatible_control_and_mismatched_checkpoint (tests.test_image_mlp_control.ImageMlpControlTests.test_compatible_control_and_mismatched_checkpoint) ... ok
+test_training_difference_or_nan_is_rejected (tests.test_image_mlp_control.ImageMlpControlTests.test_training_difference_or_nan_is_rejected) ... ok
+test_fingerprint_and_invalid_rate (tests.test_text_perturbations.TextPerturbationTests.test_fingerprint_and_invalid_rate) ... ok
+test_sample_order_does_not_change_noise (tests.test_text_perturbations.TextPerturbationTests.test_sample_order_does_not_change_noise) ... ok
+test_selected_positions_are_nested_and_actual_changes_match (tests.test_text_perturbations.TextPerturbationTests.test_selected_positions_are_nested_and_actual_changes_match) ... ok
+test_short_unicode_blank_and_sentinel_inputs (tests.test_text_perturbations.TextPerturbationTests.test_short_unicode_blank_and_sentinel_inputs) ... ok
+test_text_head_rejects_other_modality_and_training_mismatch (tests.test_text_perturbations.TextPerturbationTests.test_text_head_rejects_other_modality_and_training_mismatch) ... ok
+test_changed_file_is_rejected (tests.test_visual_handoff_guards.VisualHandoffGuardTests.test_changed_file_is_rejected) ... ok
+test_exact_hash_passes (tests.test_visual_handoff_guards.VisualHandoffGuardTests.test_exact_hash_passes) ... ok
+test_invalid_expected_hash_is_rejected (tests.test_visual_handoff_guards.VisualHandoffGuardTests.test_invalid_expected_hash_is_rejected) ... ok
+test_reference_matches_saved_checkpoint (tests.test_visual_handoff_guards.VisualHandoffGuardTests.test_reference_matches_saved_checkpoint) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.572s
+
+OK
+### exit=0

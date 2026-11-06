@@ -1,0 +1,4 @@
+packets=31 empty=0 unexpected_tools=[]
+logs: ['31 adjudication packet(s)'] | return value == journal: True
+packets 31 items 121 problems []
+core verdicts: 13 [('SR-014F3E', 'agree'), ('SR-0F12EF', 'partially_agree'), ('SR-248F04', 'agree'), ('SR-392772', 'agree'), ('SR-5338A4', 'agree'), ('SR-65805D', 'agree'), ('SR-767D30', 'disagree'), ('SR-A6E5DE', 'agree'), ('SR-B8DC8C', 'agree'), ('SR-C2BA36', 'partially_agree'), ('SR-DCA326', 'partially_agree'), ('SR-EC8D53', 'partially_agree'), ('SR-FAE9E5', 'agree')]

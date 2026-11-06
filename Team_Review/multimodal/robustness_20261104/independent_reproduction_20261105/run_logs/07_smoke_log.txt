@@ -1,0 +1,83 @@
+### 2026-11-05T16:15:40-08:00 cwd=E:/Project/USC_master/Courses/cs566/big_proj/lastest/repro_20261105/handoff/multimodal-robustness-handoff-20261104
+### CMD: E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\venv312\Scripts\python.exe repo/scripts/reproduce_multimodal_handoff.py --mode smoke --data E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported --out E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\smoke_20261105
+VERIFIED: 721 files; code revision 036e0ad41ea5730dda1be05f5c39b06e09ec0f8d
+RUN E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\venv312\Scripts\python.exe -X utf8 E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\repo\scripts\evaluate_visual_handoff.py --bundle E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\image_visual_handoff --data E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported --out E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\smoke_20261105\visual\smoke --limit 8
+ASSETS VERIFIED: 3 pinned checkpoints and the original 699-row text cache.
+clean            seed 42: Macro-F1=0.563636 class-0 recall=0.250000
+clean            seed 43: Macro-F1=0.466667 class-0 recall=0.250000
+clean            seed 44: Macro-F1=0.733333 class-0 recall=0.500000
+blur_sigma1      seed 42: Macro-F1=0.563636 class-0 recall=0.250000
+blur_sigma1      seed 43: Macro-F1=0.563636 class-0 recall=0.250000
+blur_sigma1      seed 44: Macro-F1=0.563636 class-0 recall=0.250000
+blur_sigma2      seed 42: Macro-F1=0.619048 class-0 recall=0.500000
+blur_sigma2      seed 43: Macro-F1=0.733333 class-0 recall=0.500000
+blur_sigma2      seed 44: Macro-F1=0.733333 class-0 recall=0.500000
+blur_sigma4      seed 42: Macro-F1=0.333333 class-0 recall=0.000000
+blur_sigma4      seed 43: Macro-F1=0.563636 class-0 recall=0.250000
+blur_sigma4      seed 44: Macro-F1=0.333333 class-0 recall=0.000000
+occlusion_10     seed 42: Macro-F1=0.466667 class-0 recall=0.250000
+occlusion_10     seed 43: Macro-F1=0.563636 class-0 recall=0.250000
+occlusion_10     seed 44: Macro-F1=0.619048 class-0 recall=0.500000
+occlusion_25     seed 42: Macro-F1=0.563636 class-0 recall=0.250000
+occlusion_25     seed 43: Macro-F1=0.563636 class-0 recall=0.250000
+occlusion_25     seed 44: Macro-F1=0.733333 class-0 recall=0.500000
+occlusion_40     seed 42: Macro-F1=0.563636 class-0 recall=0.250000
+occlusion_40     seed 43: Macro-F1=0.563636 class-0 recall=0.250000
+occlusion_40     seed 44: Macro-F1=0.733333 class-0 recall=0.500000
+gray             seed 42: Macro-F1=0.333333 class-0 recall=0.000000
+gray             seed 43: Macro-F1=0.333333 class-0 recall=0.000000
+gray             seed 44: Macro-F1=0.333333 class-0 recall=0.000000
+Completed: E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\smoke_20261105\visual\smoke
+SMOKE ONLY: not a formal 699-row result.
+RUN E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\venv312\Scripts\python.exe -X utf8 E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\repo\scripts\evaluate_image_mlp_control.py --bundle E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\image_visual_handoff --data E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported --fusion-run E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\repo\outputs\multimodal_visual\visual_v1_20261104\validation --out E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\smoke_20261105\image_mlp\smoke --limit 8
+clean            seed 42: Macro-F1=1.000000 F1_0=1.000000
+clean            seed 43: Macro-F1=0.733333 F1_0=0.666667
+clean            seed 44: Macro-F1=0.733333 F1_0=0.666667
+blur_sigma1      seed 42: Macro-F1=0.733333 F1_0=0.666667
+blur_sigma1      seed 43: Macro-F1=0.333333 F1_0=0.000000
+blur_sigma1      seed 44: Macro-F1=0.733333 F1_0=0.666667
+blur_sigma2      seed 42: Macro-F1=0.733333 F1_0=0.666667
+blur_sigma2      seed 43: Macro-F1=0.563636 F1_0=0.400000
+blur_sigma2      seed 44: Macro-F1=0.733333 F1_0=0.666667
+blur_sigma4      seed 42: Macro-F1=0.563636 F1_0=0.400000
+blur_sigma4      seed 43: Macro-F1=0.333333 F1_0=0.000000
+blur_sigma4      seed 44: Macro-F1=0.333333 F1_0=0.000000
+occlusion_10     seed 42: Macro-F1=0.619048 F1_0=0.666667
+occlusion_10     seed 43: Macro-F1=0.365079 F1_0=0.285714
+occlusion_10     seed 44: Macro-F1=0.466667 F1_0=0.333333
+occlusion_25     seed 42: Macro-F1=0.873016 F1_0=0.857143
+occlusion_25     seed 43: Macro-F1=0.563636 F1_0=0.400000
+occlusion_25     seed 44: Macro-F1=0.733333 F1_0=0.666667
+occlusion_40     seed 42: Macro-F1=0.750000 F1_0=0.750000
+occlusion_40     seed 43: Macro-F1=0.619048 F1_0=0.571429
+occlusion_40     seed 44: Macro-F1=0.619048 F1_0=0.571429
+gray             seed 42: Macro-F1=0.333333 F1_0=0.000000
+gray             seed 43: Macro-F1=0.333333 F1_0=0.000000
+gray             seed 44: Macro-F1=0.333333 F1_0=0.000000
+RUN E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\venv312\Scripts\python.exe -X utf8 E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\repo\scripts\evaluate_text_robustness.py --bundle E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\image_visual_handoff --data E:\Project\USC_master\Courses\cs566\big_proj\data\MMSoc_Memotion_exported --fusion-run E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\repo\outputs\multimodal_visual\visual_v1_20261104\validation --model-dir E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\distilbert --out E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\smoke_20261105\text\smoke --limit 8
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights: 100%|██████████| 100/100 [00:00<00:00, 1081.76it/s]
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\handoff\multimodal-robustness-handoff-20261104\assets\distilbert
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_projector.bias    | UNEXPECTED |  | 
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+clean               : text=0.357576 fusion=0.587879; token-changed=0/8; 0.2s
+char_delete_05      : text=0.343915 fusion=0.620202; token-changed=8/8; 0.2s
+char_delete_10      : text=0.483598 fusion=0.827778; token-changed=8/8; 0.2s
+char_delete_20      : text=0.723329 fusion=0.832011; token-changed=8/8; 0.2s
+char_substitute_05  : text=0.224242 fusion=0.723329; token-changed=8/8; 0.2s
+char_substitute_10  : text=0.617460 fusion=0.694444; token-changed=8/8; 0.2s
+char_substitute_20  : text=0.333333 fusion=0.682323; token-changed=8/8; 0.2s
+word_delete_10      : text=0.310053 fusion=0.587879; token-changed=7/8; 0.2s
+word_delete_20      : text=0.365079 fusion=0.587879; token-changed=8/8; 0.2s
+word_delete_30      : text=0.466667 fusion=0.587879; token-changed=8/8; 0.2s
+no_text             : text=0.333333 fusion=0.832011; token-changed=8/8; 0.1s
+SMOKE COMPLETE: E:\Project\USC_master\Courses\cs566\big_proj\lastest\repro_20261105\outputs\smoke_20261105; these 8-sample scores are not formal results
+### exit=0
+### 2026-11-05T16:16:50-08:00

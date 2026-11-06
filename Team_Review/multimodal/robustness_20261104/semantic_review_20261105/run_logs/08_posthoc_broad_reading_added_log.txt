@@ -1,0 +1,3 @@
+UTC now: 2026-11-06T05:33:31Z
+Post-hoc addition after reading the first 18 rubric-v2 annotations (3 packets): reading 'POSTHOC_broad_irony_or_mocking' added to tools/analyze_semantic_review.py; rubric unchanged; run continues.
+1765c414a5958aaa8d32a954a7115a9a3c0f12200a0f7aaaa15d345b502e8705 *tools/analyze_semantic_review.py
