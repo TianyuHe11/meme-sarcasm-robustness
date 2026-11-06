@@ -40,8 +40,8 @@ Primary validation metric: Macro-F1
 | Validation evaluation | 已完成 / Complete |
 | Prediction CSV | 已生成 / Generated |
 | Confusion matrix | 已生成 / Generated |
-| Manual review | 待完成 / Pending |
-| Independent reproduction by second member | 待完成 / Pending |
+| Manual review | 第二成员已复核，见 [manual_review_second_member.md](text/manual_review_second_member.md) / Reviewed by second member |
+| Independent reproduction by second member | 已完成，见 [reproduction_summary.md](text/reproduction_summary.md) / Complete |
 | Test-set scoring | 未运行，保留最终评估 / Not run; reserved for final evaluation |
 
 ---

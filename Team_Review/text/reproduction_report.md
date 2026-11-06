@@ -6,7 +6,9 @@
 
 锁环境对照：已创建并验证 `csci566-text-lock` Conda 环境，完成 MPS 全部训练和重载评估，详见 [locked_environment_report.md](locked_environment_report.md)。其 699 条分类预测与第一次原环境运行相同，完整依赖与安装证据见 [conda_lock_environment.md](conda_lock_environment.md)。
 
-执行：Agent 根据用户指令运行、核对和整理报告；人工案例判断尚未开展。本记录不替代组员对解释和最终提交内容的审阅。
+后续进展（2026-11-05）：32 例人工案例复核已完成，详见 [manual_review_second_member.md](manual_review_second_member.md)。
+
+执行：Agent 根据用户指令运行、核对和整理报告；人工案例判断尚未开展（指 10/21 本报告完成时）。本记录不替代组员对解释和最终提交内容的审阅。
 
 ## 结论 / Outcome
 
@@ -122,7 +124,7 @@ export MPLBACKEND=Agg
 
 ## 尚未完成 / Remaining work
 
-- 用户对选定错例的人工复核，以及对本报告结论的最终审阅。
+- ~~用户对选定错例的人工复核~~（2026-11-05 已完成，见 [manual_review_second_member.md](manual_review_second_member.md)），以及对本报告结论的最终审阅。
 - 训练和评估代码的完整审查；路径硬编码和输出覆盖风险已观察到，本次未修改原实验代码。
 - 多 seed 或任何调参实验；第二次同环境重训和完整 lock 环境训练对照已完成，见页首补充报告。
 - Test 最终评分、PR 审阅或合并。

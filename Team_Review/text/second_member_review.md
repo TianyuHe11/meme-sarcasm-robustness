@@ -1,6 +1,6 @@
 # Text baseline: second-member artifact checks / 文字基线交付文件验收
 
-后续进展：已另行完成 MPS 训练及 checkpoint 重载评估，详见 [reproduction_report.md](reproduction_report.md)。本页保留的是先前文件一致性验收的范围和证据；下文“尚未重新训练”指本页记录的验收阶段。
+后续进展：已另行完成 MPS 训练及 checkpoint 重载评估，详见 [reproduction_report.md](reproduction_report.md)。2026-11-05 已完成 32 例人工案例复核，详见 [manual_review_second_member.md](manual_review_second_member.md)。本页保留的是先前文件一致性验收的范围和证据；下文“尚未重新训练”指本页记录的验收阶段。
 
 - 日期：2026-10-21（America/Los_Angeles）。
 - 被检查的提交：`f59b0938e9479365df1f5d1b76f5cca15beadf13`。

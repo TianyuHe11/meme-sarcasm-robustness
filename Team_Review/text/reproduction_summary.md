@@ -2,6 +2,8 @@
 
 日期：2026-10-21。参考提交：`f59b093`。执行说明：本地运行、检查和报告整理由 Agent 协助完成；人工案例复核尚未完成。
 
+后续进展（2026-11-05）：32 例人工案例复核已由第二成员完成，详见 [manual_review_second_member.md](manual_review_second_member.md)。下文按 10/21 当时状态保留。
+
 已在 Mac 的 MPS 设备上完成三次原配置的完整训练和 checkpoint 重载评估。三次 Validation Macro-F1 均与文字组参考结果接近，满足共同决策 D11 的绝对差不超过 0.01 的复现标准。原始训练代码、实验配置和队友结果未修改，三次新运行分别保留。
 
 | 运行 | Validation Macro-F1 | Accuracy | Class 0 F1 |
@@ -34,3 +36,4 @@
 - [锁环境训练对照](locked_environment_report.md)
 - [锁环境安装与验证](conda_lock_environment.md)
 - [原交付文件一致性检查](second_member_review.md)
+- [32 例人工案例复核（2026-11-05）](manual_review_second_member.md)
