@@ -1,0 +1,30 @@
+{
+  "protocol_version": "visual_v1_proposed",
+  "protocol_status": "proposed_unconfirmed",
+  "protocol_fingerprint": "a94dc78378bed8ca8e02e45aa82998f2ef6095e72b2d1480a112665e6ae13e88",
+  "processor_fingerprint": "28509fc86423e209d47b210d0718158879eb118e5993fe7344637615e5fde5dd",
+  "n_rows": 699,
+  "perturbation_seed": 2026,
+  "device": "mps",
+  "precision": "float32; no autocast",
+  "versions": {
+    "python": "3.12.0 (v3.12.0:0fb18b02c8, Oct  2 2023, 09:45:56) [Clang 13.0.0 (clang-1300.0.29.30)]",
+    "torch": "2.11.0",
+    "transformers": "5.18.0",
+    "torchvision": "0.26.0",
+    "numpy": "2.5.2",
+    "pandas": "3.0.6",
+    "pillow": "12.3.0"
+  },
+  "encoder_model_id": "openai/clip-vit-base-patch32",
+  "encoder_revision_requested": "3d74acf",
+  "encoder_commit_resolved": null,
+  "validation_metadata_sha256": "bd4f211eefaf5af8ea49c7b815bad5eae469f4e27d6d9d967121d7b9c875414c",
+  "fresh_clean_features": true,
+  "test_scored": false,
+  "training_performed": false,
+  "source_image_run_id": "20261103_175607_053196_full_validation",
+  "image_repository_commit": "0d019eec8532dc4c09344c4fce71b64e2d059186",
+  "source_manifest_sha256": "36a2938daeed28116aea1267d13560dd701443f9af4026f81d794a06fabdcc6a",
+  "feature_reencoding": "All eight conditions, including clean, were encoded in this recorded run. Tensors are raw 768-d pooler_output, without L2 normalization."
+}

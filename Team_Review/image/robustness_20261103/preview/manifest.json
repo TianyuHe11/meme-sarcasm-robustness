@@ -1,0 +1,93 @@
+{
+  "protocol_version": "visual_v1_proposed",
+  "status": "Proposed parameters; team confirmation pending",
+  "split": "validation",
+  "sample_ids": [
+    "validation_000400",
+    "validation_000159",
+    "validation_000491",
+    "validation_000291",
+    "validation_000670",
+    "validation_000308"
+  ],
+  "perturbation_seed": 2026,
+  "conditions": [
+    {
+      "name": "clean",
+      "perturbation": "clean",
+      "severity": 0
+    },
+    {
+      "name": "blur_sigma1",
+      "perturbation": "gaussian_blur",
+      "severity": 1
+    },
+    {
+      "name": "blur_sigma2",
+      "perturbation": "gaussian_blur",
+      "severity": 2
+    },
+    {
+      "name": "blur_sigma4",
+      "perturbation": "gaussian_blur",
+      "severity": 4
+    },
+    {
+      "name": "occlusion_10",
+      "perturbation": "occlusion",
+      "severity": 0.1
+    },
+    {
+      "name": "occlusion_25",
+      "perturbation": "occlusion",
+      "severity": 0.25
+    },
+    {
+      "name": "occlusion_40",
+      "perturbation": "occlusion",
+      "severity": 0.4
+    },
+    {
+      "name": "gray",
+      "perturbation": "gray",
+      "severity": 1
+    }
+  ],
+  "processor": {
+    "crop_size": {
+      "height": 224,
+      "width": 224
+    },
+    "do_center_crop": true,
+    "do_normalize": true,
+    "do_resize": true,
+    "image_mean": [
+      0.48145466,
+      0.4578275,
+      0.40821073
+    ],
+    "image_std": [
+      0.26862954,
+      0.26130258,
+      0.27577711
+    ],
+    "resample": 3,
+    "size": {
+      "shortest_edge": 224
+    },
+    "do_convert_rgb": true,
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "image_processor_type": "CLIPImageProcessor"
+  },
+  "stage": "After official CLIP resize/center crop to224, before normalization; clean uses official original tensor",
+  "tensor_note": "Float32 RGB in [0,1]; preview PNGs rounded to uint8 for inspection only",
+  "source_sha256": {
+    "validation_000400": "b968104116c7545c0ef6f1acac4f9ed41a464cd63ce92490319d1a8560697171",
+    "validation_000159": "d65bb2057401259d8bf34810e09d8cd83ebf1d3d435f0b485e4c188abc25573c",
+    "validation_000491": "baa89f26c7321372ba89f45c9e70f5f9a52efd011bd69e91ff0eb07cdcb850fe",
+    "validation_000291": "023158580cfeb44e0ee34b575814db00589733f641d4f5b263c85b748f48d493",
+    "validation_000670": "e04ff3fc08328ad10d99bbe96d3c3ac4b4c45cfcdcd70f58a461bd222731b9c3",
+    "validation_000308": "0dd8b839c302217d6dbe6c519a6267d9899c6c61c93d2019858987c7ac0c9c90"
+  }
+}

@@ -35,6 +35,12 @@ Match samples by `sample_id`. Each green square shows the approximate center cro
 
 使用 `sample_id` 对照样本。每张梗图的绿框分别表示近似中心裁剪范围，框外像素被裁掉，框内文字仍可能被编码器看到。人工表中的裁剪原因属于待验证假设，不代表已证明的因果关系；建议的后续实验并非全部已做。[处理器记录](images/processor_evidence.json)说明预处理细节。
 
+## Visual robustness / 视觉鲁棒性
+
+Three formal seeds (42, 43, 44) and their evaluation under blur, occlusion and a gray placeholder are in [robustness_20261103/](robustness_20261103/README.md), with eight additional reviewed failure cases. Method and limits: [docs/Image_Visual_Robustness.md](../../docs/Image_Visual_Robustness.md). The protocol is still awaiting confirmation by both groups.
+
+三个正式种子（42、43、44）及其在模糊、遮挡和灰图占位下的评估见 [robustness_20261103/](robustness_20261103/README.md)，另有 8 个新增的已复核失败案例。方法与解释限制见 [docs/Image_Visual_Robustness.md](../../docs/Image_Visual_Robustness.md)。协议仍待两组确认。
+
 Historical full logs, Excel copies, duplicate grids, earlier results, and audit snapshots are preserved in `image-baseline` and the [external audit archive](../../docs/Image_Cloud_Assets.md). They are not needed for the quick review above.
 
 完整历史日志、Excel 副本、重复图集、早期结果和审计快照保留在 `image-baseline` 及[外部完整审计包](../../docs/Image_Cloud_Assets.md)中；快速审查只需本页资料。

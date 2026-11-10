@@ -20,3 +20,12 @@ Each group appends its own entries; shared ones affect everyone.
 | D11 | Reproduction passes if validation Macro-F1 differs by <= 0.01 | CPU / CUDA / MPS give ~1e-4 feature differences, so exact equality is not expected | all |
 | D12 | Shared metric code in `src/common/metrics.py`; format check in `scripts/verify_predictions.py` | one implementation for the three groups (README 9.5) | all |
 | D13 | Multimodal baseline uses normalized DistilBERT first-token feature (768-d) and the image group's normalized CLIP `pooler_output` (768-d), concatenated to 1536-d before a `1536 -> 512 -> 2` MLP | matches the fixed README model revisions, preserves both modality representations, and confirms the image/multimodal interface | image, multimodal |
+
+## 2026-11-03 · image group (Yuxiang)
+
+| # | decision | why | affects |
+|---|---|---|---|
+| D14 | The formal image baseline is three heads, seeds 42, 43 and 44, trained on one Mac (MPS) from one feature cache: `mac_seed42_20261103_173602`, `mac_seed43_20261103_173912`, `mac_seed44_20261103_173912`. The Windows seed-42 run `20261006_code_fixes_validation_v2` stays as the historical reference | the roadmap asks for three independent seeds, and new clean and perturbed runs must share encoder revision, precision and preprocessing; the Mac seed-42 head is within 0.001 Macro-F1 of the reference | image, multimodal |
+| D15 | Visual protocol `visual_v1_proposed`: perturb the 224x224 CLIP input after resize and center crop and before normalization; Gaussian blur sigma 1, 2, 4; gray-block occlusion of 10%, 25%, 40% of the input placed by SHA256(perturbation seed, sample ID); perturbation seed 2026 | one deterministic definition shared by the image and multimodal models; **proposed, to be confirmed by both groups** | image, multimodal |
+| D16 | A missing image is represented by a uniform RGB(128,128,128) input that still passes through CLIP, never by a zero feature vector | roadmap week 1; the two interventions are different and must not be mixed | image, multimodal |
+| D17 | Image robustness results report a bootstrap interval over validation samples, AUROC and the number of class-0 predictions next to Macro-F1 at the fixed 0.5 threshold (added 2026-11-09) | the seed standard deviation understates uncertainty, clean checkpoints are selected on validation (D10), and several measured drops are shifts of the decision boundary | image; proposed for all groups |

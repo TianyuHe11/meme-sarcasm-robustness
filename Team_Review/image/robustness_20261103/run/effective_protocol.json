@@ -1,0 +1,66 @@
+{
+  "version": "visual_v1_proposed",
+  "status": "proposed_unconfirmed",
+  "processing_order": [
+    "repository RGB conversion",
+    "official CLIP resize and center crop to 224x224",
+    "visual perturbation in RGB float32 [0,1]",
+    "CLIP mean/std normalization",
+    "frozen CLIP vision encoder",
+    "saved linear head"
+  ],
+  "implementation_note": "Clean uses the original processor tensor exactly. Perturbations invert its mean/std first; no uint8 requantization or second resize.",
+  "conditions": [
+    {
+      "name": "clean",
+      "perturbation": "clean",
+      "severity": 0
+    },
+    {
+      "name": "blur_sigma1",
+      "perturbation": "gaussian_blur",
+      "severity": 1
+    },
+    {
+      "name": "blur_sigma2",
+      "perturbation": "gaussian_blur",
+      "severity": 2
+    },
+    {
+      "name": "blur_sigma4",
+      "perturbation": "gaussian_blur",
+      "severity": 4
+    },
+    {
+      "name": "occlusion_10",
+      "perturbation": "occlusion",
+      "severity": 0.1
+    },
+    {
+      "name": "occlusion_25",
+      "perturbation": "occlusion",
+      "severity": 0.25
+    },
+    {
+      "name": "occlusion_40",
+      "perturbation": "occlusion",
+      "severity": 0.4
+    },
+    {
+      "name": "gray",
+      "perturbation": "gray",
+      "severity": 1
+    }
+  ],
+  "perturbation_seed": 2026,
+  "gray_rgb": [
+    128,
+    128,
+    128
+  ],
+  "gaussian_kernel": "2 * ceil(3 * sigma_pixels) + 1; reflect padding",
+  "occlusion": "Seeded sample-ID placement; near-square block with final partial row; round(fraction * H * W) pixels",
+  "text_input": "Unchanged; multimodal group must reuse the original sample-ID aligned text",
+  "model_training": "No retraining; the same three clean-trained heads evaluate all conditions",
+  "replacement": "Diagnostic only: SHA256-ranked ring of validation IDs, no self-donors, no label-based performance metric"
+}

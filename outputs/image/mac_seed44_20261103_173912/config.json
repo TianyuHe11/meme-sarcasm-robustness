@@ -1,0 +1,57 @@
+{
+  "model_name": "clip_vitb32_frozen",
+  "clip_model_id": "openai/clip-vit-base-patch32",
+  "clip_revision": "3d74acf",
+  "feature": "pooler_output",
+  "seed": 44,
+  "threshold": 0.5,
+  "loss": "weighted_cross_entropy",
+  "head": {
+    "hidden_dim": 0,
+    "dropout": 0.0
+  },
+  "optimizer": "adamw",
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "batch_size": 64,
+  "epochs": 30,
+  "run_id": "mac_seed44_20261103_173912",
+  "features_dir": "features/clip_vitb32_pooler",
+  "feature_meta": {
+    "clip_model_id": "openai/clip-vit-base-patch32",
+    "clip_revision_requested": "3d74acf",
+    "clip_commit_resolved": null,
+    "feature": "pooler_output",
+    "torch": "2.11.0",
+    "transformers": "5.18.0",
+    "device": "mps",
+    "limit": null,
+    "splits": {
+      "train": {
+        "n": 5593,
+        "dim": 768,
+        "seconds": 27.3
+      },
+      "validation": {
+        "n": 699,
+        "dim": 768,
+        "seconds": 3.4
+      },
+      "test": {
+        "n": 700,
+        "dim": 768,
+        "seconds": 3.4
+      }
+    }
+  },
+  "class_weights": [
+    2.2809951060358893,
+    0.6403709640485459
+  ],
+  "device": "mps",
+  "torch": "2.11.0",
+  "transformers": "5.18.0",
+  "best_epoch": 30,
+  "checkpoint": "checkpoints/image/mac_seed44_20261103_173912/best.pt",
+  "command": "python -m src.image.train --config configs/mac_20261103_173912/seed44.json --features_dir features/clip_vitb32_pooler --run_id mac_seed44_20261103_173912"
+}

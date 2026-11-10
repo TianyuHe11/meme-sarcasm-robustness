@@ -1,0 +1,207 @@
+{
+  "source_sha256": "a9dde89f8a4076d1ba7754c7c48bbcbac4d90dcbe9c7cc6abcee0b54f524ebfe",
+  "source_filename": "visual_failure_cases_reviewed_2026-11-04.csv",
+  "edited_local_date": "2026-11-03",
+  "timezone": "America/Los_Angeles",
+  "scope": "Wording, translation and provenance only; visual/content review status retained from the user submission.",
+  "changes": [
+    {
+      "sample_id": "validation_000267",
+      "field": "analysis_author",
+      "before": "AI visual inspection draft",
+      "after": "AI-assisted drafting; user visual review and supplementary observations; AI-assisted editorial revision and translation"
+    },
+    {
+      "sample_id": "validation_000267",
+      "field": "review_status",
+      "before": "human_reviewed",
+      "after": "human_reviewed_editorially_revised"
+    },
+    {
+      "sample_id": "validation_000325",
+      "field": "crop_observation_zh",
+      "before": "原图为宽幅拼图；中心裁切已去掉左右两侧内容，多句字幕在 clean 中就不完整。这是原有预处理影响，不能归到模糊造成的损伤。包括右边的字完全就看不到了，导致不知道是什么意思。",
+      "after": "原图为宽幅拼图。中心裁切已截去左右两侧的部分内容，使多句字幕不完整。复核者表示，右侧文字的缺失使相关句意难以还原。该损失在clean输入中已存在，应与新增模糊区分。"
+    },
+    {
+      "sample_id": "validation_000325",
+      "field": "manual_explanation",
+      "before": "三个种子在同一 clean 裁切图上原本均预测正确，加入模糊后均翻为 class 1。可将这一预测变化与新增模糊联系起来，但不能区分文字损伤和人物/海报细节损伤的贡献。并且右边有一些文字被截掉了，导致不知道什么意思。",
+      "after": "三个种子在同一clean裁切图上均预测正确，加入σ=2模糊后均由class 0翻为class 1。裁切带来的语句不完整是已有预处理影响；模糊进一步削弱文字和人物、海报细节。该例无法分离文字与非文字信息对翻转的贡献。"
+    },
+    {
+      "sample_id": "validation_000325",
+      "field": "observation_en",
+      "before": "The wide collage is already cropped on both sides in clean, truncating several captions. Sigma=2 further blurs faces, poster details and letters; large text blocks remain but fine strokes are less readable.",
+      "after": "The wide collage is already cropped on both sides in the clean input, truncating several captions including text on the right. The reviewer reported difficulty reconstructing the incomplete sentences. Sigma=2 further softens faces, poster details and lettering, while larger text blocks remain visible."
+    },
+    {
+      "sample_id": "validation_000325",
+      "field": "interpretation_en",
+      "before": "All seeds are correct on the same clean crop and wrong after blur. Existing crop loss is separate from the added perturbation; text and non-text contributions remain confounded.",
+      "after": "All three seeds are correct on the same clean crop and change from class 0 to class 1 after sigma=2 blur. The incomplete sentences result from preexisting cropping. Blur additionally degrades text and other details; their separate contributions to the prediction change are not isolated."
+    },
+    {
+      "sample_id": "validation_000325",
+      "field": "analysis_author",
+      "before": "AI visual inspection draft",
+      "after": "AI-assisted drafting; user visual review and supplementary observations; AI-assisted editorial revision and translation"
+    },
+    {
+      "sample_id": "validation_000325",
+      "field": "review_status",
+      "before": "human_reviewed",
+      "after": "human_reviewed_editorially_revised"
+    },
+    {
+      "sample_id": "validation_000421",
+      "field": "visible_observation_zh",
+      "before": "图片主要由白底黑字组成。σ=4 后，文字行与段落位置仍可见，但大部分字词在显示的模型输入中难以辨认，小号底部文字也变成模糊条带。根本认不出来",
+      "after": "图片主要由白底黑字组成。σ=4后，文字行和段落轮廓仍可见，但复核者在本次展示尺寸下无法辨认模糊图中的文字内容。底部小号文字也变成模糊条带。"
+    },
+    {
+      "sample_id": "validation_000421",
+      "field": "manual_explanation",
+      "before": "三个种子均由 class 0 翻为 class 1。这是文字被栅格化在图片内、并随视觉扰动受损的典型例子；不能把本例解释成模型仅依赖背景，也不能仅凭翻转证明模型完成了文字语义识别。",
+      "after": "三个种子均由class 0翻为class 1。该例表明，视觉扰动也会损伤图片内的嵌入文字。复核者无法辨认文字属于人工可读性观察，不能据此判定模型完全无法提取文字信息，也不能将本例解释为模型仅依赖背景。"
+    },
+    {
+      "sample_id": "validation_000421",
+      "field": "human_notes",
+      "before": "根本认不出来文字",
+      "after": "在本次展示尺寸下，复核者无法辨认强模糊图中的文字内容。"
+    },
+    {
+      "sample_id": "validation_000421",
+      "field": "observation_en",
+      "before": "This image is primarily black text on a white background. Sigma=4 preserves line/paragraph layout but makes most words difficult to distinguish. The square clean input retains the text layout.",
+      "after": "This image is primarily black text on a white background. After sigma=4 blur, line and paragraph outlines remain visible, but the reviewer could not identify the text content at the displayed size. The small footer text becomes a blurred band. The square clean input retains the main text layout."
+    },
+    {
+      "sample_id": "validation_000421",
+      "field": "interpretation_en",
+      "before": "All seeds flip from class 0 to class 1. The case illustrates that a visual perturbation can damage embedded text; it is not evidence of background-only reliance or proof of semantic text recognition.",
+      "after": "All three seeds change from class 0 to class 1. This case illustrates damage to text embedded in the image. The reviewer's inability to read the text does not establish that the model extracts no textual information, and the case does not support background-only reliance."
+    },
+    {
+      "sample_id": "validation_000421",
+      "field": "analysis_author",
+      "before": "AI visual inspection draft",
+      "after": "AI-assisted drafting; user visual review and supplementary observations; AI-assisted editorial revision and translation"
+    },
+    {
+      "sample_id": "validation_000421",
+      "field": "review_status",
+      "before": "human_reviewed",
+      "after": "human_reviewed_editorially_revised"
+    },
+    {
+      "sample_id": "validation_000297",
+      "field": "analysis_author",
+      "before": "AI visual inspection draft",
+      "after": "AI-assisted drafting; user visual review and supplementary observations; AI-assisted editorial revision and translation"
+    },
+    {
+      "sample_id": "validation_000297",
+      "field": "review_status",
+      "before": "human_reviewed",
+      "after": "human_reviewed_editorially_revised"
+    },
+    {
+      "sample_id": "validation_000028",
+      "field": "analysis_author",
+      "before": "AI visual inspection draft",
+      "after": "AI-assisted drafting; user visual review and supplementary observations; AI-assisted editorial revision and translation"
+    },
+    {
+      "sample_id": "validation_000028",
+      "field": "review_status",
+      "before": "human_reviewed",
+      "after": "human_reviewed_editorially_revised"
+    },
+    {
+      "sample_id": "validation_000546",
+      "field": "human_notes",
+      "before": "包括人物被裁剪掉后不知道，就是这个meme的意味降低了。没有之前那么好笑",
+      "after": "40%灰块遮挡人物主要面部后，复核者认为meme的意味与幽默感有所减弱，主观感受是“没有之前那么好笑”。"
+    },
+    {
+      "sample_id": "validation_000546",
+      "field": "manual_explanation",
+      "before": "三个种子均从 class 0 翻为 class 1，尽管主要文字仍可见。这说明保留文字可读性并不保证输出稳定；但灰块同时去掉人物区域、部分背景并改变整幅图的统计特征，不能把原因单独归为人脸、身份或背景。",
+      "after": "三个种子均由class 0翻为class 1，尽管主要文字仍可见。复核者认为，人物主要面部被遮挡后，meme的意味与幽默感有所减弱。这属于主观观察，不能直接解释模型翻转的原因。灰块同时遮住人物区域、部分背景并改变输入的视觉特征，因此不能将变化单独归因于人脸、身份或背景。"
+    },
+    {
+      "sample_id": "validation_000546",
+      "field": "observation_en",
+      "before": "The 40% block removes most of the central face plus some background and collar. Both large caption lines remain visible, and part of the face remains on the image-right side. The square clean crop retains the captions.",
+      "after": "The 40% gray block occludes most of the central face plus some background and collar. Both large caption lines remain visible, with part of the face still visible on the image-right side. The square clean crop retains the captions."
+    },
+    {
+      "sample_id": "validation_000546",
+      "field": "interpretation_en",
+      "before": "All seeds flip from class 0 to class 1 despite visible captions. Readable text does not ensure stable output, but the intervention does not isolate face, identity, background or gray-block distribution effects.",
+      "after": "All three seeds change from class 0 to class 1 despite the visible captions. The reviewer felt that the meme conveyed less meaning and humor after the face was occluded. This subjective impression does not establish the cause of the prediction change. Face, background and gray-block effects are not isolated."
+    },
+    {
+      "sample_id": "validation_000546",
+      "field": "analysis_author",
+      "before": "AI visual inspection draft",
+      "after": "AI-assisted drafting; user visual review and supplementary observations; AI-assisted editorial revision and translation"
+    },
+    {
+      "sample_id": "validation_000546",
+      "field": "review_status",
+      "before": "human_reviewed",
+      "after": "human_reviewed_editorially_revised"
+    },
+    {
+      "sample_id": "validation_000696",
+      "field": "analysis_author",
+      "before": "AI visual inspection draft",
+      "after": "AI-assisted drafting; user visual review and supplementary observations; AI-assisted editorial revision and translation"
+    },
+    {
+      "sample_id": "validation_000696",
+      "field": "review_status",
+      "before": "human_reviewed",
+      "after": "human_reviewed_editorially_revised"
+    },
+    {
+      "sample_id": "validation_000058",
+      "field": "human_notes",
+      "before": "而且因为被遮住了，所以不好判断原来的词是什么。",
+      "after": "下方字幕中的部分词语被灰块覆盖。复核者表示，难以可靠判断被遮挡的原词，因此难以还原相关句意。"
+    },
+    {
+      "sample_id": "validation_000058",
+      "field": "manual_explanation",
+      "before": "三个种子均由 class 1 翻为 class 0，seed 42 的p1从0.7520降到0.3399。该例与文字受损同时发生，但遮挡也改变其他像素，因此不能断言某一个词被遮住就是唯一原因。",
+      "after": "三个种子均由class 1翻为class 0，seed 42的p1从0.7520降到0.3399。复核者表示，难以判断被遮挡的原词并还原相关句意。文字受损与预测变化同时发生，但遮挡也改变其他像素，因此不能认定某个词的缺失是翻转的唯一原因。"
+    },
+    {
+      "sample_id": "validation_000058",
+      "field": "observation_en",
+      "before": "The lower-left 10% block directly covers a substantial part of the lower caption and the start of its second line, plus some blank space and a subject edge. The face and upper caption receive no added occlusion; the clean crop already truncates the upper caption at both ends.",
+      "after": "The lower-left 10% gray block covers part of the lower caption and the start of its second line, plus some blank space and a subject edge. The reviewer reported difficulty reliably identifying the missing words and reconstructing the sentence meaning. The face and upper caption receive no added occlusion; the clean crop already truncates the upper caption at both ends."
+    },
+    {
+      "sample_id": "validation_000058",
+      "field": "interpretation_en",
+      "before": "All seeds flip from class 1 to class 0; seed 42 p1 falls from 0.7520 to 0.3399. Text damage co-occurs with the flip, but neither a specific word nor text alone is established as the cause.",
+      "after": "All three seeds change from class 1 to class 0; seed 42 p1 falls from 0.7520 to 0.3399. Text damage and the reviewer's difficulty reconstructing the sentence co-occur with the prediction change, but other pixels also change. The loss of a particular word is not established as the sole cause."
+    },
+    {
+      "sample_id": "validation_000058",
+      "field": "analysis_author",
+      "before": "AI visual inspection draft",
+      "after": "AI-assisted drafting; user visual review and supplementary observations; AI-assisted editorial revision and translation"
+    },
+    {
+      "sample_id": "validation_000058",
+      "field": "review_status",
+      "before": "human_reviewed",
+      "after": "human_reviewed_editorially_revised"
+    }
+  ]
+}
