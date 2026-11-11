@@ -54,6 +54,6 @@ On 2026-11-10, `failure_cases/case_review_final.html` was expanded into a comple
 Second-member record / 第二位成员记录：Zhihan Zhu, 2026-11-11, Windows 10, Intel i7-12700K, CPU (8 threads). Full 699 × 8 × 3 evaluation: **COMPARISON OK**, zero label disagreements, zero Macro-F1 difference; maximum probability difference **1.16e-5**. Commands, image checks and nonblocking notes / 命令、图片核验及非阻断备注：[Second_Member_Review_Zhihan_20261110.md](Second_Member_Review_Zhihan_20261110.md).
 
 
-Personal visual confirmation / 本人人工确认：**Zhihan Zhu** has personally checked the **six-sample perturbation preview sheet** and **all eight cases in the complete Chinese-English reader**, and confirmed in this chat that there are no other issues. The earlier program rerun remains Codex-assisted; this is a separate personal visual confirmation. [Confirmation record](Human_Confirmation_Zhihan_20261110.json).
+Personal visual confirmation / 人工确认：**Zhihan Zhu** checked the **six-sample perturbation preview sheet** and **all eight cases in the complete Chinese-English reader**, and confirmed in this chat that there are no other issues. The earlier program rerun remains Codex-assisted; this is a separate personal visual confirmation. [Confirmation record](Human_Confirmation_Zhihan_20261110.json).
 
-**Zhihan Zhu** 已本人检查 **6 张图片的扰动预览图**及 **8 个失败案例的完整中英双语阅读版**，并在本聊天确认均无其他问题。先前程序复跑仍记录为 Codex 辅助，本次为独立的本人图片复核确认。[确认记录](Human_Confirmation_Zhihan_20261110.json)。两组协议确认、GitHub Review 提交及 PR 合并仍单独处理。
+**Zhihan Zhu** 已检查 **6 张图片的扰动预览图**及 **8 个失败案例的完整中英双语阅读版**，并在本聊天确认均无其他问题。先前程序复跑仍记录为 Codex 辅助，本次为独立的人工图片复核确认。[确认记录](Human_Confirmation_Zhihan_20261110.json)。两组协议确认、GitHub Review 提交及 PR 合并仍单独处理。
