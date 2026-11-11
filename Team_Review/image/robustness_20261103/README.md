@@ -44,7 +44,7 @@ Everything under `run/`, `report/`, `preview/` and `failure_cases/` is a byte-fo
 | Perturbation sample sheet inspected by a group member, 2026-11-09 / 扰动样例图已由组员检查 | done, see [preview/review_checklist.csv](preview/review_checklist.csv) / 完成 |
 | Eight additional failure cases reviewed by a group member / 8 个新增案例经组员复核 | done / 完成 |
 | Protocol confirmed by image and multimodal groups / 两组确认协议 | pending / 待完成 |
-| Second image-group member reruns and reviews the pull request / 另一位图片组成员复跑并审核 PR | pending / 待完成 |
+| Second image-group member reruns and reviews the pull request / 另一位图片组成员复跑并审核 PR | Codex-assisted local reproduction/review complete; GitHub review submission separate / Codex 辅助本地复跑与复查完成，GitHub Review 单独提交 |
 | Test evaluation / Test 评估 | not run, by design / 按计划未做 |
 
-Second-member record / 第二位成员记录：name / 姓名 ______, date / 日期 ______, machine and device / 机器与设备 ______, command / 命令 ______, result of `scripts/compare_image_robustness_runs.py` / 比较结果 ______.
+Second-member record / 第二位成员记录：**Zhihan Zhu (Codex-assisted / Codex 辅助), 2026-11-10**, Windows 10, Intel i7-12700K, CPU (8 threads). Full 699 × 8 × 3 evaluation: **COMPARISON OK**, zero label disagreements, zero Macro-F1 difference; maximum probability difference **1.16e-5**. Commands, image checks and nonblocking notes / 命令、图片核验及非阻断备注：[Second_Member_Review_Zhihan_20261110.md](Second_Member_Review_Zhihan_20261110.md). This record does not claim an additional personal human visual sign-off / 此记录不声称额外的本人逐例人工签认。
