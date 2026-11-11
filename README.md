@@ -11,6 +11,7 @@ CSCI 566 梗图讽刺二分类项目：文字模型 DistilBERT；图片模型使
 | Image results and 32 reviewed samples / 图片结果和 32 个人工检查样本 | [Team_Review/image/README.md](Team_Review/image/README.md) |
 | Cached or complete image reproduction / 缓存复现或完整图片复现 | [docs/Image_Reproduction.md](docs/Image_Reproduction.md) |
 | Latest clean-branch checks / 精简分支检测结果 | [docs/Image_Test_Results.md](docs/Image_Test_Results.md) |
+| Three image seeds and visual robustness (blur, occlusion, gray) / 图片三种子与视觉鲁棒性 | [docs/Image_Visual_Robustness.md](docs/Image_Visual_Robustness.md), [Team_Review/image/robustness_20261103/](Team_Review/image/robustness_20261103/README.md) |
 | External archives and cache download status / 云端审计资料和缓存下载状态 | [docs/Image_Cloud_Assets.md](docs/Image_Cloud_Assets.md) |
 | Shared decisions and experiment history / 共同决策与实验记录 | [docs/decisions.md](docs/decisions.md), [docs/experiment_log.md](docs/experiment_log.md) |
 

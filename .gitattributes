@@ -2,3 +2,10 @@
 Team_Review/image/manual_review/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 Team_Review/image/images/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 outputs/image/20261006_code_fixes_validation_v2/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Robustness evidence is checked by SHA-256 in its manifests; keep its bytes stable too.
+Team_Review/image/robustness_20261103/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+outputs/image/mac_seed42_20261103_173602/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+outputs/image/mac_seed43_20261103_173912/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+outputs/image/mac_seed44_20261103_173912/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+configs/robustness/visual_v1_proposed.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+src/image/visual_perturbations.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

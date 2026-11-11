@@ -1,0 +1,69 @@
+{
+  "scope": "Supplementary uncertainty analysis of saved validation predictions; image linear head only.",
+  "n_samples": 699,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "conditions": [
+    "clean",
+    "blur_sigma1",
+    "blur_sigma2",
+    "blur_sigma4",
+    "occlusion_10",
+    "occlusion_25",
+    "occlusion_40",
+    "gray"
+  ],
+  "class_counts": {
+    "0": 161,
+    "1": 538
+  },
+  "bootstrap_resamples": 5000,
+  "permutations": 5000,
+  "generator_seed": 20261109,
+  "interval": "2.5th to 97.5th percentile of the three-seed mean over paired sample resamples; the same resampled sample IDs are used for every seed and condition",
+  "drop_definition": "clean minus perturbed, paired within each resample and seed",
+  "chance_reference": "Macro-F1 of the saved predicted labels against permuted labels",
+  "rate_matched_definition": "class 0 is assigned to as many lowest-probability samples as that seed predicts as class 0 on clean; uses no labels; diagnostic only, never a reported score",
+  "limits": [
+    "Checkpoints were selected by best validation Macro-F1 on this same split, so clean scores are optimistic and drops are biased upward; nothing here corrects for that selection.",
+    "Fixed checkpoints and one occlusion placement per sample (perturbation seed 2026); no multiple-comparison correction.",
+    "Gray input gives one identical prediction for every sample, so AUROC and the rate-matched score are undefined (NaN) and its Macro-F1 equals a constant-class baseline by construction."
+  ],
+  "training_performed": false,
+  "test_scored": false,
+  "threshold_tuned": false,
+  "input_sha256": {
+    "predictions/clean/seed42.csv": "89bfe240f79337b698a5a5e39eba6ebfb1bb692de35edf6969e3e385ba853d26",
+    "predictions/clean/seed43.csv": "8b38081a91164821f29fc57f742be1e410436dbb5b79ad4a1cbb4cc31533fea3",
+    "predictions/clean/seed44.csv": "3c265cc8acefbb8e3b9821d396718dd13d50ce09ba014d0fd30bb4165c4a37df",
+    "predictions/blur_sigma1/seed42.csv": "c1bad7ea6df411ae58788c8e2f699e780cfebd683c8ec8acdf2729f39e9bcefa",
+    "predictions/blur_sigma1/seed43.csv": "d71a0807db4252bf9cac347dc79250359c1ee0b90fd88b25582535e3c9cca42d",
+    "predictions/blur_sigma1/seed44.csv": "0e1e759a2c478efcd2ee338fc2a8b0c4654e6e5f5dc424ee20d0141308875370",
+    "predictions/blur_sigma2/seed42.csv": "e51e38fddfeb556ba917ceda4a656a01f46497435cc30c3d219f161fc5a5ef0e",
+    "predictions/blur_sigma2/seed43.csv": "98a2177ce36b085e4cde7c2d7ced275c5149815e7e57a270e18ff6f9cd180706",
+    "predictions/blur_sigma2/seed44.csv": "c17b61158db1bc748ab01550d28e3102d5c867989deddee5540df831c6750eee",
+    "predictions/blur_sigma4/seed42.csv": "1be68a332ccaff76d52bec0ff4b91044ca4efcd6e3d849402771f4a46752a6bd",
+    "predictions/blur_sigma4/seed43.csv": "866d5f795f06b58c8b2e19dec8a49f48de8416eaccc0875a8c33b81083d7fa12",
+    "predictions/blur_sigma4/seed44.csv": "bd73a85c6b00fc00b9c61b09b22535db248db73a7da5b23a2246032897dec72a",
+    "predictions/occlusion_10/seed42.csv": "575abaafd87082f41b444b6ad8fccbd10b6e15d644d1fa9af8bdc88b9f2c4031",
+    "predictions/occlusion_10/seed43.csv": "6ed30e253c18f178e0e0920f1c4d2d8f7c848f1af85657d29ec5bcbebcc7795c",
+    "predictions/occlusion_10/seed44.csv": "0427c3f4788e478f031e347dda02727968962aebb28cfc9dacf7589520388c99",
+    "predictions/occlusion_25/seed42.csv": "53becc164e809062f20c752de5ebb845a604f2e81002888cf31504c9c954c211",
+    "predictions/occlusion_25/seed43.csv": "fb956266f103ab880d424b88b139dd7493b1b661374e92fdcb574579e8e9f0f9",
+    "predictions/occlusion_25/seed44.csv": "d58ad1409a35a6ffd167d8d5f3e5ef668d2e0b3081f4a262bcc9cb1da4a00f81",
+    "predictions/occlusion_40/seed42.csv": "e8103330caaca0e2ffb34768d9b8db0bf8f3cd56a6edf5d25471cec6f04dcefd",
+    "predictions/occlusion_40/seed43.csv": "810ee453a9ff478d3766edfd15b6e575dddf7aa33667856c3d7df6319e994ac5",
+    "predictions/occlusion_40/seed44.csv": "448af2285b013354c64616883b5fe9c03d9e713ae337f900510a4fcf3ccf56db",
+    "predictions/gray/seed42.csv": "494a7f965f4aad6c8c1cc8bce97c67c57e79b6da7a502bc7b9a83d15ef105f01",
+    "predictions/gray/seed43.csv": "14f446f4452a26f9b18358c459a7500e532d7e48c2370de048ba0e792b664091",
+    "predictions/gray/seed44.csv": "06a0574ea962fc6a32ea4f76c77600533007d2e8ca274be62e6c7bfdef99c4c9"
+  },
+  "output_sha256": {
+    "per_seed.csv": "6ff13d970b4a7ce4208ffc49114726c77872f274ddb03979d19e30a807068e06",
+    "summary.csv": "3ad5b8a43719f0d90c2c2a9b05a086f825bad26fe60342ea1c445135dd3f4844",
+    "uncertainty_curves.png": "1eab4e0866c546f30855f9afd1576a5ec9d3f27a891eadf039a469ddae11f0b0"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "protocol_version": "visual_v1_proposed",
+  "status": "Proposed protocol for image and multimodal groups to confirm",
+  "scope": "Validation only; frozen existing checkpoints; no training or test scoring",
+  "input": {
+    "conversion": "Repository load_image; palette transparency converted through RGBA to RGB",
+    "processor": "openai/clip-vit-base-patch32",
+    "revision_requested": "3d74acf",
+    "geometry": "Official CLIP shortest-edge resize to224 with bicubic interpolation, then center crop224x224",
+    "perturbation_stage": "After resize and center crop; before CLIP channel normalization",
+    "pixel_representation": "float32 RGB in [0,1]; no additional uint8 quantization for inference",
+    "clean_control": "Use the official processor's original normalized tensor exactly",
+    "implementation": "For perturbations only, invert CLIP channel normalization to obtain RGB, perturb, then normalize again"
+  },
+  "gaussian_blur": {
+    "sigma_pixels": [1, 2, 4],
+    "kernel_sizes": [7, 13, 25],
+    "kernel_formula": "2*ceil(3*sigma)+1",
+    "padding": "reflect"
+  },
+  "occlusion": {
+    "area_fractions": [0.1, 0.25, 0.4],
+    "masked_pixels_at_224x224": [5018, 12544, 20070],
+    "shape": "Near-square contiguous block with a partial final row where necessary",
+    "fill_rgb": [128, 128, 128],
+    "position": "SHA256(perturbation_seed + NUL + sample_id), two uint64 quantiles mapped to valid top-left positions",
+    "severity_relationship": "Same hash quantiles at each strength; masks need not be nested"
+  },
+  "missing_image_proxy": {
+    "rgb": [128, 128, 128],
+    "size": [224, 224],
+    "interpretation": "Uniform gray visual input encoded by CLIP; not feature zeroing or image-branch removal"
+  },
+  "perturbation_seed": 2026,
+  "training_seeds": [42, 43, 44],
+  "text_input": "Unchanged in multimodal comparisons",
+  "primary_report": "Macro F1 and clean-minus-perturbed drop, mean and sample standard deviation across training seeds",
+  "class_0_report": "Precision, recall and F1, with paired clean-minus-perturbed changes",
+  "random_replacement": "Separate label-free diagnostic: prediction flip rate and signed/absolute probability changes only",
+  "interpretation_limit": "Meme images contain embedded text; visual blur and masking can also damage this text. Do not conclude background-only visual reliance."
+}

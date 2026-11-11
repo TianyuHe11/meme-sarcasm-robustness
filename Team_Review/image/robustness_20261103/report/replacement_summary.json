@@ -1,0 +1,8 @@
+{
+  "flip_rate_mean": 0.46638054363376247,
+  "flip_rate_std": 0.02759270604003707,
+  "mean_absolute_probability_change_mean": 0.2088155234832109,
+  "mean_absolute_probability_change_std": 0.03189468121405053,
+  "mean_signed_probability_change_mean": 0.0,
+  "mean_signed_probability_change_std": 0.0
+}

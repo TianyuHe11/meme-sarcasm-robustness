@@ -66,3 +66,36 @@ outputs/image/20261006_code_fixes_validation_v2/*
 !outputs/image/20261006_code_fixes_validation_v2/training_log.csv
 !outputs/image/20261006_code_fixes_validation_v2/confusion_matrix_validation.png
 external/
+
+# Formal three-seed image baseline (2026-11-03, Mac/MPS): three small linear heads and
+# their run records, versioned so the robustness evaluation can be replayed after checkout.
+!checkpoints/image/mac_seed42_20261103_173602/
+!checkpoints/image/mac_seed42_20261103_173602/best.pt
+!checkpoints/image/mac_seed43_20261103_173912/
+!checkpoints/image/mac_seed43_20261103_173912/best.pt
+!checkpoints/image/mac_seed44_20261103_173912/
+!checkpoints/image/mac_seed44_20261103_173912/best.pt
+!outputs/image/mac_seed42_20261103_173602/
+outputs/image/mac_seed42_20261103_173602/*
+!outputs/image/mac_seed42_20261103_173602/README.md
+!outputs/image/mac_seed42_20261103_173602/config.json
+!outputs/image/mac_seed42_20261103_173602/metrics_validation.json
+!outputs/image/mac_seed42_20261103_173602/predictions_validation.csv
+!outputs/image/mac_seed42_20261103_173602/training_log.csv
+!outputs/image/mac_seed42_20261103_173602/confusion_matrix_validation.png
+!outputs/image/mac_seed43_20261103_173912/
+outputs/image/mac_seed43_20261103_173912/*
+!outputs/image/mac_seed43_20261103_173912/README.md
+!outputs/image/mac_seed43_20261103_173912/config.json
+!outputs/image/mac_seed43_20261103_173912/metrics_validation.json
+!outputs/image/mac_seed43_20261103_173912/predictions_validation.csv
+!outputs/image/mac_seed43_20261103_173912/training_log.csv
+!outputs/image/mac_seed43_20261103_173912/confusion_matrix_validation.png
+!outputs/image/mac_seed44_20261103_173912/
+outputs/image/mac_seed44_20261103_173912/*
+!outputs/image/mac_seed44_20261103_173912/README.md
+!outputs/image/mac_seed44_20261103_173912/config.json
+!outputs/image/mac_seed44_20261103_173912/metrics_validation.json
+!outputs/image/mac_seed44_20261103_173912/predictions_validation.csv
+!outputs/image/mac_seed44_20261103_173912/training_log.csv
+!outputs/image/mac_seed44_20261103_173912/confusion_matrix_validation.png
