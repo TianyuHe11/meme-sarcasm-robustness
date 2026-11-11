@@ -6,14 +6,14 @@
   "user_reviewed_cases": 8,
   "reviewer_name": "",
   "reviewer_name_omitted_by_user": true,
-  "post_edit_human_review_claimed": false,
+  "post_edit_human_review_claimed": true,
   "source_csv_sha256": "a9dde89f8a4076d1ba7754c7c48bbcbac4d90dcbe9c7cc6abcee0b54f524ebfe",
   "prediction_fields_unchanged": true,
   "original_data_unchanged": true,
   "protocol_status": "proposed_unconfirmed",
   "files_sha256": {
     "case_predictions.csv": "ecda40028e945f0566270f2498e96fd49df37ce896daa199bbd5dfd3965d9058",
-    "case_review_final.html": "746c0e852c27c81b80d67492897dad64b659b7dc9f6f2c805cfc5c0c61a2539f",
+    "case_review_final.html": "ddcfda951d90a60f09cde7ea0d2f10d84131ffd5a2b1e7d2f1e0519d533a5ead",
     "editorial_changes.json": "f03376dffde079c7ef5e225701255acb797ef59354915b768f1409d7e18ec321",
     "images/validation_000028__clean.png": "e0515a903b3286a96538c598674c1c40ba8532d3d4441f0511eba7887e708ff7",
     "images/validation_000028__occlusion_25.png": "2648a6c92b7103e96d1b47dc3983f98c2cf8229bbd8a4f9e8106ee9a5b552a19",
@@ -40,6 +40,39 @@
     "images/validation_000696__clean.png": "2856c1d1c933460389fd016c9fdb3def62f64de30f6733cee1063b1cf6d18fdd",
     "images/validation_000696__original.png": "b9b504bce180df315578b87a1c2b3bc8580e8a19321569d884969c4251f7d23c",
     "visual_failure_cases_final.csv": "45f0fe5619d5982c9d1e5fe8b9ac8cb521d3f34996a68b75ebcf19591b80bd9f",
-    "说明_中英文.txt": "15a93daea4ccafbcba8795022ce4dbc5a40075195bdccf75a961c3926b4f7e71"
-  }
+    "说明_中英文.txt": "8a7aabefcfc4bc004f947644f4ef673af94556495d612e8025981e461ca35d18"
+  },
+  "presentation_updates": [
+    {
+      "date": "2026-11-10",
+      "change": "Complete Chinese-English pairing of page introduction, provenance, case titles, captions, tables and every analysis field",
+      "previous_html_sha256": "746c0e852c27c81b80d67492897dad64b659b7dc9f6f2c805cfc5c0c61a2539f",
+      "html_sha256": "1c069ddf26784535421613f493f6d051eb8522e1522d72cd5193fe03a4fe56c2",
+      "source_csvs_changed": false,
+      "images_changed": false,
+      "prediction_values_changed": false,
+      "additional_human_review_claimed": false
+    },
+    {
+      "date": "2026-11-10",
+      "change": "Record Zhihan Zhu personal confirmation; update provenance/banner only, without changing any case article",
+      "previous_html_sha256": "1c069ddf26784535421613f493f6d051eb8522e1522d72cd5193fe03a4fe56c2",
+      "html_sha256": "ddcfda951d90a60f09cde7ea0d2f10d84131ffd5a2b1e7d2f1e0519d533a5ead",
+      "additional_human_review_claimed": true,
+      "confirmation_record": "../Human_Confirmation_Zhihan_20261110.json",
+      "source_csvs_changed": false,
+      "images_changed": false,
+      "prediction_values_changed": false
+    }
+  ],
+  "post_edit_human_review": {
+    "reviewer": "Zhihan Zhu",
+    "confirmation_record": "../Human_Confirmation_Zhihan_20261110.json",
+    "date": "2026-11-10",
+    "timezone": "America/Los_Angeles",
+    "scope": "All eight cases after complete bilingual reader update",
+    "reviewed_html_sha256": "1c069ddf26784535421613f493f6d051eb8522e1522d72cd5193fe03a4fe56c2",
+    "result": "Personally confirmed; no other issues reported"
+  },
+  "review_attribution_note": "Top-level blank reviewer_name fields preserve the original case-table attribution; the additional personal confirmation is recorded separately in post_edit_human_review."
 }

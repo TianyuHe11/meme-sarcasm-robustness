@@ -7,8 +7,8 @@ PR #4 的数值复现**通过**，检查版本为 `35b550b24237042582fd42a300a3f
 ## Reviewer and environment / 复查人和环境
 
 - Reviewer / 复查人：**Zhihan Zhu**, with Codex assistance / Codex 辅助。
-- Execution and code/image inspection were performed by Codex on Zhihan's machine. This is not a claim that Zhihan personally performed an additional visual sign-off on all eight cases. The original case-review attribution is unchanged.
-- 命令执行、代码与图片检查由 Codex 在 Zhihan 的电脑上完成，不声称 Zhihan 本人又逐例进行了额外人工签认。原案例表中的人工复核来源记录未改。
+- Program execution and the initial code/image checks were performed with Codex on Zhihan's machine. Zhihan subsequently personally confirmed all six previews and all eight cases in the complete bilingual reader, reporting no other issues. The original case-review attribution is unchanged.
+- 程序执行与最初的代码、图片检查由 Codex 在 Zhihan 的电脑上完成。随后 Zhihan 本人确认已检查 6 张预览和 8 个完整双语案例，均无其他问题。原案例表的人工复核来源记录未改。
 - Date / 日期：2026-11-10 (America/Los_Angeles).
 - Windows 10 build 19045; Intel Core i7-12700K; **CPU inference, 8 threads**, batch size 32. No CUDA/MPS substitution was added to the evaluator. Full evaluation took 155.8 seconds.
 - Windows 10 build 19045，Intel Core i7-12700K，**CPU 推理、8 线程**、batch size 32。未修改评估器以启用 CUDA/MPS；完整评估耗时 155.8 秒。
@@ -40,6 +40,12 @@ seed 42、43、44 的 clean Macro-F1 分别为 0.526579、0.530247、0.532770。
 The eight original/clean/perturbed triplets were inspected with Codex. Their descriptions separate crop loss from new perturbation and avoid claiming an isolated causal feature. In particular, 000325 loses caption content before blur, 000028 loses most captions during clean cropping, 000297's added block covers the face rather than the lower caption, and 000058 directly loses lower-caption pixels. The existing explanations for 000267, 000421, 000546 and 000696 are also consistent with the displayed images. Dataset labels were retained; this review does not relabel samples.
 
 Codex 已查看 8 组原图/clean/扰动图。现有说明区分了裁剪损失与新增扰动，没有把相关性直接写成单一原因。000325 的部分文字在模糊前已被裁掉，000028 的主要标题在 clean 阶段已裁去，000297 新增遮挡集中在面部而非底部字幕，000058 则直接损伤下方字幕。000267、000421、000546、000696 的说明也与展示图片相符。保留数据集标签，本次不重新标注样本。
+
+## Subsequent personal visual confirmation / 后续本人人工确认
+
+Zhihan Zhu explicitly confirmed in this chat that they personally reviewed the six-sample perturbation preview sheet and all eight cases after the complete Chinese-English update, with no other issues reported. [The confirmation record](Human_Confirmation_Zhihan_20261110.json) binds this statement to the reviewed preview and reader hashes. The numerical run and the personal visual check remain separately attributed. This does not constitute joint protocol confirmation or a submitted GitHub review.
+
+Zhihan Zhu 已在本聊天明确确认，本人检查了 6 张图片的扰动预览图，以及补齐中英对照后的全部 8 个案例，均无其他问题。[确认记录](Human_Confirmation_Zhihan_20261110.json)记录了对应图片与阅读页哈希。程序复跑与本人图片检查分别注明来源；此确认不代替两组共同确认协议或 GitHub Review 提交。
 
 ## Nonblocking notes / 非阻断备注
 

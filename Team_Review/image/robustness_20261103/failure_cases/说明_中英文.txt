@@ -35,3 +35,9 @@ images/：原图副本、clean输入与扰动图。
 AI说明采用制作来源记录。已提供的两周计划没有指定AI声明格式，本文件不声称满足未提供的课程专门声明要求。
 用户原始复核CSV保留在先前归档位置。本次未修改原始图片、预测、标签或旧32例分析；未新增训练或推理。
 exported_at保留用户原始导出时间（UTC），不要将其误作本轮编辑时间。
+
+追加阶段：第二位成员本人确认
+Zhihan Zhu 已在本聊天明确确认，本人检查了6张图片的扰动预览图和8个案例的完整中英双语阅读版，均无其他问题。本次确认与先前的程序复跑、AI辅助检查和原始案例表中的复核来源分开记录。原始CSV中的复核人姓名及其他字段未改。具体确认对象及哈希见 ../Human_Confirmation_Zhihan_20261110.json。协议仍为proposed_unconfirmed，GitHub Review和PR合并单独处理。
+
+Additional stage: second-member personal confirmation
+Zhihan Zhu explicitly confirmed in this chat that they personally checked the six-sample perturbation preview sheet and all eight cases in the complete Chinese-English reader, with no other issues reported. This confirmation is separate from the earlier program rerun, AI-assisted inspection and original case-table attribution. The original CSV reviewer name and all other CSV fields are unchanged. Reviewed artifacts and hashes are recorded in ../Human_Confirmation_Zhihan_20261110.json. The protocol remains proposed_unconfirmed; GitHub review submission and PR merging are separate actions.

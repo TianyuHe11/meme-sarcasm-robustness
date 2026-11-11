@@ -1,7 +1,7 @@
 {
   "reviewed_commit": "35b550b24237042582fd42a300a3f28a8d8fdac7",
   "reviewer": "Zhihan Zhu",
-  "assistance": "Executed and inspected with Codex; not a claim of an additional personal human visual review",
+  "assistance": "Program reproduction and initial code/image inspection with Codex; subsequent personal visual confirmation by Zhihan Zhu is recorded separately.",
   "run_results": [
     {
       "name": "regression_tests",
@@ -399,5 +399,53 @@
     }
   },
   "protocol_status": "proposed_unconfirmed",
-  "merge_performed": false
+  "merge_performed": false,
+  "personal_visual_confirmation": {
+    "reviewer": "Zhihan Zhu",
+    "confirmation_date": "2026-11-10",
+    "timezone": "America/Los_Angeles",
+    "source": "Explicit user confirmation in this Codex chat",
+    "scope": [
+      {
+        "item": "Six-sample perturbation preview sheet",
+        "file": "preview/preview.png",
+        "sample_count": 6,
+        "sample_ids": [
+          "validation_000400",
+          "validation_000159",
+          "validation_000491",
+          "validation_000291",
+          "validation_000670",
+          "validation_000308"
+        ],
+        "sha256": "580dc7c378058ba6481baa71c26bef77dbfb615f6ea52e74b5f54ecf24b12c20",
+        "result": "Personally checked; no issues reported"
+      },
+      {
+        "item": "Complete Chinese-English eight-case reader",
+        "file": "failure_cases/case_review_final.html",
+        "case_count": 8,
+        "sample_ids": [
+          "validation_000267",
+          "validation_000325",
+          "validation_000421",
+          "validation_000297",
+          "validation_000028",
+          "validation_000546",
+          "validation_000696",
+          "validation_000058"
+        ],
+        "reviewed_html_sha256": "1c069ddf26784535421613f493f6d051eb8522e1522d72cd5193fe03a4fe56c2",
+        "result": "Personally checked after complete bilingual update; no other issues reported"
+      }
+    ],
+    "user_confirmation_zh": "我都人工确认完毕了；6 张图片的扰动预览图没有问题；8 个失败案例的阅读版改为中英双语版后也没有其他问题了。",
+    "program_execution": "Previous numerical reproduction and initial code/image checks were performed with Codex assistance; this is a separate personal visual confirmation.",
+    "protocol_status": "proposed_unconfirmed",
+    "protocol_agreement_claimed": false,
+    "test_scoring_performed": false,
+    "github_review_submission_claimed": false,
+    "reader_after_confirmation_sha256": "ddcfda951d90a60f09cde7ea0d2f10d84131ffd5a2b1e7d2f1e0519d533a5ead",
+    "reader_change_after_personal_review": "Only provenance/confirmation banner and its style were updated; all eight case articles remain byte-identical to the personally reviewed bilingual version."
+  }
 }
