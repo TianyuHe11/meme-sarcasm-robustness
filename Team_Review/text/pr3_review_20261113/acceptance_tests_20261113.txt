@@ -1,0 +1,25 @@
+Command: /usr/local/bin/python3 -m unittest discover -s tests -p test_text_pr3_review_verifier.py -v
+
+test_duplicate_id_rejected (test_text_pr3_review_verifier.ReviewVerifierAcceptanceTests.test_duplicate_id_rejected)
+Keep 699 rows but duplicate one ID; row count alone is insufficient. ... ok
+test_existing_output_preserved (test_text_pr3_review_verifier.ReviewVerifierAcceptanceTests.test_existing_output_preserved)
+The command must refuse to replace an existing evidence record. ... ok
+test_missing_data_directory_does_not_create_output (test_text_pr3_review_verifier.ReviewVerifierAcceptanceTests.test_missing_data_directory_does_not_create_output)
+Missing local data is an error, not a reason to create PASS evidence. ... ok
+test_missing_fixed_git_object_fails_without_download_command (test_text_pr3_review_verifier.ReviewVerifierAcceptanceTests.test_missing_fixed_git_object_fails_without_download_command)
+A missing local commit must fail before data access or a fetch call. ... ok
+test_modified_perturbed_text_rejected (test_text_pr3_review_verifier.ReviewVerifierAcceptanceTests.test_modified_perturbed_text_rejected)
+A single changed derived string must fail exact regeneration. ... ok
+test_nan_probability_rejected (test_text_pr3_review_verifier.ReviewVerifierAcceptanceTests.test_nan_probability_rejected)
+NaN must not slip through probability-range or threshold checks. ... ok
+test_original_artifacts_pass (test_text_pr3_review_verifier.ReviewVerifierAcceptanceTests.test_original_artifacts_pass)
+The unmodified controls must pass before corruption rejection is useful. ... ok
+test_true_label_mismatch_rejected (test_text_pr3_review_verifier.ReviewVerifierAcceptanceTests.test_true_label_mismatch_rejected)
+A saved truth label cannot disagree with the same sample's metadata. ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.501s
+
+OK
+
+Exit code: 0

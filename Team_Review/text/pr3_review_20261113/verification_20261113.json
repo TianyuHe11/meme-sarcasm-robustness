@@ -1,0 +1,511 @@
+{
+  "status": "PASS",
+  "scope": "Saved prediction consistency and deterministic text generation only; review findings remain open.",
+  "checked_at_utc": "2026-11-14T06:40:28.362458+00:00",
+  "reviewed_pr_commit": "3a49aa86b21df06dbfb69a9418806a55d242e044",
+  "checker_checkout_commit": "c9c3ad5785abaaf4256688f6127250e0e9810a0e",
+  "checker_python_version": "3.12.4",
+  "checker_platform": "macOS-14.8.9-arm64-arm-64bit",
+  "saved_metric_absolute_tolerance": 5.00001e-07,
+  "runs": {
+    "teammate_reference": {
+      "rows": 699,
+      "actual_label_counts": {
+        "0": 161,
+        "1": 538
+      },
+      "predicted_label_counts": {
+        "0": 224,
+        "1": 475
+      },
+      "positive_label": 1,
+      "TN": 48,
+      "FP": 113,
+      "FN": 176,
+      "TP": 362,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          48,
+          113
+        ],
+        [
+          176,
+          362
+        ]
+      ],
+      "correct": 410,
+      "incorrect": 289,
+      "recomputed_metrics": {
+        "accuracy": 0.586552217453505,
+        "precision_0": 0.21428571428571427,
+        "recall_0": 0.2981366459627329,
+        "f1_0": 0.24935064935064935,
+        "precision_1": 0.7621052631578947,
+        "recall_1": 0.6728624535315985,
+        "f1_1": 0.7147087857847977,
+        "macro_f1": 0.4820297175677235
+      },
+      "best_logged_epoch": 3
+    },
+    "local_old_original_environment": {
+      "rows": 699,
+      "actual_label_counts": {
+        "0": 161,
+        "1": 538
+      },
+      "predicted_label_counts": {
+        "0": 184,
+        "1": 515
+      },
+      "positive_label": 1,
+      "TN": 38,
+      "FP": 123,
+      "FN": 146,
+      "TP": 392,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          38,
+          123
+        ],
+        [
+          146,
+          392
+        ]
+      ],
+      "correct": 430,
+      "incorrect": 269,
+      "recomputed_metrics": {
+        "accuracy": 0.6151645207439199,
+        "precision_0": 0.20652173913043478,
+        "recall_0": 0.2360248447204969,
+        "f1_0": 0.22028985507246376,
+        "precision_1": 0.7611650485436893,
+        "recall_1": 0.7286245353159851,
+        "f1_1": 0.7445394112060779,
+        "macro_f1": 0.48241463313927085
+      },
+      "best_logged_epoch": 3
+    },
+    "local_old_same_environment_repeat": {
+      "rows": 699,
+      "actual_label_counts": {
+        "0": 161,
+        "1": 538
+      },
+      "predicted_label_counts": {
+        "0": 183,
+        "1": 516
+      },
+      "positive_label": 1,
+      "TN": 38,
+      "FP": 123,
+      "FN": 145,
+      "TP": 393,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          38,
+          123
+        ],
+        [
+          145,
+          393
+        ]
+      ],
+      "correct": 431,
+      "incorrect": 268,
+      "recomputed_metrics": {
+        "accuracy": 0.6165951359084406,
+        "precision_0": 0.20765027322404372,
+        "recall_0": 0.2360248447204969,
+        "f1_0": 0.22093023255813954,
+        "precision_1": 0.7616279069767442,
+        "recall_1": 0.7304832713754646,
+        "f1_1": 0.74573055028463,
+        "macro_f1": 0.4833303914213848
+      },
+      "best_logged_epoch": 3
+    },
+    "local_old_locked_environment": {
+      "rows": 699,
+      "actual_label_counts": {
+        "0": 161,
+        "1": 538
+      },
+      "predicted_label_counts": {
+        "0": 184,
+        "1": 515
+      },
+      "positive_label": 1,
+      "TN": 38,
+      "FP": 123,
+      "FN": 146,
+      "TP": 392,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          38,
+          123
+        ],
+        [
+          146,
+          392
+        ]
+      ],
+      "correct": 430,
+      "incorrect": 269,
+      "recomputed_metrics": {
+        "accuracy": 0.6151645207439199,
+        "precision_0": 0.20652173913043478,
+        "recall_0": 0.2360248447204969,
+        "f1_0": 0.22028985507246376,
+        "precision_1": 0.7611650485436893,
+        "recall_1": 0.7286245353159851,
+        "f1_1": 0.7445394112060779,
+        "macro_f1": 0.48241463313927085
+      },
+      "best_logged_epoch": 3
+    },
+    "local_refactored_locked_environment": {
+      "rows": 699,
+      "actual_label_counts": {
+        "0": 161,
+        "1": 538
+      },
+      "predicted_label_counts": {
+        "0": 162,
+        "1": 537
+      },
+      "positive_label": 1,
+      "TN": 32,
+      "FP": 129,
+      "FN": 130,
+      "TP": 408,
+      "confusion_matrix_true_rows_predicted_columns": [
+        [
+          32,
+          129
+        ],
+        [
+          130,
+          408
+        ]
+      ],
+      "correct": 440,
+      "incorrect": 259,
+      "recomputed_metrics": {
+        "accuracy": 0.6294706723891274,
+        "precision_0": 0.19753086419753085,
+        "recall_0": 0.19875776397515527,
+        "f1_0": 0.19814241486068113,
+        "precision_1": 0.7597765363128491,
+        "recall_1": 0.758364312267658,
+        "f1_1": 0.7590697674418605,
+        "macro_f1": 0.47860609115127084
+      },
+      "best_logged_epoch": 3
+    }
+  },
+  "comparisons": {
+    "local_old_original_environment": {
+      "same_labels": 633,
+      "different_labels": 66,
+      "transitions": {
+        "true_0_from_0_to_1": 13,
+        "true_0_from_1_to_0": 3,
+        "true_1_from_0_to_1": 40,
+        "true_1_from_1_to_0": 10
+      },
+      "mean_absolute_probability_difference": 0.05139040851030227,
+      "max_absolute_probability_difference": 0.20406576991081238,
+      "macro_f1_delta": 0.0003849155715473507,
+      "within_D11_macro_f1_tolerance": true
+    },
+    "local_old_same_environment_repeat": {
+      "same_labels": 632,
+      "different_labels": 67,
+      "transitions": {
+        "true_0_from_0_to_1": 13,
+        "true_0_from_1_to_0": 3,
+        "true_1_from_0_to_1": 41,
+        "true_1_from_1_to_0": 10
+      },
+      "mean_absolute_probability_difference": 0.0513245300289899,
+      "max_absolute_probability_difference": 0.20427784323692322,
+      "macro_f1_delta": 0.0013006738536612827,
+      "within_D11_macro_f1_tolerance": true
+    },
+    "local_old_locked_environment": {
+      "same_labels": 633,
+      "different_labels": 66,
+      "transitions": {
+        "true_0_from_0_to_1": 13,
+        "true_0_from_1_to_0": 3,
+        "true_1_from_0_to_1": 40,
+        "true_1_from_1_to_0": 10
+      },
+      "mean_absolute_probability_difference": 0.05138954626814661,
+      "max_absolute_probability_difference": 0.20408424735069275,
+      "macro_f1_delta": 0.0003849155715473507,
+      "within_D11_macro_f1_tolerance": true
+    },
+    "local_refactored_locked_environment": {
+      "same_labels": 581,
+      "different_labels": 118,
+      "transitions": {
+        "true_0_from_0_to_1": 19,
+        "true_0_from_1_to_0": 3,
+        "true_1_from_0_to_1": 71,
+        "true_1_from_1_to_0": 25
+      },
+      "mean_absolute_probability_difference": 0.07822908115745103,
+      "max_absolute_probability_difference": 0.3023514747619629,
+      "macro_f1_delta": -0.003423626416452663,
+      "within_D11_macro_f1_tolerance": true
+    },
+    "old_first_vs_repeat": {
+      "same_labels": 698,
+      "different_labels": 1,
+      "transitions": {
+        "true_1_from_0_to_1": 1
+      },
+      "mean_absolute_probability_difference": 0.001457361832197132,
+      "max_absolute_probability_difference": 0.011715829372406006
+    },
+    "old_first_vs_locked": {
+      "same_labels": 699,
+      "different_labels": 0,
+      "transitions": {},
+      "mean_absolute_probability_difference": 6.294192930147883e-05,
+      "max_absolute_probability_difference": 0.0004423856735229492
+    }
+  },
+  "perturbations": {
+    "rows": 6291,
+    "conditions": 9,
+    "rows_per_condition": 699,
+    "seed": 2026,
+    "regenerated_text_mismatches": 0,
+    "reordered_and_global_rng_disturbed_mismatches": 0,
+    "original_text_labels_and_order_match_metadata": true,
+    "unchanged_by_condition": [
+      {
+        "perturbation": "char_delete",
+        "rate": 0.05,
+        "unchanged": 8,
+        "total": 699
+      },
+      {
+        "perturbation": "char_delete",
+        "rate": 0.1,
+        "unchanged": 1,
+        "total": 699
+      },
+      {
+        "perturbation": "char_delete",
+        "rate": 0.2,
+        "unchanged": 0,
+        "total": 699
+      },
+      {
+        "perturbation": "char_substitute",
+        "rate": 0.05,
+        "unchanged": 8,
+        "total": 699
+      },
+      {
+        "perturbation": "char_substitute",
+        "rate": 0.1,
+        "unchanged": 1,
+        "total": 699
+      },
+      {
+        "perturbation": "char_substitute",
+        "rate": 0.2,
+        "unchanged": 0,
+        "total": 699
+      },
+      {
+        "perturbation": "word_delete",
+        "rate": 0.05,
+        "unchanged": 256,
+        "total": 699
+      },
+      {
+        "perturbation": "word_delete",
+        "rate": 0.1,
+        "unchanged": 53,
+        "total": 699
+      },
+      {
+        "perturbation": "word_delete",
+        "rate": 0.2,
+        "unchanged": 9,
+        "total": 699
+      }
+    ],
+    "empty_input_examples_sample_id_x": [
+      {
+        "input": null,
+        "outputs_at_rate_0.1": {
+          "char_delete": "[NO_TEX]",
+          "char_substitute": "[0O_TEXT]",
+          "word_delete": "[NO_TEXT]"
+        }
+      },
+      {
+        "input": "",
+        "outputs_at_rate_0.1": {
+          "char_delete": "[NO_TEX]",
+          "char_substitute": "[0O_TEXT]",
+          "word_delete": "[NO_TEXT]"
+        }
+      },
+      {
+        "input": "   ",
+        "outputs_at_rate_0.1": {
+          "char_delete": "[NO_TEX]",
+          "char_substitute": "[0O_TEXT]",
+          "word_delete": "[NO_TEXT]"
+        }
+      },
+      {
+        "input": "[NO_TEXT]",
+        "outputs_at_rate_0.1": {
+          "char_delete": "[NO_TEX]",
+          "char_substitute": "[0O_TEXT]",
+          "word_delete": "[NO_TEXT]"
+        }
+      }
+    ]
+  },
+  "review_field_evidence": {
+    "finetuned_reference": {
+      "observed_columns": [
+        "condition",
+        "perturbation",
+        "rate",
+        "sample_id",
+        "true_label",
+        "clean_predicted_label",
+        "clean_probability_1",
+        "clean_correct",
+        "perturbed_predicted_label",
+        "perturbed_probability_1",
+        "original_text",
+        "perturbed_text",
+        "perturbed_correct",
+        "change_type",
+        "probability_change"
+      ],
+      "missing_identifiers": [
+        "model_name",
+        "perturbation_seed",
+        "seed",
+        "split"
+      ],
+      "rate_is_present_but_named_severity_in_team_rules": true
+    },
+    "frozen_seed42": {
+      "observed_columns": [
+        "condition",
+        "perturbation",
+        "rate",
+        "sample_id",
+        "true_label",
+        "clean_predicted_label",
+        "clean_probability_1",
+        "clean_correct",
+        "perturbed_predicted_label",
+        "perturbed_probability_1",
+        "original_text",
+        "perturbed_text",
+        "perturbed_correct",
+        "change_type",
+        "probability_change"
+      ],
+      "missing_identifiers": [
+        "model_name",
+        "perturbation_seed",
+        "seed",
+        "split"
+      ],
+      "rate_is_present_but_named_severity_in_team_rules": true
+    },
+    "shared_prediction_helper": {
+      "columns_from_source_ast": [
+        "sample_id",
+        "true_label",
+        "predicted_label",
+        "probability_1",
+        "model_name",
+        "split",
+        "seed"
+      ],
+      "missing_condition_fields": [
+        "perturbation",
+        "perturbation_seed",
+        "severity"
+      ],
+      "scope": "Helper schema extracted from code; per-condition exported prediction files were not read or regenerated."
+    }
+  },
+  "historical_execution": {
+    "source": "preserved 2026-11-12 repro.log, not a new training run",
+    "step_exit_codes": {
+      "env": 0,
+      "verify": 1,
+      "train": 0,
+      "evaluate": 0,
+      "verify_preds": 0
+    },
+    "all_historical_steps_passed": false,
+    "checkpoint_in_bundle": false
+  },
+  "limitations": [
+    "No training or model inference is performed by this checker; no Test data is read or scored.",
+    "The new-run checkpoint was not preserved in this evidence bundle; its inference cannot be replayed from the bundle.",
+    "The historical run did not capture its code commit or full package freeze in the execution log; source attribution also relies on the preserved review/worktree records.",
+    "All four local retrainings used seed 42; they are not independent training seeds.",
+    "Loss is compared with the training log, not recomputed from logits; PNG content is hashed, not visually verified.",
+    "The pinned perturbation module is repository code executed in memory; this is not an independent implementation of the perturbation algorithm.",
+    "Exact regeneration is checked on this Python version, not guaranteed across other versions.",
+    "The full robustness model predictions, aggregates and figures from the earlier agent audit are not reverified here.",
+    "PASS means these evidence checks succeeded; it does not close the three PR comments or approve the PR."
+  ],
+  "input_sha256": {
+    "Team_Review/text/config.json": "bb66fd1d30d685f53a41b389bc9856caef377abb2d23e45c48ad2c955b6cc63d",
+    "Team_Review/text/locked_environment_20261021/config.json": "bb66fd1d30d685f53a41b389bc9856caef377abb2d23e45c48ad2c955b6cc63d",
+    "Team_Review/text/locked_environment_20261021/metrics_validation.json": "cfb570053a5217287f90e5c9f70be91cc95ffcba36854a89306b294df5bccb1d",
+    "Team_Review/text/locked_environment_20261021/predictions_validation.csv": "bc711766b6a67f350c642456fd473c0525525f63e2a9a3255b61e49b6283e79d",
+    "Team_Review/text/locked_environment_20261021/training_log.csv": "df5010ad6930cb4f67bd3e0a9f4e1f3547fa9d433891f566869f215080bee4d8",
+    "Team_Review/text/metrics_validation.json": "cc981d6af89dbe474f108722552e9d4f67cf85dabe1b2db07729044eb05e54a0",
+    "Team_Review/text/pr3_review_20261113/reproduction/config.json": "699211dafbe04a07cc56fbd4bfc1e0a12b912c9587d6e8cab144a7de66a95ef2",
+    "Team_Review/text/pr3_review_20261113/reproduction/confusion_matrix_validation.png": "3d4215e4121344059bcc7a762d31a2a5e9d077420601c950f9c3161279054da8",
+    "Team_Review/text/pr3_review_20261113/reproduction/metrics_validation.json": "dcfd5eb74074a58ac28f8195bda8aff0aee6436d9cdc2a8a07f5f8b20e1a22c7",
+    "Team_Review/text/pr3_review_20261113/reproduction/predictions_validation.csv": "918a1bafe5d03f69f977c429192e9bb0f5c5a930616d63e7b3871c598ae683eb",
+    "Team_Review/text/pr3_review_20261113/reproduction/repro.log": "cad71a04c556b04fe9eac8320f6a4dc7f57906eabf4f77b24c58c386d9f3d8b1",
+    "Team_Review/text/pr3_review_20261113/reproduction/training_info.json": "a807c2633988e974ee69482c09ec54e9d69928cb23420e289ea38cf70df0d74d",
+    "Team_Review/text/pr3_review_20261113/reproduction/training_log.csv": "595bedc0e657c7e2c03d713ba86e50eea375d721b0d097eb81f76c764b1dbcf8",
+    "Team_Review/text/predictions_validation.csv": "d5bf7bbfb307a314870de00a48b8601cba64148af38b7a135aa15222d5e1cde3",
+    "Team_Review/text/repeat_same_environment_20261021/config.json": "bb66fd1d30d685f53a41b389bc9856caef377abb2d23e45c48ad2c955b6cc63d",
+    "Team_Review/text/repeat_same_environment_20261021/metrics_validation.json": "bb9c11a212585a5aea1f2e95c65c793e500c33fb8046407f5163ed0d5f37b32f",
+    "Team_Review/text/repeat_same_environment_20261021/predictions_validation.csv": "a43702aa8abad73c3cc4a5ffd29a921b472926a72dcabea142098f444bb57e68",
+    "Team_Review/text/repeat_same_environment_20261021/training_log.csv": "4a408178eaa4db03174599af5c551f4d93b5116df571117b82aac1ad35475ac1",
+    "Team_Review/text/reproduction_20261021/config.json": "bb66fd1d30d685f53a41b389bc9856caef377abb2d23e45c48ad2c955b6cc63d",
+    "Team_Review/text/reproduction_20261021/metrics_validation.json": "696568d31d2413e272ae3d6208fe7defe625142192b98c89ab4dd1d05043946d",
+    "Team_Review/text/reproduction_20261021/predictions_validation.csv": "a2081ee76b89ab34b097addbee91e3ce9d904eccbba2bc9b2ce7d80ef9906898",
+    "Team_Review/text/reproduction_20261021/training_log.csv": "977e229c4758a7eafd80b0f25b9fe260a22eca006ef3925a34d5a6b8ed6e3d37",
+    "Team_Review/text/training_log.csv": "fb09636c126a0111ba7cb2359e7a864b1290b3a5dee84687c3f8bd1c6ffb279d",
+    "data/MMSoc_Memotion_exported/validation/metadata.csv": "bd4f211eefaf5af8ea49c7b815bad5eae469f4e27d6d9d967121d7b9c875414c",
+    "git:3a49aa86b21df06dbfb69a9418806a55d242e044:Team_Review/text/config.json": "bb66fd1d30d685f53a41b389bc9856caef377abb2d23e45c48ad2c955b6cc63d",
+    "git:3a49aa86b21df06dbfb69a9418806a55d242e044:Team_Review/text/metrics_validation.json": "cc981d6af89dbe474f108722552e9d4f67cf85dabe1b2db07729044eb05e54a0",
+    "git:3a49aa86b21df06dbfb69a9418806a55d242e044:Team_Review/text/predictions_validation.csv": "d5bf7bbfb307a314870de00a48b8601cba64148af38b7a135aa15222d5e1cde3",
+    "git:3a49aa86b21df06dbfb69a9418806a55d242e044:Team_Review/text/robustness/corrupted_validation_text.csv": "e2d0207f6c08b1037e0dbd33a8552ba5967d28cbaf17ac25a35fd4a0c3fcc5a2",
+    "git:3a49aa86b21df06dbfb69a9418806a55d242e044:Team_Review/text/robustness/finetuned_reference_error_analysis.csv": "9f6c455f3346203a126f61739a3f365fc173be9ba74c09d949346a47fa71f771",
+    "git:3a49aa86b21df06dbfb69a9418806a55d242e044:Team_Review/text/robustness/frozen_seed42_error_analysis.csv": "660367c3665198828ba9e14bf80b8ef3a93ebad9646977389bd3079f3e8198ce",
+    "git:3a49aa86b21df06dbfb69a9418806a55d242e044:Team_Review/text/robustness/perturbation_protocol.json": "07b91076df7844ed1d2b9a5a7d481fec474b531d6ac5aefba4efd59b9701e465",
+    "git:3a49aa86b21df06dbfb69a9418806a55d242e044:src/common/metrics.py": "872a9f064d219ae53c8c76cfdda0c78d777998b286d0da012170911f346305c4",
+    "git:3a49aa86b21df06dbfb69a9418806a55d242e044:src/text/evaluate_robustness.py": "e970fdc68be2928b79713ee703d73c0027f9cd3fc03c65a7af5d1c9882d43beb",
+    "git:3a49aa86b21df06dbfb69a9418806a55d242e044:src/text/perturbations.py": "33f9c49d070b354aa6641ee386427c1cff90629993986b7ce8cbbd7523239c45",
+    "scripts/verify_text_pr3_review.py": "23d06e2f8328b2b6a472b08cb2e4b6ea385ab105e1d6498d094dac1f3110a44b"
+  }
+}

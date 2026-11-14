@@ -1,0 +1,5 @@
+reference (Leander)      n=699 macro=0.482030 acc=0.586552 F1_0=0.2494 R0=0.2981 F1_1=0.7147 cm=[[48, 113], [176, 362]]
+local 10/21 old code     n=699 macro=0.482415 acc=0.615165 F1_0=0.2203 R0=0.2360 F1_1=0.7445 cm=[[38, 123], [146, 392]]
+new code (PR #3)         n=699 macro=0.478606 acc=0.629471 F1_0=0.1981 R0=0.1988 F1_1=0.7591 cm=[[32, 129], [130, 408]]
+vs reference (Leander): macro diff -0.003424; class flips 118/699 (0->1 90, 1->0 28); mean|dp| 0.07823 max 0.30235
+vs local 10/21 old code: macro diff -0.003809; class flips 120/699 (0->1 71, 1->0 49); mean|dp| 0.07393 max 0.37297
