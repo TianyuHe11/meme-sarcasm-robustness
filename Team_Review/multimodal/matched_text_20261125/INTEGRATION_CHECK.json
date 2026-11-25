@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "date_local": "2026-11-25",
+  "timezone": "America/Los_Angeles",
+  "source_implementation_commit": "5db5e373b83ee71b55a6ff042c55079c7f998afe",
+  "integrated_implementation_commit": "d9b1d5cdb2e6b5aeb51cfb552e1f7a2eb8be334f",
+  "main_base_commit": "87d36bdb1e3650040a4221c6692b0cdcb2e1a6fd",
+  "source_branch": "multimodal-poster-20261125",
+  "integration_branch": "multimodal-main-ready-20261125",
+  "cherry_pick_conflicts": 0,
+  "integrity_tests_passed": 10,
+  "full_inference_runs": 2,
+  "repeat_prediction_csvs_byte_identical": 60,
+  "main_reanalysis_sets": 130,
+  "main_table_parity": {
+    "metrics.csv": true,
+    "aggregate.csv": true,
+    "paired_comparisons.csv": true
+  },
+  "main_smoke_passed": true,
+  "main_smoke_manifest_sha256": "a5584ce4b6062e4df212cbdf80f450714c8638e432102b4b5c498486a2a201b4",
+  "dataset_modified": false,
+  "test_scored": false,
+  "training_performed": false,
+  "remote_push_performed": false,
+  "remote_main_modified": false,
+  "original_image_and_text_source_modified": false,
+  "human_case_confirmation": "pending",
+  "independent_second_member_reproduction": "pending",
+  "figure_visual_inspection": "5 figures inspected; label-spacing issue corrected",
+  "case_visual_inspection": "6 original images inspected by AI assistant; notes in CASE_NOTES.md"
+}

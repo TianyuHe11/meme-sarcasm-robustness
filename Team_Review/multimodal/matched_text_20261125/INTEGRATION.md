@@ -28,3 +28,7 @@ Previous multimodal text-corruption results used different generated strings fro
 The evidence includes 60 new prediction sets, a 130-set prediction audit, 62 paired conditional bootstrap comparisons, effective-noise counts, five scientific/architecture figures, and six descriptive cases. Clean labels reproduce exactly. Fusion is more resilient than the frozen text-MLP control to character corruption, but has no clear clean gain over the image MLP; blur comparisons do not establish an advantage over text. Prediction flips prevent the stronger claim that fusion ignores text.
 
 Validation: integrity regression tests; complete offline CPU inference; clean feature/prediction parity; independent sklearn metric checks; exact saved-input, checkpoint and decompressed-CSV hashes; main-based integration and analysis reproduction. No retraining, threshold changes, dataset edits or Test evaluation. Named human case confirmation and another member's independent reproduction remain pending.
+
+## Completed local verification
+
+See `INTEGRATION_CHECK.json`: conflict-free cherry-pick onto main, 10 regression tests, byte-identical reanalysis of all three statistics tables, and a passing 8-sample model smoke run. The main-ready branch also adds a root README entry. No remote branch was changed.
