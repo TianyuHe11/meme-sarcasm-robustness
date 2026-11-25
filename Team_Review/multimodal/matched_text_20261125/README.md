@@ -56,8 +56,9 @@ python -m multimodal_week.analyze --run Team_Review/multimodal/matched_text_2026
 python -m multimodal_week.figures --analysis outputs/matched_text_reanalysis --run Team_Review/multimodal/matched_text_20261125/evidence --out outputs/matched_text_figures
 ```
 
-`results/metrics.csv`、`aggregate.csv`、`paired_comparisons.csv` 应逐字节一致。
-`audit.json` 的记录路径可能随运行入口变化；其数值及哈希检查应通过。
+`results/metrics.csv`、`aggregate.csv`、`paired_comparisons.csv` 的数值应一致（浮点比较建议绝对误差 ≤1e-12）。
+本机两次运行及 main 工作树已验证三张 CSV 逐字节一致；跨操作系统可能有换行符差异，应解析 CSV 比较。
+`audit.json` 中的输入哈希检查必须通过；重新生成的输出哈希可能因换行符不同而变化。
 
 ### B. 完整重新推理：额外需要本地资产
 
