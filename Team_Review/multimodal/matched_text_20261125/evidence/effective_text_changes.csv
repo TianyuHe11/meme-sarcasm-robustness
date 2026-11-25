@@ -1,0 +1,11 @@
+condition,n,n_unchanged,n_token_unchanged,n_truncated,perturbation,severity,rate,perturbation_seed
+clean,699,699,699,0,clean,0.0,0.0,2026
+char_delete_5pct,699,8,8,0,char_delete,0.05,0.05,2026
+char_delete_10pct,699,1,1,0,char_delete,0.1,0.1,2026
+char_delete_20pct,699,0,0,0,char_delete,0.2,0.2,2026
+char_substitute_5pct,699,8,10,0,char_substitute,0.05,0.05,2026
+char_substitute_10pct,699,1,2,1,char_substitute,0.1,0.1,2026
+char_substitute_20pct,699,0,0,2,char_substitute,0.2,0.2,2026
+word_delete_5pct,699,256,256,0,word_delete,0.05,0.05,2026
+word_delete_10pct,699,53,53,0,word_delete,0.1,0.1,2026
+word_delete_20pct,699,9,9,0,word_delete,0.2,0.2,2026

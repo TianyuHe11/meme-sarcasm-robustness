@@ -1,0 +1,4 @@
+# These are hashed research artifacts. Preserve exact bytes on every platform.
+# Source CSV captions can contain literal whitespace; preserve it as evidence.
+* -text -whitespace
+** -text -whitespace

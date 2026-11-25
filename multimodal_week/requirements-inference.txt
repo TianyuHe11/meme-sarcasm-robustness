@@ -1,0 +1,6 @@
+-r requirements-analysis.txt
+# The recorded local installation is torch 2.11.0+cu128; all new inference uses CPU.
+# A CPU wheel of this release is also permitted if the parity checks pass.
+torch==2.11.0
+transformers==5.18.0
+safetensors==0.8.0

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "n_sets": 60,
+  "all_prediction_csvs_byte_identical": true,
+  "initial_manifest_sha256": "e093be7278c4b0d215eb98a140d0564cbaba607948525dbdec02e545810936b2",
+  "final_manifest_sha256": "acc9f0ec19258855127a70f0a318a9947f2cefe1b9db710c85a3598bd4fb48ed"
+}

@@ -1,0 +1,15 @@
+{
+  "analysis_audit_sha256": "c3050b2233cb32aa57ef37fb007c851acb05e1cd1d83b75a9dc005e0ef2acb06",
+  "files": {
+    "01_clean_comparison.png": "598baeae690613dd69a957da9a7e465906ac040591101b63e80245f2c5b10e2e",
+    "01_clean_comparison.svg": "623a5e9936358295b5665d6200ecf12860d29c64f949295a3223b846a45aacc4",
+    "02_matched_text_noise.png": "d47ae69981084daa2c16d9ac24404011144fb4e345b946b500f82dd6fae5a1ec",
+    "02_matched_text_noise.svg": "97299c5394fe5c733245846d10b8c4f2c599bab9009137e3c830e531ab22c85f",
+    "03_paired_blur_differences.png": "bf977bc87e128f3df29955e9c5b4d7a50c1fa203f6a333976f216fb5dda23027",
+    "03_paired_blur_differences.svg": "f4a9fff727839c2bcb7068bf0c5280a680471c380cb0ecffdf87d30609a4e8ba",
+    "04_prediction_sensitivity.png": "485ab4a784ade2120ab25298c4544058f81cffb41b8391708c1799107b562dda",
+    "04_prediction_sensitivity.svg": "f3e9a55b911f9c50bd8241b15b3dde96b93c32ea489f3f436117891f9fabff0b",
+    "05_architecture.png": "221923dbaaf27532081d6cfce8d1b11f0f4273b10913feefca6ad6268a297335",
+    "05_architecture.svg": "d2ba7e94d9275dd8e8a4ec7c2689380faaf2f3ad19903ca545c065497db74ac9"
+  }
+}
