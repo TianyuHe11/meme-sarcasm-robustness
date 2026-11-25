@@ -1,5 +1,7 @@
 # Multimodal results and review / 多模态结果与核对
 
+2026-11-25 follow-up / 后续：[与文字组完全匹配输入的评估及 poster 成果](matched_text_20261125/README.md)；[Yi 复查与 main 整合指引](matched_text_20261125/FOR_YI.md)。本周结果和旧自定义文字扰动属于不同协议，请勿混用数值。
+
 2026-11-04 follow-up / 后续：[视觉与文本鲁棒性交接](robustness_20261104/README.md)，含配对图片 MLP 对照、固定文本噪声、精简结果、完整 ZIP 的复现命令和待组员审核事项。下面保留原基线报告。
 
 Validation split only (699 samples), threshold 0.5, model selection by validation Macro-F1, weighted cross-entropy with train-only class weights (w0 = 2.281, w1 = 0.640). Test was not scored. All multimodal training ran on CPU; the baseline's image features are the image group's CUDA cache.
