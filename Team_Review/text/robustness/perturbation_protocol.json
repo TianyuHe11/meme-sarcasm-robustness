@@ -17,6 +17,15 @@
     "character_substitution_rule": "Replace selected non-whitespace characters with a randomly chosen ASCII letter or digit different from the original character.",
     "word_deletion_rule": "Randomly remove selected whitespace-separated words.",
     "empty_text_handling": "[NO_TEXT]",
+    "missing_text_preservation": "Missing or blank text is normalized to [NO_TEXT]. The placeholder is returned unchanged for all perturbations.",
+    "unchanged_text_definition": "An example is unchanged when its original and perturbed text strings are exactly equal.",
+    "unchanged_count_handling": "Unchanged examples are included in all evaluation metrics. Rounding may result in zero modified units, especially for short texts.",
+    "prediction_metadata": {
+        "seed": "Model training seed.",
+        "perturbation_seed": "Text perturbation generation seed.",
+        "rate": "Requested perturbation severity from 0 to 1.",
+        "clean_condition": "perturbation=none, rate=0.0"
+    },
     "sample_alignment": "Original validation sample_id and row order are preserved.",
     "image_handling": "Images are unchanged. Multimodal evaluation should use the same sample_id and perturbed_text."
 }

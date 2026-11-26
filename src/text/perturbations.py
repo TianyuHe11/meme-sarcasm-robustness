@@ -203,6 +203,21 @@ def perturb_text(
     rate,
     seed=PERTURBATION_SEED
 ):
+
+    if perturbation not in [
+        "char_delete",
+        "char_substitute",
+        "word_delete"
+    ]:
+        raise ValueError(
+            f"Unknown perturbation: {perturbation}"
+        )
+
+    if rate < 0 or rate > 1:
+        raise ValueError(
+            "Rate must be between 0 and 1."
+        )
+
     if text is None:
         text = NO_TEXT
 
@@ -210,6 +225,9 @@ def perturb_text(
 
     if not text.strip():
         text = NO_TEXT
+
+    if text.strip() == NO_TEXT:
+        return NO_TEXT
 
     rng = _make_rng(
         sample_id=sample_id,
@@ -219,7 +237,6 @@ def perturb_text(
     )
 
     if perturbation == "char_delete":
-
         return character_deletion(
             text,
             rate,
@@ -227,7 +244,6 @@ def perturb_text(
         )
 
     if perturbation == "char_substitute":
-
         return character_substitution(
             text,
             rate,
@@ -235,14 +251,8 @@ def perturb_text(
         )
 
     if perturbation == "word_delete":
-
         return word_deletion(
             text,
             rate,
             rng
         )
-
-    raise ValueError(
-        f"Unknown perturbation: "
-        f"{perturbation}"
-    )
