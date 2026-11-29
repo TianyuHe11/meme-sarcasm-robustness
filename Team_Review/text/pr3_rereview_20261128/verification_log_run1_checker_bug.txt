@@ -1,0 +1,45 @@
+$ /opt/anaconda3/envs/csci566-text-lock/bin/python scripts/verify_text_pr3_rereview.py
+Sat Nov 28 19:27:06 UTC 2026
+PR #3 re-review verification
+old commit: 3a49aa86b21df06dbfb69a9418806a55d242e044
+new commit: 4365ddf05187c3b234a65400d7301e8a1656724f
+checker repository HEAD: cab6e824355213fe9c63d490ed22a7b3c9448850 (inputs are read from the pinned commits, not this checkout)
+checker sha256: 6c2cd9c25c08ba0b674afd71f05edf3a365010d5aaf23dcf16f267b1f41017cb
+python: /opt/anaconda3/envs/csci566-text-lock/bin/python 3.12.4
+scope: committed artifacts only; no training, inference, or raw-dataset label check
+
+[PASS] pinned commits, protocol and expected identities
+    - finetuned_reference: expected ['distilbert', 'validation', '42', 'distilbert_finetuned_reference_seed42', 'fine_tuned'], threshold 0.5
+    - frozen_seed42: expected ['distilbert', 'validation', '42', 'distilbert_frozen_seed42', 'frozen'], threshold 0.5
+    - perturbation_seed 2026; conditions ['char_delete_5pct', 'char_delete_10pct', 'char_delete_20pct', 'char_substitute_5pct', 'char_substitute_10pct', 'char_substitute_20pct', 'word_delete_5pct', 'word_delete_10pct', 'word_delete_20pct']
+[PASS] shared corrupted CSV: bytes, completeness, labels, regeneration
+    - sha256 e2d0207f6c08b1037e0dbd33a8552ba5967d28cbaf17ac25a35fd4a0c3fcc5a2
+    - 6291 rows regenerated with explicit seed; 0 mismatches
+    - unchanged per condition {'char_delete_5pct': 8, 'char_delete_10pct': 1, 'char_delete_20pct': 0, 'char_substitute_5pct': 8, 'char_substitute_10pct': 1, 'char_substitute_20pct': 0, 'word_delete_5pct': 256, 'word_delete_10pct': 53, 'word_delete_20pct': 9}
+[PASS] [NO_TEXT] preservation
+    - 6 missing-text inputs x 3 perturbations x 4 rates
+[PASS] finetuned_reference: prediction files, ids, labels, probabilities, threshold, metadata
+[FAIL] finetuned_reference: robustness summary recomputation and degradation
+    ! ERROR KeyError: 'validation_000000'
+[FAIL] finetuned_reference: robustness summary metrics vs 3a49aa8
+    ! ERROR KeyError: 'summary'
+[PASS] finetuned_reference: per-sample error analysis vs 3a49aa8 and re-derivation
+    - old vs new over 6291 rows: field diffs {'true_label': 0, 'clean_predicted_label': 0, 'perturbed_predicted_label': 0, 'clean_correct': 0, 'perturbed_correct': 0, 'change_type': 0, 'original_text': 0, 'perturbed_text': 0}; exact probability diffs {'clean_probability_1': 0, 'perturbed_probability_1': 0}, max |diff| 0
+    - new EA re-derivation failures by field: {'identity': 0, 'true_label': 0, 'clean_vs_predictions': 0, 'perturbed_vs_predictions': 0, 'texts_vs_shared_csv': 0, 'correct_flags': 0, 'change_type': 0, 'probability_change': 0, 'text_unchanged': 0}
+    - EA vs prediction CSV probabilities: 1854 not bit-identical, max |diff| 1.11e-16 (tolerance 1e-12)
+[FAIL] finetuned_reference: error summary counts and unchanged texts
+    ! ERROR KeyError: 'summary'
+[PASS] frozen_seed42: prediction files, ids, labels, probabilities, threshold, metadata
+[FAIL] frozen_seed42: robustness summary recomputation and degradation
+    ! ERROR KeyError: 'validation_000000'
+[FAIL] frozen_seed42: robustness summary metrics vs 3a49aa8
+    ! ERROR KeyError: 'summary'
+[PASS] frozen_seed42: per-sample error analysis vs 3a49aa8 and re-derivation
+    - old vs new over 6291 rows: field diffs {'true_label': 0, 'clean_predicted_label': 0, 'perturbed_predicted_label': 0, 'clean_correct': 0, 'perturbed_correct': 0, 'change_type': 0, 'original_text': 0, 'perturbed_text': 0}; exact probability diffs {'clean_probability_1': 0, 'perturbed_probability_1': 0}, max |diff| 0
+    - new EA re-derivation failures by field: {'identity': 0, 'true_label': 0, 'clean_vs_predictions': 0, 'perturbed_vs_predictions': 0, 'texts_vs_shared_csv': 0, 'correct_flags': 0, 'change_type': 0, 'probability_change': 0, 'text_unchanged': 0}
+    - EA vs prediction CSV probabilities: 2457 not bit-identical, max |diff| 5.55e-17 (tolerance 1e-12)
+[FAIL] frozen_seed42: error summary counts and unchanged texts
+    ! ERROR KeyError: 'summary'
+
+RESULT: 7/13 groups passed
+exit_code=1

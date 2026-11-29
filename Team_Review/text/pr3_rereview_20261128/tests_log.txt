@@ -1,0 +1,10 @@
+worktree HEAD: 4365ddf05187c3b234a65400d7301e8a1656724f
+local changes (empty = none):
+/opt/anaconda3/envs/csci566-text-lock/bin/python 3.12.4
+Sat Nov 28 19:29:20 UTC 2026
+$ PYTHONPATH=. /opt/anaconda3/envs/csci566-text-lock/bin/python tests/test_text_perturbations.py
+PASS: Missing-text preservation
+PASS: Deterministic perturbations
+PASS: Empty-result handling
+All perturbation tests passed.
+exit_code=0
