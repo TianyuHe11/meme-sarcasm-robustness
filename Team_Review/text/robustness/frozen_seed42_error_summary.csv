@@ -1,0 +1,10 @@
+model_name,split,seed,run_id,encoder_mode,condition,perturbation,rate,perturbation_seed,n_samples,n_unchanged,unchanged_fraction,stayed_correct,corruption_hurt,corruption_helped,stayed_wrong
+distilbert,validation,42,distilbert_frozen_seed42,frozen,char_delete_5pct,char_delete,0.05,2026,699,8,0.011444921316165951,318,104,44,233
+distilbert,validation,42,distilbert_frozen_seed42,frozen,char_delete_10pct,char_delete,0.1,2026,699,1,0.001430615164520744,225,197,64,213
+distilbert,validation,42,distilbert_frozen_seed42,frozen,char_delete_20pct,char_delete,0.2,2026,699,0,0.0,91,331,104,173
+distilbert,validation,42,distilbert_frozen_seed42,frozen,char_substitute_5pct,char_substitute,0.05,2026,699,8,0.011444921316165951,297,125,38,239
+distilbert,validation,42,distilbert_frozen_seed42,frozen,char_substitute_10pct,char_substitute,0.1,2026,699,1,0.001430615164520744,175,247,83,194
+distilbert,validation,42,distilbert_frozen_seed42,frozen,char_substitute_20pct,char_substitute,0.2,2026,699,0,0.0,81,341,107,170
+distilbert,validation,42,distilbert_frozen_seed42,frozen,word_delete_5pct,word_delete,0.05,2026,699,256,0.36623748211731044,408,14,10,267
+distilbert,validation,42,distilbert_frozen_seed42,frozen,word_delete_10pct,word_delete,0.1,2026,699,53,0.07582260371959942,393,29,27,250
+distilbert,validation,42,distilbert_frozen_seed42,frozen,word_delete_20pct,word_delete,0.2,2026,699,9,0.012875536480686695,378,44,33,244

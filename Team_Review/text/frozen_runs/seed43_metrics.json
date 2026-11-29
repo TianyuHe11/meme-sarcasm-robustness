@@ -1,0 +1,22 @@
+{
+  "model_name": "distilbert",
+  "split": "validation",
+  "seed": 43,
+  "threshold": 0.5,
+  "macro_f1": 0.480407,
+  "accuracy": 0.69671,
+  "precision_0": 0.206897,
+  "recall_0": 0.111801,
+  "f1_0": 0.145161,
+  "precision_1": 0.76634,
+  "recall_1": 0.871747,
+  "f1_1": 0.815652,
+  "training_seconds": 195.15,
+  "validation_loss": 0.7117156821259102,
+  "run_id": "distilbert_frozen_seed43",
+  "encoder_mode": "frozen",
+  "freeze_encoder": true,
+  "model_id": "distilbert/distilbert-base-uncased",
+  "model_revision": "1c4513b2eedbda136f57676a34eea67aba266e5c",
+  "best_epoch": 3
+}
